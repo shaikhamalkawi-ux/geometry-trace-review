@@ -1,3 +1,9 @@
+## Current publication-closure companion: R31
+
+[Download the pinned standalone R31 HTML](https://github.com/shaikhamalkawi-ux/geometry-trace-review/blob/3c2997e8fe3cd0ae6500123ffd5bf0f2c0d56ae1/review-r31.html) and open it locally. R31 keeps the R30 numerical core and GTR-review-v3 archive format unchanged. It explicitly separates exact selected-value preservation, whole-record nonzero-reference eligibility, the direct and strong predicates, and compressed-certificate issuance. Zero references never receive a nonzero-area sign claim. The synthetic Excel and CSV examples are built in. All R30 files and links remain available. SHA-256 of the tested R31 HTML: `9ec10789a7cb67d87cf961122b5906c8d067de3ec8638603922d45966886da85`.
+
+**Public hosting status:** the repository and pinned source are available. The intended live URL is `https://shaikhamalkawi-ux.github.io/geometry-trace-review/review-r31.html` after the owner enables Pages on `main` / `(root)` and an independent access check succeeds. No software DOI or final license is asserted yet.
+
 ## Latest research companion: R30
 
 [Download the tested standalone HTML (pinned source)](https://github.com/shaikhamalkawi-ux/geometry-trace-review/blob/5ac133628dd273b55a367b3942dade5049900b27/review-r30.html). Use GitHub's download control and open the file in a supported current browser. The embedded synthetic Excel and CSV examples require no external dataset. Choose Direct, Strong, or Full recording, then specify the query windows. Build and verify against the original, retain verified copies as A and B, select the same joint projection, and compare the exact stored descriptor separately from the nominal-tolerance order. Use compatible units and comparable intervals. The comparison report is source-bound, not a fault diagnosis. The browser uses JSON/GZIP, not the research binary archive. Earlier v1/v2 archives require their corresponding earlier companion.
