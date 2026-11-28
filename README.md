@@ -1,3 +1,5 @@
+> **New: query-specific review companion (R28).** [Download/open source HTML](https://github.com/shaikhamalkawi-ux/geometry-trace-review/blob/db2fabe11ee33e09d7ab3acfdba9e9796446c995/query-review.html) using the GitHub download control, then open it locally in Chrome or Edge. This version adds explicit local query intervals, optional full sample protection, exact local verification, and a user-selected absolute twice-area allowance. The synthetic Excel and CSV examples are included. Use the built-in demo first, then try zero-based inclusive query range `60:100`. Verify against the original normalized numeric input and matching policy. A successful local query is not a safety certificate. The previous R26.2 program remains at `index.html`; its instructions follow. Live Pages access and a software DOI are not yet verified.
+
 # Geometry Trace Review (GTR)
 
 **Research prototype — R26.2.** A standalone browser-local tool for sampled joint-position trajectory review, reconstruction, protected intervals, and source-bound numerical verification.
