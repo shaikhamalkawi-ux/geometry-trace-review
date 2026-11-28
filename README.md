@@ -1,3 +1,9 @@
+## Latest research companion: R30
+
+[Download the tested standalone HTML (pinned source)](https://github.com/shaikhamalkawi-ux/geometry-trace-review/blob/5ac133628dd273b55a367b3942dade5049900b27/review-r30.html). Use GitHub's download control and open the file in a supported current browser. The embedded synthetic Excel and CSV examples require no external dataset. Choose Direct, Strong, or Full recording, then specify the query windows. Build and verify against the original, retain verified copies as A and B, select the same joint projection, and compare the exact stored descriptor separately from the nominal-tolerance order. Use compatible units and comparable intervals. The comparison report is source-bound, not a fault diagnosis. The browser uses JSON/GZIP, not the research binary archive. Earlier v1/v2 archives require their corresponding earlier companion.
+
+The R30 file SHA-256 is `c370743c70d93cf2e15cb0bfdff7a89823385847b33af8547df6460ace1d35c0`. The previous pages are unchanged. Live GitHub Pages and a DOI are not yet verified; no third-party recording is redistributed here.
+
 > **New: query-specific review companion (R28).** [Download/open source HTML](https://github.com/shaikhamalkawi-ux/geometry-trace-review/blob/db2fabe11ee33e09d7ab3acfdba9e9796446c995/query-review.html) using the GitHub download control, then open it locally in Chrome or Edge. This version adds explicit local query intervals, optional full sample protection, exact local verification, and a user-selected absolute twice-area allowance. The synthetic Excel and CSV examples are included. Use the built-in demo first, then try zero-based inclusive query range `60:100`. Verify against the original normalized numeric input and matching policy. A successful local query is not a safety certificate. The previous R26.2 program remains at `index.html`; its instructions follow. Live Pages access and a software DOI are not yet verified.
 
 # Geometry Trace Review (GTR)
