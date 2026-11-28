@@ -1,0 +1,29 @@
+# Geometry Trace Review (GTR)
+
+**Research prototype — R26.2.** A standalone browser-local tool for sampled joint-position trajectory review, reconstruction, protected intervals, and source-bound numerical verification.
+
+## Try it
+- Download [index.html](./index.html) (use the GitHub raw/download control) and open it in a current Chrome or Edge browser.
+- Click **Try built-in synthetic example**, or download the embedded **Example Excel (.xlsx)** or **Example CSV** and import it.
+- Select the time column and four distinct position columns. Example input:
+
+```csv
+timestamp,pos1,pos2,pos3,pos4
+0.00,0.0,1.0,0.0,1.0
+0.01,0.01,0.9999,0.02,0.9998
+0.02,0.02,0.9998,0.04,0.9992
+```
+
+Use the embedded full synthetic example for the end-to-end demonstration. Time must be strictly increasing. Use numeric values and compatible position units. For Excel, the first worksheet is imported; paste values rather than formulas. The example position-error tolerance is 0.005 and relative area budget is 0.05; these are demonstration settings, not safety limits.
+
+To retain every selected-channel sample in a protected interval, enter a zero-based inclusive range such as `60:100`. Build the archive, inspect the original/reconstructed curves, and export the archive, reconstructed CSV, and verification report. Reopen the archive with the original verification source to independently check fidelity. Excel certificates bind the normalized imported CSV, not workbook formatting or other worksheets.
+
+## Scope and availability
+This is a research prototype for offline review, not a robot controller, fault classifier, safety certification, or permission to delete original records. Only selected channels are certified. Keep the original records. No external robot data are redistributed in this web release.
+
+Public repository: https://github.com/shaikhamalkawi-ux/geometry-trace-review
+
+The GitHub Pages address is intended to be `https://shaikhamalkawi-ux.github.io/geometry-trace-review/` after activation and independent access verification. The software DOI and public license are not asserted here.
+
+## Version integrity
+The R26.2 standalone HTML has SHA-256 `42c3dbf16b03801b2c3e04d3d3a8acc621d458f58724956b503bfd4de01ebd63`. R26.2 is an interface and input-validation maintenance release, not a new scientific benchmark.
