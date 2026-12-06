@@ -6,6 +6,8 @@ This repository now hosts the R75 scientific baseline and compact R75-EP1 reprod
 
 **[R75-EP1 reproducibility evidence](r75-ep1/README.md)** includes the full 91-page appendix, relocated narrative, 142 Python scripts, eleven original DaRUS MAT recordings (CC BY 4.0), preserved result ledgers and matched comparator archives. Larger binary files are split losslessly; run the documented preparation command to restore and verify the complete 930-file evidence tree. All 88 new adapted archives and 66 historical R44 selections are retained. Public access does not grant a new software license. Third-party QPET/Safeguards code and binaries, unpublished main manuscript, and rights-pending original recordings are not redistributed. See [source and rights information](r75-ep1/files/THIRD_PARTY.md) and [release status](r75-ep1/files/LICENSE_STATUS.md). The manuscript itself remains under author review.
 
+**[External source access and verified acquisition helper](source-access/README.md)** — dataset-level licence records and exact CORA input acquisition.
+
 ## Historical releases (preserved verbatim)
 
 ## Current publication-closure companion: R31
