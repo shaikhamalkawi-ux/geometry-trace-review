@@ -1,0 +1,39 @@
+{
+  "baseline_archive_bitwise": true,
+  "dashboard": "VERIFIED — selected compressed strong contract passes.",
+  "channel_rows": 4,
+  "predicate_rows": 9,
+  "summary_cards": [
+    "90.66667%",
+    "69.91048%",
+    "96.80965%"
+  ],
+  "plot_initial": "Rows 60–100 · Original signed twice-area: -0.01219524 · Restored: -0.01175686 · Absolute difference: 0.0004383883 · Relative difference: 3.594748% · Sign: Preserved · Local direct / strong: PASS / PASS. Values rounded for display; signed algebraic area includes cancellation.",
+  "projection_local": "Rows 60–100 · Original signed twice-area: -0.01682822 · Restored: -0.01622161 · Absolute difference: 0.0006066161 · Relative difference: 3.604755% · Sign: Preserved · Local direct / strong: PASS / PASS. Values rounded for display; signed algebraic area includes cancellation.",
+  "projection_global": "Rows 0–599 · Original signed twice-area: -6.157827 · Restored: -6.144255 · Absolute difference: 0.01357207 · Relative difference: 0.2204035% · Sign: Preserved · Whole-record per-pair diagnostics; see aggregate certificate above. Values rounded for display; signed algebraic area includes cancellation.",
+  "download_summary_exact_audit": true,
+  "download_test_scope": "Download helper intercepted in test; generated Blob content and requested filenames tested; filesystem download not tested",
+  "independent_channel_metrics": true,
+  "invalidation": true,
+  "extension": "Added 2 retained samples; patch 2,274 B; same-state snapshot 5,051 B. Patch is smaller. Original required for verification.",
+  "restore_only": true,
+  "reverify": true,
+  "full_mode": true,
+  "xlsx_import": true,
+  "invalid_source_no_certificate": true,
+  "mobile_width": {
+    "scroll": 390,
+    "viewport": 390
+  },
+  "page_errors": [],
+  "inherited_scripts_byte_identical": 4,
+  "old_sha256": "7e18016be5ddaaa03e607a6a3dd49c5bbe3679ce77c214b907777a50ea2f19ee",
+  "new_sha256": "6c133938194746e233c153e3524fa494b1e5b99a3b8af94a753cdea9e1afff88",
+  "test_method": "Local Chromium with set_content of exact HTML; no hosted deployment request; original exact verifier retained.",
+  "exact_full_and_local_area_checks": 12,
+  "print_button_dispatch": true,
+  "print_preview_rendered": true,
+  "quick_status_reset": true,
+  "zero_reference_fallback_no_sign_claim": true,
+  "additional_page_errors": []
+}
