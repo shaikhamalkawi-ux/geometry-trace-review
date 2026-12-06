@@ -1,0 +1,44 @@
+{
+  "name": "56H4_R76_Public_Simulation_Reproduction.zip",
+  "bytes": 6822888,
+  "sha256": "80e71006dfcd02f9254a4bfc7c9c056e59460cd54446cf53127acaf44b72778b",
+  "manifest_entries": 310,
+  "parts": [
+    {
+      "path": "parts/reproduction.zip.part01",
+      "bytes": 1200000,
+      "sha256": "33e3b8b97ae5ddf586cf1a41e83f66e502f95381247acce3280480daaa9966ae",
+      "git_blob": "7e0c3ff84e0c9de5526f7fc7af17d6f6f88b8e38"
+    },
+    {
+      "path": "parts/reproduction.zip.part02",
+      "bytes": 1200000,
+      "sha256": "6863574c0aaeeba16b4b65a65dda82f097b43e4d62e8b39c2c6b934490b5f520",
+      "git_blob": "8f4b7e63b734195a8d3c4c1a29b82d1e88c8e771"
+    },
+    {
+      "path": "parts/reproduction.zip.part03",
+      "bytes": 1200000,
+      "sha256": "666fec200a51784769f7417a050ab95f6925b03ddce9bb6ee40acc9c73e019c6",
+      "git_blob": "9628204476073a14e9adfb813912a8d2ebb33d00"
+    },
+    {
+      "path": "parts/reproduction.zip.part04",
+      "bytes": 1200000,
+      "sha256": "ca97533ed85667f3960ce53d81c27f1b400614ac8ad5100d3f71919cf193ebaf",
+      "git_blob": "11793358664a92e1f6e97ecf0328514f50aa1770"
+    },
+    {
+      "path": "parts/reproduction.zip.part05",
+      "bytes": 1200000,
+      "sha256": "a64b63deca2c4b2a6313b7d8cd89fdb5e6510d06b6d8a05e1f98510aefbe8abc",
+      "git_blob": "e4e0a8c75d5db4277d9e0bdb65cb77b8221efcc9"
+    },
+    {
+      "path": "parts/reproduction.zip.part06",
+      "bytes": 822888,
+      "sha256": "ddb25deb586150cb7a2d8d5ab1fed1665c852251e5b8f411c7a639ce9e55aef5",
+      "git_blob": "1e071facba336edc857ce242c3295946944778e3"
+    }
+  ]
+}

@@ -4,6 +4,8 @@
 
 **[New: MuJoCo engineering simulation replay](https://shaikhamalkawi-ux.github.io/geometry-trace-review/simulation/r76-replay.html).** Explore the predeclared simulated four-joint case, compare original and restored model motion, and download the source and verified archive to repeat the check in Review Studio. [Scope and test details](simulation/README.md). This replays saved states; it is not live physics or calibrated equipment validation. R75 remains the manuscript baseline.
 
+**[Complete model-generated simulation reproduction kit](simulation/evidence/README.md)** — all sampled inputs, 192 exact archived products and portable verification of the paired solver-step and model-geometry diagnostics.
+
 This repository now hosts the R75 scientific baseline and compact R75-EP1 reproducibility evidence. The original R26–R31 applications remain unchanged.
 
 **Try the practical example:** [Application on GitHub Pages](https://shaikhamalkawi-ux.github.io/geometry-trace-review/app.html) (Pages enabled; this release's deployment is subject to hosting verification). If the live page is unavailable, [download the standalone app.html](./app.html) using GitHub's Download raw file control and open it in Chrome/Edge. Click **Run built-in verified example**. The source-bound R38 engine is unchanged; a guided one-click interface loads the 600-row synthetic trace and verifies its selected strong contract and window 60:100. See [browser QA](r75-ep1/APPLICATION_QA.json). This demonstrates sampled geometry review, not the complete recipient-side evidence service or a safety/physical diagnosis.
