@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "eb",
+    "type": "abs",
+    "eb": 0.125
+  },
+  {
+    "kind": "qoi_eb_stencil",
+    "qoi": "X[0,0]*X[1,1]-X[0,1]*X[1,0]",
+    "type": "abs",
+    "eb": 0.0078125,
+    "neighbourhood": [
+      {
+        "axis": 0,
+        "before": 0,
+        "after": 1,
+        "boundary": "valid"
+      },
+      {
+        "axis": 1,
+        "before": 0,
+        "after": 1,
+        "boundary": "valid"
+      }
+    ]
+  }
+]

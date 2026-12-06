@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "records": 11,
+  "source_rows": 554226,
+  "scenarios": 2,
+  "method_cases": 132,
+  "archived_selected_cases": 66,
+  "window_records": 1452,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "note": "Retrospective apparatus transfer; no physical calibration or independent experimental replicate claim. All candidate payloads decoded and audits recomputed."
+}

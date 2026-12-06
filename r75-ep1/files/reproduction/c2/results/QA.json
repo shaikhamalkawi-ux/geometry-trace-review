@@ -1,0 +1,14 @@
+{
+  "source_hashes": "PASS",
+  "source_rows": 44076,
+  "source_records": 1,
+  "policies": 2,
+  "mathematical_integer_cases": 500,
+  "attempted_candidates": 10,
+  "output_verified": 10,
+  "passes": 2,
+  "negative_outputs": 8,
+  "execution_holds": 0,
+  "proxy_holds": 2,
+  "scope": "one preselected record; declared pointwise proxies only; not native signed-area comparator, no manuscript changes"
+}

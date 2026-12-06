@@ -1,0 +1,9 @@
+{
+  "fresh_process": true,
+  "n": 65,
+  "after_max_exact": "1/32",
+  "violations": 0,
+  "bitwise_equal_to_previous_decode": true,
+  "scope": "same synthetic pointwise fixture; no geometric comparison",
+  "pass": true
+}

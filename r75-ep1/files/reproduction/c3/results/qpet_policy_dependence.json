@@ -1,0 +1,156 @@
+[
+  {
+    "record": 0,
+    "adapter": "component_caps",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 0,
+    "adapter": "signed_sparse",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 1,
+    "adapter": "component_caps",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 1,
+    "adapter": "signed_sparse",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 2,
+    "adapter": "component_caps",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 2,
+    "adapter": "signed_sparse",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 3,
+    "adapter": "component_caps",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 3,
+    "adapter": "signed_sparse",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 4,
+    "adapter": "component_caps",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 4,
+    "adapter": "signed_sparse",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 5,
+    "adapter": "component_caps",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 5,
+    "adapter": "signed_sparse",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 6,
+    "adapter": "component_caps",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 6,
+    "adapter": "signed_sparse",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 7,
+    "adapter": "component_caps",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 7,
+    "adapter": "signed_sparse",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 8,
+    "adapter": "component_caps",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 8,
+    "adapter": "signed_sparse",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 9,
+    "adapter": "component_caps",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 9,
+    "adapter": "signed_sparse",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 10,
+    "adapter": "component_caps",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  },
+  {
+    "record": 10,
+    "adapter": "signed_sparse",
+    "identical_payload_excluding_header": true,
+    "identical_certificate": true,
+    "identical_stream_lengths": true
+  }
+]

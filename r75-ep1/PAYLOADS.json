@@ -1,0 +1,62 @@
+[
+  {
+    "path": "payloads/waveform_payloads_01.zip",
+    "bytes": 4256138,
+    "sha256": "fc71939b9960d50e132ab75c808cfaeda2d041e3f9d0669486b5ecd102a9912a",
+    "members": 38
+  },
+  {
+    "path": "payloads/waveform_payloads_02.zip",
+    "bytes": 4296741,
+    "sha256": "da35ee70e5632f410c789dc06bc9fd457bfb2702d47c5705b9d2bdeda8156463",
+    "members": 35
+  },
+  {
+    "path": "payloads/waveform_payloads_03.zip",
+    "bytes": 4257603,
+    "sha256": "ee79e6b79c21936a940b8618459dc6774e72b60c7b15c852c48ebe7518961cd5",
+    "members": 31
+  },
+  {
+    "path": "payloads/waveform_payloads_04.zip",
+    "bytes": 4204798,
+    "sha256": "4624eee50adafb25f15c1b71851bb2a8049253568f42e66b823a57eafd10f16d",
+    "members": 18
+  },
+  {
+    "path": "payloads/waveform_payloads_05.zip",
+    "bytes": 4265699,
+    "sha256": "d7173b8e82400a1ff3846722132d2cad8d74a20c81433d9575f6645511066b47",
+    "members": 19
+  },
+  {
+    "path": "payloads/waveform_payloads_06.zip",
+    "bytes": 4196269,
+    "sha256": "03933793d94e8cf1592fc4146b2d136f5d048907a575a787a67e15942354486f",
+    "members": 27
+  },
+  {
+    "path": "payloads/waveform_payloads_07.zip",
+    "bytes": 4170267,
+    "sha256": "7fcb2ecd6faf232528ae536cd1e2644d2d7eb027f16d13c23d4ca7b41b23ae11",
+    "members": 18
+  },
+  {
+    "path": "payloads/waveform_payloads_08.zip",
+    "bytes": 4035680,
+    "sha256": "bf68eb53234b877ee1c7b71ed39451e97f6ae5290598995190dec6dc037257ce",
+    "members": 29
+  },
+  {
+    "path": "payloads/waveform_payloads_09.zip",
+    "bytes": 4013560,
+    "sha256": "f8e67ad2e0a726d413c754191f64480cc451de72e28b02f9256521ca210b3317",
+    "members": 12
+  },
+  {
+    "path": "payloads/waveform_payloads_10.zip",
+    "bytes": 3694017,
+    "sha256": "e02060da87de41c885bbf62877b4f97f8e20f946d5974e039f42269c1ac4acd2",
+    "members": 11
+  }
+]

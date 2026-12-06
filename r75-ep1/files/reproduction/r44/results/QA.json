@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "selected_entries": 132,
+  "unique_archives": 88,
+  "area_checks": 1452,
+  "source_files": 11,
+  "source_rows": 554226,
+  "candidate_rows": 398,
+  "scope": "Independent exact decoded-output verification of selected entries; not independent proposer, not an execution of QPET or Compression Safeguards"
+}

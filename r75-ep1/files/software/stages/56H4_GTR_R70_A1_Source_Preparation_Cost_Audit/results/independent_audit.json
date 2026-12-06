@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "checks": {
+    "dimensions": 1,
+    "source dimensions": 1,
+    "unique parent repeat": 240,
+    "parent timing identity": 240,
+    "unique workload repeat": 11040,
+    "independent gate": 11040,
+    "archived gate": 11040,
+    "archive byte parity": 11040,
+    "saving identity": 11040,
+    "lazy planning eligibility": 11040,
+    "planned count": 11040,
+    "workload time identity": 11040,
+    "selected encoding cost": 11040,
+    "paired arithmetic": 22080,
+    "paired byte parity": 5520,
+    "aggregate bytes": 19,
+    "aggregate percentages": 19,
+    "aggregate stage seconds": 57,
+    "break even formula": 57,
+    "aggregate medians": 57
+  },
+  "total_checks": 127651,
+  "scope": "exact ledger checks and arithmetic; timing observations are not deterministic",
+  "repeat_sensitivity_rows": 114
+}

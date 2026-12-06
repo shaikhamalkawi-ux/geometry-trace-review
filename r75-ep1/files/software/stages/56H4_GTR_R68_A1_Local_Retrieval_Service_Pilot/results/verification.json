@@ -1,0 +1,32 @@
+{
+  "status": "PASS_LOCAL_LOOPBACK_PILOT",
+  "record": "MVS_P1_DS1_SM_Y_01",
+  "source_pair_sha256": "7372e919eadf57ee706f151b93cb60cc9ad45eb8f1aa17129124cd0c870f4ee2",
+  "raw_batch_sha256": "623ad7bffc371720d6e4e04b0054b9aa0eb981653259a0eca23c32547b02a853",
+  "manifest_sha256": "fdc02ec3394d58b6aa907e7c06d3c54a3697367d24c0fc3fb962f94a6e8bb585",
+  "tiles": [
+    {
+      "path": "/MVS_P1_DS1_SM_Y_01/acceleration/AG01/y",
+      "sha256": "e6ba150e58c671d425b89e6935da690a702c8eba0bdc0fdb482050aca4b1c10d"
+    },
+    {
+      "path": "/MVS_P1_DS1_SM_Y_01/acceleration/AG02/y",
+      "sha256": "9a93d1a3cb9d955484b10f99a4f2eded041a609183404bda75a79acbd75e8356"
+    }
+  ],
+  "source_rows": 10001,
+  "parent_policies": 20,
+  "archived_queries_matched": 720,
+  "distinct_workloads": 920,
+  "methods": 3,
+  "repeats": 3,
+  "actual_timed_trials": 8280,
+  "verified_query_completions": 19440,
+  "batch_hash_ms": 212.384078,
+  "source_decode_ms": 12.36635,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_count": 5,
+  "limits": "One preselected recording; inherited calibration; retrospective fixed union, warm persistent local TCP, application frame bytes not physical network bytes; common held representation and source index excluded; planning precomputed separately; no QPET comparison or field claim."
+}

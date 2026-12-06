@@ -1,0 +1,9 @@
+claim,status,evidence,guardrail
+Cold-start GTR coupled bytes versus raw nonzero-support,Keep,5520 frozen workloads and bit-exact frame accounting,Specific serialized representation and common metadata; no new live network experiment
+Cold-start benefits on Pamy2,Keep,896/920 workload wins under tested policy,Two previously selected segments; new A4 coordinate-only representation; no physical generalization
+Cold-start universal superiority,Remove,4385/5520 losses vs raw support,Negative findings retained
+Warm coupled versus separate byte benefit,Keep,11040 reconstructed request/reply pairs,Prior held representation required; not universal latency superiority
+Initial parent wire-format overhead on jacket,Keep,Base-only packed knot-to-dense payload ratios 1.51338 and 1.46849,Explicit indices vs implicit dense ordering; no claim all encodings incur same overhead
+Full end-to-end runtime / field cost,Hold,Only old setup time diagnostics and previous TCP timings,No new cold timing measurement; server negotiation excluded
+QPET/Safeguards direct benchmark,Hold,Official metadata and frozen revisions located,No executable external comparison
+Pamy2 redistribution and historical R60/R63 recovery,Hold,Inherited R69 boundaries,Private package only; no raw data included

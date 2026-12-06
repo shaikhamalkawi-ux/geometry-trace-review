@@ -1,0 +1,8 @@
+claim,status,boundary
+R70 byte saving reproduced,KEEP,5520 fixed workload alternatives and same protocol codec; 4.37215796 percent excluding extra traffic
+Source processing time measured,KEEP,Two local repetitions on same seven source recordings; stages only
+Prepared versus shared versus fresh setup crossings,SCENARIO,Serial additive payload-transfer model using measured stages; not measured network speed
+No Jacket benefit from gate bytes,KEEP,Observed two Jacket recordings and declared workload alternatives; no general claim
+General end-to-end latency superiority,HOLD,No physical transport or client verification or full metadata cost measured
+Industrial transfer and competitor superiority,HOLD,No industrial field validation or QPET or Safeguards execution
+Additional theorems,REMOVE,No scientific need identified

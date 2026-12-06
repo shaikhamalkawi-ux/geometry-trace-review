@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "manifest_entries": 18,
+  "parent_repeat_instances": 240,
+  "workload_repeat_rows": 11040,
+  "exact_checks": 55700,
+  "parents_requiring_index_per_repeat": {
+    "0": 80,
+    "1": 80
+  },
+  "scope": "Counterfactual subtraction of recorded transform/index stages only; no new timing or execution of lazy implementation. Setup of held representation and exact quote remains charged. No change to byte gate, queries, or outcomes."
+}

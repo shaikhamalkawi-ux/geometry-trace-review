@@ -1,0 +1,10 @@
+claim,status,basis,boundary
+A1 framing upper bound,Keep,Raw-or-gzip fallback and exact fixed-width record sizes,Specific to archived encoding contract
+Conservative pre-transmission dispatch,Keep,Source-side exact payload quotes and planned retrieval count,Excludes incremental preparation and dispatch overhead
+4.372157963 percent total byte saving,Keep,5520 matched A1 workloads,Retrospective application-byte comparison only
+99.950299835 percent oracle saving captured,Keep,Hindsight two-mode comparator,Not percent reduction in total bytes
+Count-only policy zero improvement,Keep,All 5520 workloads,Negative result retained
+No apparatus-name training,Keep,Rule inputs are sizes and retrieval plan,Not proof of transfer to unseen devices
+New timing or industrial validation,Hold,No new experiments,Not claimable
+External compressor superiority,Hold,No direct QPET or Compression Safeguards execution,Not claimable
+Universal cost advantage,Remove,Preparation and extra messages unmeasured,No blanket superiority

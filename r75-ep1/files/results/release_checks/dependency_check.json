@@ -1,0 +1,20 @@
+[
+  {
+    "file": "QPET_szfamily_qpet_revision_5d17cb1647caf001bd7355c617856c72c4b6475e.zip",
+    "sha256": "9ec031dc61a3d11cc3015245fd12e9d401522d2be1f1394e05d3d2dad248ceff",
+    "bytes": 4709511,
+    "url": "https://codeload.github.com/JLiu-1/QPET-Artifact/zip/5d17cb1647caf001bd7355c617856c72c4b6475e"
+  },
+  {
+    "file": "SymEngine_c1fc32cf0902ecd7b1a0e5369c38dd22ad75c726.zip",
+    "sha256": "9b70532ec74815c847f6d6a37f439a248abf6d18f780bd445fefb7ff02605d3a",
+    "bytes": 1213835,
+    "url": "https://codeload.github.com/symengine/symengine/zip/c1fc32cf0902ecd7b1a0e5369c38dd22ad75c726"
+  },
+  {
+    "file": "Safeguards_23776642_compression-safeguards-1.0.0rc1.post1.zip",
+    "sha256": "3c944959061e7471b8e7bda76ee573f93918b12ab370d1b2155916c795cb8f52",
+    "bytes": 18988008,
+    "url": "https://zenodo.org/api/records/23776642/files/juntyr/compression-safeguards-1.0.0rc1.post1.zip/content"
+  }
+]

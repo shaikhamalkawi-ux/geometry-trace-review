@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "source_records": 7,
+  "source_rows": 237325,
+  "parent_policy_instances": 120,
+  "distinct_query_comparisons": 4320,
+  "workloads": 5520,
+  "archived_online_request_reply_pairs_checked": 11040,
+  "decoded_parent_products_checked": 240,
+  "scope": "Serialized frame accounting and exact source-bound replay; not new live timing or physical wire measurement."
+}

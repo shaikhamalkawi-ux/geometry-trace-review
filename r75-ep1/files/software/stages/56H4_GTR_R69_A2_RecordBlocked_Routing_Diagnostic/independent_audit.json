@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": 38640,
+  "rows": 5520,
+  "method": "group subtraction independent of direct filtering"
+}

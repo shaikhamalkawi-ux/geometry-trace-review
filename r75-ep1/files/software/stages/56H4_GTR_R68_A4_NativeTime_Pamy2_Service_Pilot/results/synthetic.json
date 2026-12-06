@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "metric_cases": 3600,
+  "checks": {
+    "scan_equal": 3600,
+    "separate_equal": 3600,
+    "extrema_enumerated": 1200,
+    "truth_contains": 3600,
+    "disclosure_narrows": 3600,
+    "affine_time": 3600,
+    "uniform_regression": 3600,
+    "invalid_rejected": 14,
+    "exact_tie": 447,
+    "unweighted_counterexample": 1
+  },
+  "total_checks": 23262,
+  "seed": 6804
+}

@@ -1,0 +1,35 @@
+# 56H4 GTR R64-E2 — Hell Bridge frozen external numerical portability test
+
+## Disposition
+Retain the R62 scientific manuscript and R63 reproduction capsule unchanged. This is an executed external apparatus-level numerical test of the additive-query branch, not a new geometry theorem, full waveform-area validation, damage detector, safety assessment, or independent bridge-population validation. R64-E1 (UPC) remains separate. No changes to Dr Hussein's original manuscript or MZ114/56H5.
+
+## Source admission and access
+Svendsen et al., Hell Bridge Test Arena, Zenodo version DOI 10.5281/zenodo.14632942 (CC BY 4.0), published processed/resampled acceleration at 100 Hz. Original data_100Hz.h5 (2,516,465,736 bytes), Drive ID 1uKx5ctVO88rqH7enTgdaVga5xtloXz0H, original MD5 43406591cd7f8b8bd1b0b868d3312e38, SHA-256 057e8c97b67824564ab7bbc7acce23dd4bf9c3eae813637d2ac2c1721f09331d. These original-file hashes are inherited from the prior acquisition/partition audit and source registry; the full original HDF5 was NOT rehashed in this run. The exact shared partition manifest SHA-256 fdc02ec3394d58b6aa907e7c06d3c54a3697367d24c0fc3fb962f94a6e8bb585 is included. Twelve original partition ZIPs (575,502,382 bytes) were downloaded temporarily from the shared folder; their full SHA-256 and MD5 and all 26 selected NPY member hashes were verified. The selected tiles span their complete original channel vectors. A temporary sparse HDF5 view with the original 50 root-group names and 26 selected channels was constructed for the unchanged bridge runner; this was not a byte-identical reconstruction of the full HDF5. No raw source signals included in the new deliverable or newly copied to Drive. Source access and provenance remain with the shared project.
+
+## Frozen protocol and numerical admission
+Same R64-E2 selection, same exact R61 arithmetic and R64-E1 parent builder. One calibration recording MVS_P2_UDS_NM_Z_01; first 12 eligible distinct noncalibration filename series, MVS_P1_DS1 through DS6, both Y and Z sweep excitation. All 12 admitted, no failed or replaced recordings, 13 distinct pair fingerprints. Only AG01/y and AG02/y acceleration channel samples, first 10,001 contiguous native rows per recording (100 seconds on the published 100 Hz grid); 120,012 distinct evaluation rows. Metadata confirms six documented imposed-damage state labels, two test dates (2020-09-23 and 2020-09-24), one excitation position P1, sweep mode, variable wind and train-passing flags; separate calibration on 2020-09-27 at P2 in noise mode. Labels were not used to tune tolerances or predict damage. All tests are constructed within-record comparisons on ONE bridge, not independent structures. The pair difference is a measured-channel numerical descriptor, not an inferred displacement, calibrated damage magnitude or safety threshold. The tolerance is 1% of the larger calibration channel span, with prespecified 5% sensitivity; the rule is unchanged, but the numeric tolerance is calibrated on this apparatus. No test-driven tuning.
+
+## Results
+| Policy | Comparisons | Independent initially decided | Coupled initially decided | Independent rows | Coupled rows | Independent bytes | Coupled bytes | Byte reduction | Parent knots / rows |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Primary 1% | 4320 | 982 | 1531 | 1131805 | 764537 | 22567688 | 15404181 | 31.7423% | 72720/120120 |
+| Sensitivity 5% | 4320 | 181 | 327 | 2540888 | 1838780 | 49630938 | 36209756 | 27.0420% | 27365/120120 |
+| Both policies | 8640 | 1163 | 1858 | 3672693 | 2603317 | 72198626 | 51613937 | 28.5112% | not pooled |
+
+Every initial certificate and every completed comparison agrees with the source under the declared independent-row information model. All 492 wrong held-only estimates abstained under coupled bounds. Coupled one-shot retrieval reduced bytes in 5710 comparisons and tied in 2930; no increases observed. All 12 evaluation records have positive aggregate savings (25.7589–30.5678%). DS4 Z has no initially decided queries under either method; still fewer additional bytes. Retention counts sum parent-local rows with duplicated shared decile endpoints, not unique full-record samples. All three metrics have lower aggregate query bytes. Direct trusted ternary answers at the same coupled initial stop total only 1,119,030 bytes; they are preferable if row evidence is not required. The byte results exclude the common held representation, source access, CPU, network framing, actual latency and human time; do not infer total bandwidth or general codec superiority. The 5% sensitivity is not an engineering recommendation. The completion decision's correctness is a conditional verification result, not predictive accuracy.
+
+## Verification
+12/12 complete batch hashes (SHA-256 and MD5), 26/26 selected payload hashes, 13/13 numerical source admissions, 240 parent witnesses, 8640 comparisons; 500 synthetic cases / 7500 arithmetic checks / 3002 smaller-subset exclusions and 720 synthetic transfer comparisons. Independent audit recomputes all 8640 exact raw contrasts from original-channel prefixes using prefix sums, recorded exact scales and held-data thresholds; 115022 assertions passed, including interval containment, labels, ledger identity and summary aggregation. It does not independently regenerate parent waveforms, threshold selection, interval endpoints or serialization. A second full frozen replay was not run. The existing Colab notebook for direct-original HDF5 remains an optional source-route parity check; no user action is necessary for this executed partition-route test.
+
+## Reproduction
+Original shared data: PRIVATE_INPUT_LOCATOR_REMOVED
+Existing partition folder: PRIVATE_INPUT_LOCATOR_REMOVED
+Latest data indexes: PRIVATE_INPUT_LOCATOR_REMOVED
+Retrieve ONLY the twelve ZIPs listed in results/batch_verification.csv by their existing Drive IDs, into a temporary directory. The included original PARTITION_MANIFEST.json is pinned. Use Python with assertions enabled, NumPy and h5py:
+`python replay_partition.py --manifest PARTITION_MANIFEST.json --batches /path/to/selected-zips --output /path/to/new-results`
+`python audit_bridge.py --manifest PARTITION_MANIFEST.json --batches /path/to/selected-zips --output /path/to/new-results`
+`python verify_bundle.py`
+Environment recorded in environment.json. Preserve negative results. No large source file or derived full HDF5 is included. Do not reinterpret source-partition validity as general scientific admission.
+
+## Scientific decision
+KEEP as focused evidence of external transfer of the existing additive decision certificate from mechanical telemetry to recorded structural vibration signals. This supports a stronger portability claim than the prior same-cohort results; it does not validate all geometric propositions or demonstrate general field performance. Do not expand to a damage-diagnosis paper. LUMO remains unevaluated, UPC acquisition remains partial. The publication integration decision is separate; R62/R63 remain unchanged.

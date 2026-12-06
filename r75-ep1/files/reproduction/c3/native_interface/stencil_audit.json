@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "n": 17,
+  "edges": 16,
+  "before": "23/256",
+  "after": "0",
+  "peak": "0",
+  "edge_violations": 0,
+  "scope": "native adjacent local determinant only; no chord closure, arbitrary overlapping window sum, or compression comparison"
+}

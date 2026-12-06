@@ -1,0 +1,65 @@
+{
+  "status": "PRIVATE_AUTHOR_REVIEW_CANDIDATE",
+  "manuscript_baseline": "R60",
+  "supporting_evidence": "R61-Q1",
+  "manuscript_pages": 27,
+  "supplement_pages": 74,
+  "combined_pages": 101,
+  "main_changed_pages": [
+    1,
+    2,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "historical_supplement_raster_match": "72/72",
+  "clean_source_build_text_and_raster_parity": "101/101",
+  "combined_text_and_raster_parity": "101/101",
+  "numbered_propositions": 10,
+  "main_numbered_equations": 18,
+  "references": 48,
+  "new_numbered_propositions": 0,
+  "new_numbered_equations": 0,
+  "new_tables": 1,
+  "new_figures": 0,
+  "source_env_counts_old": {
+    "proposition": 10,
+    "equation": 18,
+    "table": 73,
+    "figure": 16
+  },
+  "source_env_counts_new": {
+    "proposition": 10,
+    "equation": 18,
+    "table": 74,
+    "figure": 16
+  },
+  "historical_source_files_unchanged": 39,
+  "changed_historical_files": [
+    "README.md",
+    "manuscript.tex",
+    "references.tex",
+    "supplement.tex"
+  ],
+  "undefined_references_or_citations": 0,
+  "overfull_boxes": 0,
+  "Type3_fonts": 0,
+  "all_fonts_embedded": true,
+  "R61_ledger_audit": "35,280 comparisons; summary.json and metric_summary.csv byte-identical",
+  "R61_synthetic_replay": {
+    "cases": 500,
+    "checks": 7500,
+    "smaller_subsets_checked": 3002,
+    "tighter_ranges": 838,
+    "matches_prior": true
+  },
+  "prior_smoke_replay": 2520,
+  "new_full_raw_replay": false,
+  "R60_payload_hashes": "9/9 PASS",
+  "R59_and_R36_dependency_hashes": "PASS",
+  "R60_original_outer_complete_archive": "NOT_RECOVERED_IN_CURRENT_ENVIRONMENT",
+  "alternate_component_wrapper": "syntax checked; component hashes checked separately; not run end-to-end",
+  "Drive_upload": "not performed"
+}

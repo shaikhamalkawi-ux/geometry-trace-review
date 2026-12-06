@@ -1,0 +1,13 @@
+{
+  "scope": "synthetic absolute pointwise correction only; no signed-area comparator or compression benchmark",
+  "package_version": "1.0.0rc1",
+  "archive_release": "1.0.0rc1.post1",
+  "n": 65,
+  "pointwise_tolerance": "1/32",
+  "before_max_exact": "1/8",
+  "after_max_exact": "1/32",
+  "before_violation": true,
+  "corrected_values_changed": 40,
+  "correction_nonzero": 40,
+  "pass": true
+}

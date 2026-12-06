@@ -1,0 +1,24 @@
+# 56H4 — R69-A3: Source-side byte-bound dispatch audit
+
+**Status:** retrospective engineering extension; R69 remains unchanged. No new live network measurements, raw-source replay, or independent external validation. No Colab required.
+
+## Research question and decision
+Can source-side selection between direct original-row evidence and held-representation/certificate-assisted review avoid a learned apparatus classifier? Under the frozen A1 encoding and available serialized quotes, a planned-retrieval upper bound proves when certificate-assisted review is cheaper. Otherwise direct review is used. This establishes a conditional byte-cost decision, not a new general compression theorem.
+
+## Inputs and rule
+Use the exact encoded held-parent payload length H and direct-support payload length S; common metadata cancels. A1's raw-or-gzip codec guarantees a nonempty request and response each have a 40-byte header and 5-byte frame overhead, with 4-byte row identifiers in requests and 20-byte response records. For q planned retrieval rows, 10 <= B(q) <= 90+24q if q>0; B(0)=0. Let L,U denote these bounds. Use DIRECT_PROVEN if H+L>=S; COUPLED_PROVEN if H+U<S; otherwise HOLD_DIRECT (conservative direct fallback). No apparatus identity, historical training, or realized online response byte count is passed to the decision rule. The source must already obtain H,S and q; preparation time, serialization of the quotes, and any extra proposal/dispatch messages are not included. The count-only variant uses qmax=min(n-k,m), zero lower bound; it certifies no coupled selections. A cheap direct rejection H>=45+16m needs no direct payload serialization quote. The planned count q is available only after forming the request plan; it is not free client-side metadata.
+
+## Results (all 5,520 existing A1 workloads; 7 records, 120 parent-policy instances)
+- Always direct: 94,432,041 bytes; always coupled: 165,822,661 bytes.
+- A2 same-apparatus historical selection: 90,995,826 bytes.
+- New planned-bound rule: 90,303,323 bytes, saving 4,128,718 bytes (4.372157963%) versus direct. It captures 99.950299835% of the two-mode hindsight oracle's saving (oracle cost 90,301,270 bytes; regret 2,053 bytes; four missed favorable workloads).
+- 2,860 DIRECT_PROVEN; 1,131 COUPLED_PROVEN; 1,529 HOLD_DIRECT. Zero losses against direct **before extra dispatch costs**. Summed certified minimum saving is 4,114,615 bytes, versus realized retrospective saving 4,128,718 bytes. The aggregate extra byte budget to break even is 747.956159 bytes per workload if charged across all workloads; this is not a latency or CPU budget. A nonzero overhead can cause losses for individual direct/fallback workloads. To preserve strict per-workload saving when dispatch incurs a known extra byte cost, add it to the upper bound and compare against the relevant baseline costs.
+- Bridge: 2.264652%; Jacket: 0%; Pamy2: 53.343294% savings versus direct. These are dataset- and encoding-conditional results, not an unseen-device generalization result. All 1,840 Jacket workloads choose direct. Count-only gate has zero aggregate savings; the precomputed request plan is necessary for the observed gain.
+
+## Verification and reproducibility
+`python run.py --evidence evidence --out results_new`
+`python audit.py --evidence evidence --out results_new`
+Python standard library only. Use unchanged evidence archives included here. The A1 and A2 source ledgers are byte-identical. A1/A2 manifest entries 20/9 verified; nested service archive manifests 30/42/26 verified. Separately implemented audit matched all 5,520 original trial rows at repeat zero and all 120 parent-policy identities; checked 226,323 ledger predicates plus 320 synthetic codec-frame cases. Four output files matched byte-for-byte on repeat execution. The archived original service results are prior measurements; the new dispatch is a retrospective calculation, not a new service measurement. See `results/QA.json` and `results/independent_audit.json`. SHA256SUMS covers package files except itself. Do not redistribute private archive contents without clearing source rights.
+
+## Claim disposition
+KEEP: exact framing bound under A1 codec; conservative source-side selection; retrospective byte comparison and negative count-only result. HOLD: operational latency benefit, setup-cost break-even, prospective performance, unseen-device validation, multi-session amortization, QPET/Compression Safeguards head-to-head execution. REMOVE: universal superiority or a claim that the 99.95% oracle-capture figure is a percentage reduction in total data. R60/R63 recovery and Pamy2 license remain unresolved. Recommend a concise cold-start discussion covering A1 and A3, and keep A2 diagnostic in the supplement, rather than expanding the theorem count. R69 manuscript is unchanged in this package.

@@ -1,0 +1,19 @@
+{
+  "status": "PASS_LOCAL_WEIGHTED_PAMY_PILOT",
+  "records": 2,
+  "distinct_source_rows": 9128,
+  "parents": 20,
+  "queries": 720,
+  "historical_abs_square_signs_matched": 480,
+  "historical_abs_square_signs_tested": 480,
+  "historical_exceedance_signs_matched_diagnostic": 240,
+  "unweighted_sign_disagreements": 0,
+  "distinct_workloads": 920,
+  "actual_trials": 11040,
+  "query_completions": 25920,
+  "interval_scan_checks": 17188,
+  "received_row_bit_checks": 852896,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+}

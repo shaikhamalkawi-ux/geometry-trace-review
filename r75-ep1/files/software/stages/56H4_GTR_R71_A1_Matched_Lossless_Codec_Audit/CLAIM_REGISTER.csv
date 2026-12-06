@@ -1,0 +1,9 @@
+claim,status,boundary
+Matched codec gate savings 3.41-4.59 percent,KEEP,Five tested byte profiles on same 5520 alternatives before extra costs
+Pamy2 48.38-54.88 percent cohort savings,KEEP,Two selected Pamy2 segments only
+No Jacket savings across all five profiles,KEEP,Existing two Jacket recordings and declared tolerance policies
+Gzip gate exact reproduction,KEEP,5520 original workloads and byte ledger matched
+Lossless frame roundtrip,KEEP,55590 checks on 11118 distinct parent-frame bodies
+Alternative codec timing or end-to-end gain,HOLD,Not measured
+Direct QPET/Safeguards superiority,HOLD,Original programs not executed
+General superiority across all codecs or devices,REMOVE,Unsupported

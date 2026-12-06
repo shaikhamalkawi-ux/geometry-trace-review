@@ -1,3 +1,13 @@
+# Geometry Trace Review — R75-EP1 public companion
+
+This repository now hosts the R75 scientific baseline and compact R75-EP1 reproducibility evidence. The original R26–R31 applications remain unchanged.
+
+**Try the practical example:** [Application on GitHub Pages](https://shaikhamalkawi-ux.github.io/geometry-trace-review/app.html) (Pages enabled; this release's deployment is subject to hosting verification). If the live page is unavailable, [download the standalone app.html](./app.html) using GitHub's Download raw file control and open it in Chrome/Edge. Click **Run built-in verified example**. The source-bound R38 engine is unchanged; a guided one-click interface loads the 600-row synthetic trace and verifies its selected strong contract and window 60:100. See [browser QA](r75-ep1/APPLICATION_QA.json). This demonstrates sampled geometry review, not the complete recipient-side evidence service or a safety/physical diagnosis.
+
+**[R75-EP1 reproducibility evidence](r75-ep1/README.md)** includes the full 91-page appendix, relocated narrative, 142 Python scripts, eleven original DaRUS MAT recordings (CC BY 4.0), preserved result ledgers and matched comparator archives. Larger binary files are split losslessly; run the documented preparation command to restore and verify the complete 930-file evidence tree. All 88 new adapted archives and 66 historical R44 selections are retained. Public access does not grant a new software license. Third-party QPET/Safeguards code and binaries, unpublished main manuscript, and rights-pending original recordings are not redistributed. See [source and rights information](r75-ep1/files/THIRD_PARTY.md) and [release status](r75-ep1/files/LICENSE_STATUS.md). The manuscript itself remains under author review.
+
+## Historical releases (preserved verbatim)
+
 ## Current publication-closure companion: R31
 
 [Download the pinned standalone R31 HTML](https://github.com/shaikhamalkawi-ux/geometry-trace-review/blob/3c2997e8fe3cd0ae6500123ffd5bf0f2c0d56ae1/review-r31.html) and open it locally. R31 keeps the R30 numerical core and GTR-review-v3 archive format unchanged. It explicitly separates exact selected-value preservation, whole-record nonzero-reference eligibility, the direct and strong predicates, and compressed-certificate issuance. Zero references never receive a nonzero-area sign claim. The synthetic Excel and CSV examples are built in. All R30 files and links remain available. SHA-256 of the tested R31 HTML: `9ec10789a7cb67d87cf961122b5906c8d067de3ec8638603922d45966886da85`.

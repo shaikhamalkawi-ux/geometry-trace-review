@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": 899155,
+  "frame_rows": 23688,
+  "profile_workload_rows": 27600,
+  "original_gzip_gate_rows": 5520,
+  "r71_manifest_entries": 23,
+  "r71_sha256": "8e2846f044793f3a98968e358923e3283f0f770cbd049129714ac8a97ec9f0d8",
+  "scope": "Independent arithmetic/ledger verification; not second analyst or second raw encode run."
+}

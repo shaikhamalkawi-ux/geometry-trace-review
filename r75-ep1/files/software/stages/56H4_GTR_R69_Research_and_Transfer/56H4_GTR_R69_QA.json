@@ -1,0 +1,253 @@
+{
+  "manuscript": {
+    "pages": 29,
+    "clean_render_and_text_parity_pages": 29,
+    "old_render_identical_pages": [
+      7
+    ],
+    "blank_pages": [],
+    "type3_fonts": 0
+  },
+  "supplement": {
+    "pages": 83,
+    "clean_render_and_text_parity_pages": 83,
+    "old_render_identical_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "blank_pages": [],
+    "type3_fonts": 0
+  },
+  "combined_pages_verified": 112,
+  "status": "PASS",
+  "scope": "Integration of existing local service evidence; no fresh timing measurements in R69.",
+  "source_diff": {
+    "preserved_exact_environments": {
+      "proposition": 10,
+      "proof": 10,
+      "equation": 18
+    },
+    "references": 50,
+    "changed": [
+      "README.md",
+      "manuscript.tex",
+      "supplement.tex"
+    ],
+    "new": [
+      "local_service_supplement.tex"
+    ],
+    "unchanged_old_files": 44
+  },
+  "integration_audit": {
+    "status": "PASS",
+    "trial_rows_checked": 66240,
+    "aggregate_cells_checked": 90,
+    "query_completions_in_recorded_trials": 155520,
+    "distinct_source_rows": 237325,
+    "cohorts": [
+      {
+        "apparatus": "Bridge",
+        "records": 3,
+        "source_rows": 30003,
+        "timed_trials": 33120,
+        "query_completions": 77760,
+        "nonempty_transfers": 27494
+      },
+      {
+        "apparatus": "Jacket",
+        "records": 2,
+        "source_rows": 198194,
+        "timed_trials": 22080,
+        "query_completions": 51840,
+        "nonempty_transfers": 10728
+      },
+      {
+        "apparatus": "Pamy2",
+        "records": 2,
+        "source_rows": 9128,
+        "timed_trials": 11040,
+        "query_completions": 25920,
+        "nonempty_transfers": 2320
+      }
+    ],
+    "scope": "Recorded ledger aggregation; does not rerun TCP timing experiments. A2 supersedes A1 in combined totals."
+  },
+  "audit_replays": {
+    "A2_ledger_replay": {
+      "status": "PASS",
+      "ledger_checks": 468835,
+      "records": 3,
+      "extension_records": 2,
+      "archived_comparisons": 2160,
+      "initial_intervals": 4320,
+      "final_intervals": 22517,
+      "synthetic_unique_checks": 2000,
+      "timed_trials": 33120,
+      "verified_completions": 77760,
+      "extension_trials": 22080,
+      "extension_completions": 51840,
+      "same_bytes_coupled_scan_prefix_hybrid_groups": 5520,
+      "A1_summary_matches": 24,
+      "scope": "Independent ledger accounting and deterministic byte comparison; not an independent live network execution or proof of all recorded timings."
+    },
+    "A3_ledger_replay": {
+      "status": "PASS",
+      "ledger_checks": 312030,
+      "records": 2,
+      "archived_comparisons": 1440,
+      "initial_intervals": 2880,
+      "final_intervals": 16239,
+      "synthetic_unique_checks": 2000,
+      "timed_trials": 22080,
+      "verified_completions": 51840,
+      "same_bytes_coupled_scan_prefix_hybrid_groups": 3680,
+      "scope": "Independent ledger accounting and deterministic byte comparison; not an independent live network execution or proof of all recorded timings."
+    },
+    "A4_synthetic_replay": {
+      "status": "PASS",
+      "metric_cases": 3600,
+      "checks": {
+        "scan_equal": 3600,
+        "separate_equal": 3600,
+        "extrema_enumerated": 1200,
+        "truth_contains": 3600,
+        "disclosure_narrows": 3600,
+        "affine_time": 3600,
+        "uniform_regression": 3600,
+        "invalid_rejected": 14,
+        "exact_tie": 447,
+        "unweighted_counterexample": 1
+      },
+      "total_checks": 23262,
+      "seed": 6804
+    },
+    "A4_rational_replay": {
+      "status": "PASS",
+      "checks": {
+        "batch_hash": 2,
+        "npz_metadata_hash": 2,
+        "source_shape": 2,
+        "time_diagnostics": 2,
+        "historical_parent_link": 20,
+        "fresh_knots": 20,
+        "fresh_base": 20,
+        "exact_error": 20,
+        "source_containment": 9146,
+        "query_link": 720,
+        "direct_intervals": 720,
+        "source_truth": 720,
+        "initial_verdict": 720,
+        "threshold": 720,
+        "historical_sign": 720,
+        "unweighted_diagnostic": 720,
+        "request_sets": 720,
+        "exact_completion": 1440,
+        "trial_design": 920,
+        "wire_accounting": 11040,
+        "trial_rows": 11040,
+        "timing_arithmetic": 11040,
+        "summary_counts": 54,
+        "summary_time": 54
+      },
+      "total_checks": 50582,
+      "historical_sign_matches": {
+        "abs": 240,
+        "exceedance": 240,
+        "square": 240
+      },
+      "unweighted_sign_disagreements": {
+        "abs": 0,
+        "exceedance": 0,
+        "square": 0
+      },
+      "note": "Independent rational parent reconstruction, direct weighted row arithmetic, deterministic expected TCP frame lengths and recorded timing aggregation. Actual packet reception bit assertions are from service run; elapsed times are not independently physically replicated by this verifier."
+    }
+  },
+  "source_manifest_entries": 48,
+  "warnings": [
+    "Pamy2 public redistribution not verified",
+    "Historical R60 and R63 replay archives not recovered",
+    "No direct QPET/Safeguards execution",
+    "No field/WAN measurement or whole-geometry service validation",
+    "Author approvals and public release pending"
+  ]
+}

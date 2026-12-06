@@ -1,0 +1,113 @@
+{
+  "records": 1,
+  "candidate_rows": 8,
+  "replays": 8,
+  "area_predicates": 88,
+  "admitted": 8,
+  "rows": [
+    {
+      "record": 0,
+      "policy": "0.000005",
+      "base": "ZFP",
+      "adapter": "component_caps",
+      "status": "PASS",
+      "replay": "PASS",
+      "area_predicates": 11,
+      "source_hash": "384c96275abbd20edf0b2ae8fc3457aa212554fc452c53eac079fe9f402e4789",
+      "archive_hash": "1e04dbb106fb02f32c96fb95ac97ad6a5d5bfcd58b058dce700a0583fa284e49",
+      "native_time": "PASS",
+      "byte_count": 175496
+    },
+    {
+      "record": 0,
+      "policy": "0.000005",
+      "base": "ZFP",
+      "adapter": "signed_sparse",
+      "status": "PASS",
+      "replay": "PASS",
+      "area_predicates": 11,
+      "source_hash": "384c96275abbd20edf0b2ae8fc3457aa212554fc452c53eac079fe9f402e4789",
+      "archive_hash": "811c32a2253621235b772c0c191dcd303d033001e10d3daa4121a47bf2080cfe",
+      "native_time": "PASS",
+      "byte_count": 128364
+    },
+    {
+      "record": 0,
+      "policy": "0.000005",
+      "base": "QPET-original-scalar",
+      "adapter": "component_caps",
+      "status": "PASS",
+      "replay": "PASS",
+      "area_predicates": 11,
+      "source_hash": "384c96275abbd20edf0b2ae8fc3457aa212554fc452c53eac079fe9f402e4789",
+      "archive_hash": "f826119ba9441646cd9274227f64c019568c67a6f90ffd0228453a8c44809707",
+      "native_time": "PASS",
+      "byte_count": 109180
+    },
+    {
+      "record": 0,
+      "policy": "0.000005",
+      "base": "QPET-original-scalar",
+      "adapter": "signed_sparse",
+      "status": "PASS",
+      "replay": "PASS",
+      "area_predicates": 11,
+      "source_hash": "384c96275abbd20edf0b2ae8fc3457aa212554fc452c53eac079fe9f402e4789",
+      "archive_hash": "24256cea9f5e2105707d6b85d88ef8e6a7e5487a172888bc7c3d9eae21914550",
+      "native_time": "PASS",
+      "byte_count": 66476
+    },
+    {
+      "record": 0,
+      "policy": "0.000020",
+      "base": "ZFP",
+      "adapter": "component_caps",
+      "status": "PASS",
+      "replay": "PASS",
+      "area_predicates": 11,
+      "source_hash": "384c96275abbd20edf0b2ae8fc3457aa212554fc452c53eac079fe9f402e4789",
+      "archive_hash": "7a637c8625429d7066c10c53c346b6becf1ae9091900905126dc17904e454a73",
+      "native_time": "PASS",
+      "byte_count": 179064
+    },
+    {
+      "record": 0,
+      "policy": "0.000020",
+      "base": "ZFP",
+      "adapter": "signed_sparse",
+      "status": "PASS",
+      "replay": "PASS",
+      "area_predicates": 11,
+      "source_hash": "384c96275abbd20edf0b2ae8fc3457aa212554fc452c53eac079fe9f402e4789",
+      "archive_hash": "c43a174b6922dc9795da6d4bc7fc6650aa74f1d557900b231b98ed01bda28f92",
+      "native_time": "PASS",
+      "byte_count": 136056
+    },
+    {
+      "record": 0,
+      "policy": "0.000020",
+      "base": "QPET-original-scalar",
+      "adapter": "component_caps",
+      "status": "PASS",
+      "replay": "PASS",
+      "area_predicates": 11,
+      "source_hash": "384c96275abbd20edf0b2ae8fc3457aa212554fc452c53eac079fe9f402e4789",
+      "archive_hash": "29a957eff0ae13d1dc041e8fa0018470749a7a45dd7ec570a2abf758773dad51",
+      "native_time": "PASS",
+      "byte_count": 109180
+    },
+    {
+      "record": 0,
+      "policy": "0.000020",
+      "base": "QPET-original-scalar",
+      "adapter": "signed_sparse",
+      "status": "PASS",
+      "replay": "PASS",
+      "area_predicates": 11,
+      "source_hash": "384c96275abbd20edf0b2ae8fc3457aa212554fc452c53eac079fe9f402e4789",
+      "archive_hash": "181daf798d0de412c932b9cd3cee6ae7d720f1aa36c9fe912910b2f7b9953e9f",
+      "native_time": "PASS",
+      "byte_count": 66476
+    }
+  ]
+}

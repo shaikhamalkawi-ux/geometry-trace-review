@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "source_trial_matches": 5520,
+  "parent_matches": 120,
+  "source_archive_manifest_entries": {
+    "56H4_GTR_R68_A2_ExactPrefix_Service_Extension_PRIVATE.zip": 30,
+    "56H4_GTR_R68_A3_UPC_Jacket_Service_Transfer_PRIVATE.zip": 42,
+    "56H4_GTR_R68_A4_NativeTime_Pamy2_Service_Pilot_PRIVATE.zip": 26
+  },
+  "ledger_predicate_checks": 226323,
+  "synthetic_frame_cases": 320,
+  "classification_counts": {
+    "DIRECT_PROVEN": 2860,
+    "HOLD_DIRECT": 1529,
+    "COUPLED_PROVEN": 1131
+  },
+  "costs_direct_coupled_gate_oracle": {
+    "all": [
+      94432041,
+      165822661,
+      90303323,
+      90301270
+    ],
+    "Bridge": [
+      29382439,
+      40721503,
+      28717029,
+      28715707
+    ],
+    "Jacket": [
+      58557112,
+      122044883,
+      58557112,
+      58557112
+    ],
+    "Pamy2": [
+      6492490,
+      3056275,
+      3029182,
+      3028451
+    ]
+  },
+  "scope": "Independent implementation of ledger checks, not independent analyst, raw replay, or prospective test."
+}

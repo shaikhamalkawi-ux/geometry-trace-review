@@ -1,0 +1,343 @@
+[
+  {
+    "record_id": 0,
+    "source": "doi-10.18419-darus-3003/Validation/SProfile/SPP_v100_xS10_xE500_a1000.mat",
+    "name": "SPP_v100_xS10_xE500_a1000.mat",
+    "sha256": "384c96275abbd20edf0b2ae8fc3457aa212554fc452c53eac079fe9f402e4789",
+    "publisher_md5": "c8b1364fb76f86c28e52122a093f04e7",
+    "raw_package": "01_Original_Data/raw_00091.zip",
+    "raw_package_url": "PRIVATE_INPUT_LOCATOR_REMOVED",
+    "hdf5_root": "rec_dSPACE593",
+    "axis_index": 2,
+    "axis_ref": "/#refs#/i",
+    "channel_indices": [
+      27,
+      28
+    ],
+    "channel_refs": [
+      "/#refs#/Vb",
+      "/#refs#/Wb"
+    ],
+    "stored_time_unit": "",
+    "stored_position_units": [
+      "",
+      ""
+    ],
+    "raster": "HostService",
+    "rows": 44076,
+    "min_dt": 0.0002500013336259599,
+    "max_dt": 0.00025000289613785753,
+    "time_sha256": "e8f5c35dbbace80ccc2d2346b0dcfecac7442ff7c6f83e70ed0bdf67d8929678",
+    "position_sha256": "40c3b800ba9a82ba770abb6f476275cf5e3b52099af3ab2963ad1f949ecc0b26"
+  },
+  {
+    "record_id": 1,
+    "source": "doi-10.18419-darus-3003/Validation/SProfile/SPP_v10_xS10_xE100_a1000.mat",
+    "name": "SPP_v10_xS10_xE100_a1000.mat",
+    "sha256": "071c8dc834617b4554ac7d7c4b25ee1697759531694ecdef6f0380df73339870",
+    "publisher_md5": "6084336db79151f329c1fbcd623ff79b",
+    "raw_package": "01_Original_Data/raw_00091.zip",
+    "raw_package_url": "PRIVATE_INPUT_LOCATOR_REMOVED",
+    "hdf5_root": "rec_dSPACE585",
+    "axis_index": 2,
+    "axis_ref": "/#refs#/i",
+    "channel_indices": [
+      27,
+      28
+    ],
+    "channel_refs": [
+      "/#refs#/Vb",
+      "/#refs#/Wb"
+    ],
+    "stored_time_unit": "",
+    "stored_position_units": [
+      "",
+      ""
+    ],
+    "raster": "HostService",
+    "rows": 76137,
+    "min_dt": 0.00024999839172323846,
+    "max_dt": 0.00024999925994961814,
+    "time_sha256": "4e28a3f845d0f7f2914477c7b30674550f4ec93c367a0ae105bf6a85760a29dc",
+    "position_sha256": "62efa0fe0980d05a37f1f1f078cc605956da42e30be2598c9e4c692ffbd1ad2f"
+  },
+  {
+    "record_id": 2,
+    "source": "doi-10.18419-darus-3003/Validation/SProfile/SPP_v1__xS10_xE15_a1000.mat",
+    "name": "SPP_v1__xS10_xE15_a1000.mat",
+    "sha256": "5270cbfd09a0fb932f98512566193a6287d1cc044ecabbfbdd570d91b3df1b6c",
+    "publisher_md5": "c388e07912302f4f29c40bc1cbf1a466",
+    "raw_package": "01_Original_Data/raw_00091.zip",
+    "raw_package_url": "PRIVATE_INPUT_LOCATOR_REMOVED",
+    "hdf5_root": "rec_dSPACE590",
+    "axis_index": 2,
+    "axis_ref": "/#refs#/i",
+    "channel_indices": [
+      27,
+      28
+    ],
+    "channel_refs": [
+      "/#refs#/Vb",
+      "/#refs#/Wb"
+    ],
+    "stored_time_unit": "",
+    "stored_position_units": [
+      "",
+      ""
+    ],
+    "raster": "HostService",
+    "rows": 43637,
+    "min_dt": 0.00024999781339829497,
+    "max_dt": 0.0002499993713627191,
+    "time_sha256": "4185ce3cac06384baf764887e6e4a8f84e6d1eec7404bd2437925ec942a4a7f8",
+    "position_sha256": "ab2990fa8a083ddd6c449f90193aa5576b4f56045ad917432059234b452e7183"
+  },
+  {
+    "record_id": 3,
+    "source": "doi-10.18419-darus-3003/Validation/SProfile/SPP_v20_xS10_xE100_a1000.mat",
+    "name": "SPP_v20_xS10_xE100_a1000.mat",
+    "sha256": "7183a39311341d2d16e695dd6bd08d34892a7a52a37047c2ea25420c7b7ba0a1",
+    "publisher_md5": "63bddad46b01a1aa29b6617572545763",
+    "raw_package": "01_Original_Data/raw_00091.zip",
+    "raw_package_url": "PRIVATE_INPUT_LOCATOR_REMOVED",
+    "hdf5_root": "rec_dSPACE591",
+    "axis_index": 2,
+    "axis_ref": "/#refs#/i",
+    "channel_indices": [
+      27,
+      28
+    ],
+    "channel_refs": [
+      "/#refs#/Vb",
+      "/#refs#/Wb"
+    ],
+    "stored_time_unit": "",
+    "stored_position_units": [
+      "",
+      ""
+    ],
+    "raster": "HostService",
+    "rows": 40221,
+    "min_dt": 0.00024999780424650453,
+    "max_dt": 0.000249999618546326,
+    "time_sha256": "8bc4de6b1f5f0e87d3fd8a4485d97fc3459e0021ef05e844c22790a2cfa52a0c",
+    "position_sha256": "92f8d5526e140c27cc75840baefdd7a5a5e800f56a2b9905de63772164ef1042"
+  },
+  {
+    "record_id": 4,
+    "source": "doi-10.18419-darus-3003/Validation/SProfile/SPP_v300_xS10_xE700_a1000.mat",
+    "name": "SPP_v300_xS10_xE700_a1000.mat",
+    "sha256": "3257c0cf02d26393f262aa6bd814f4618dedbdb8eea38848044862b846f1f7c4",
+    "publisher_md5": "85ac70fbce7886b622969b14887cbc43",
+    "raw_package": "01_Original_Data/raw_00091.zip",
+    "raw_package_url": "PRIVATE_INPUT_LOCATOR_REMOVED",
+    "hdf5_root": "rec_dSPACE586",
+    "axis_index": 2,
+    "axis_ref": "/#refs#/i",
+    "channel_indices": [
+      27,
+      28
+    ],
+    "channel_refs": [
+      "/#refs#/Vb",
+      "/#refs#/Wb"
+    ],
+    "stored_time_unit": "",
+    "stored_position_units": [
+      "",
+      ""
+    ],
+    "raster": "HostService",
+    "rows": 24881,
+    "min_dt": 0.000249998284857611,
+    "max_dt": 0.0002499991928743839,
+    "time_sha256": "85f5b69900f2dca24e86cc7e8e1de03f0d386a16dca4a1f5a6ee1866ab0229a9",
+    "position_sha256": "4f007698d164db00bbf30645ec59987da36d1aba5d5bf6f1fc5ed07c94463bd5"
+  },
+  {
+    "record_id": 5,
+    "source": "doi-10.18419-darus-3003/Validation/SProfile/SPP_v50_xS10_xE500_a1000.mat",
+    "name": "SPP_v50_xS10_xE500_a1000.mat",
+    "sha256": "5597da9846563a9821b8a4a468728c1b81204be76fdab3d820fca73c3b680603",
+    "publisher_md5": "9f26f4aad8e192f47870bed9367805a4",
+    "raw_package": "01_Original_Data/raw_00092.zip",
+    "raw_package_url": "PRIVATE_INPUT_LOCATOR_REMOVED",
+    "hdf5_root": "rec_dSPACE592",
+    "axis_index": 2,
+    "axis_ref": "/#refs#/i",
+    "channel_indices": [
+      27,
+      28
+    ],
+    "channel_refs": [
+      "/#refs#/Vb",
+      "/#refs#/Wb"
+    ],
+    "stored_time_unit": "",
+    "stored_position_units": [
+      "",
+      ""
+    ],
+    "raster": "HostService",
+    "rows": 82872,
+    "min_dt": 0.000250000799553618,
+    "max_dt": 0.00025000247192963343,
+    "time_sha256": "78c2d7d727db0b37fafdaaf2f7ed2a219709ab41d3afc5690e418ef2e610e55d",
+    "position_sha256": "ffafaec9e9026a230048a6ce33eeb68311dc4adc364c6a6c9042bbf918effea7"
+  },
+  {
+    "record_id": 6,
+    "source": "doi-10.18419-darus-3003/Validation/SProfile/SPP_v750_xS10_xE700_a1000.mat",
+    "name": "SPP_v750_xS10_xE700_a1000.mat",
+    "sha256": "8fa6bbbab5a7328ae58fd97302261112bf3864e8251b3f0708ef6e596a314b85",
+    "publisher_md5": "11f48453b0f06e1f910851b4a2071ea5",
+    "raw_package": "01_Original_Data/raw_00092.zip",
+    "raw_package_url": "PRIVATE_INPUT_LOCATOR_REMOVED",
+    "hdf5_root": "rec_dSPACE587",
+    "axis_index": 2,
+    "axis_ref": "/#refs#/i",
+    "channel_indices": [
+      27,
+      28
+    ],
+    "channel_refs": [
+      "/#refs#/Vb",
+      "/#refs#/Wb"
+    ],
+    "stored_time_unit": "",
+    "stored_position_units": [
+      "",
+      ""
+    ],
+    "raster": "HostService",
+    "rows": 17441,
+    "min_dt": 0.0002499983656889526,
+    "max_dt": 0.0002499992050388755,
+    "time_sha256": "4ddb310f68c8dd4f8c0c01eb9c35f1cbe02c21542ef9df2b658473d1901e68f8",
+    "position_sha256": "6b745bb9e9e74c26382ef23db48a1e380d9b1868436346026a34ae2e05c664df"
+  },
+  {
+    "record_id": 7,
+    "source": "doi-10.18419-darus-3003/Validation/SProfile/SPP_v750_xS10_xE700_a5000.mat",
+    "name": "SPP_v750_xS10_xE700_a5000.mat",
+    "sha256": "c6957578d7ce93fac77ea9696dc4d8818fd747bd78b70a55f0fd0b1bf71a8ed8",
+    "publisher_md5": "fd0eb0864249aa528202c0b848a3121e",
+    "raw_package": "01_Original_Data/raw_00092.zip",
+    "raw_package_url": "PRIVATE_INPUT_LOCATOR_REMOVED",
+    "hdf5_root": "rec_dSPACE589",
+    "axis_index": 2,
+    "axis_ref": "/#refs#/i",
+    "channel_indices": [
+      27,
+      28
+    ],
+    "channel_refs": [
+      "/#refs#/Vb",
+      "/#refs#/Wb"
+    ],
+    "stored_time_unit": "",
+    "stored_position_units": [
+      "",
+      ""
+    ],
+    "raster": "HostService",
+    "rows": 12961,
+    "min_dt": 0.00024999822082349965,
+    "max_dt": 0.0002499990753221937,
+    "time_sha256": "0302b3b703b6bc7edf16b0aec60ce135ecb8eff19a4ddd2376456744dbefccad",
+    "position_sha256": "b63396d60fa8c3add0008da7697268a97123e3faff00e451b895d44862e8cd5e"
+  },
+  {
+    "record_id": 8,
+    "source": "doi-10.18419-darus-3003/Validation/SineTrajectory/Sine_xS100_t10_A50_v100_f0-1.mat",
+    "name": "Sine_xS100_t10_A50_v100_f0-1.mat",
+    "sha256": "0220e41e84d40ee2aef140e0ce8cae3f5d0038296ad9ffd6b205e0a6267d7b58",
+    "publisher_md5": "a9ad8db842a0e0e99203d00577b9660d",
+    "raw_package": "01_Original_Data/raw_00092.zip",
+    "raw_package_url": "PRIVATE_INPUT_LOCATOR_REMOVED",
+    "hdf5_root": "rec_dSPACE594",
+    "axis_index": 2,
+    "axis_ref": "/#refs#/i",
+    "channel_indices": [
+      27,
+      28
+    ],
+    "channel_refs": [
+      "/#refs#/Vb",
+      "/#refs#/Wb"
+    ],
+    "stored_time_unit": "",
+    "stored_position_units": [
+      "",
+      ""
+    ],
+    "raster": "HostService",
+    "rows": 44000,
+    "min_dt": 0.0002500017211843897,
+    "max_dt": 0.0002500034729280287,
+    "time_sha256": "7e54ad667f31ebb3a0dca82c79173f5ebfd7e9e29ebdc5618c206459cd6b76cd",
+    "position_sha256": "6d1be0a3e6f538e6413078b1bbd1761aa340f150d6f730ef60be2fdfb8d9bc74"
+  },
+  {
+    "record_id": 9,
+    "source": "doi-10.18419-darus-3003/Validation/SineTrajectory/Sine_xS250_t20_A100_v100_f0-1.mat",
+    "name": "Sine_xS250_t20_A100_v100_f0-1.mat",
+    "sha256": "b44016bf8020093b11ad3b4a377ae751fa8944f90dda09f5f402b66bc75c6562",
+    "publisher_md5": "036f1b4976caa3eb0d70c5f5bde84b32",
+    "raw_package": "01_Original_Data/raw_00092.zip",
+    "raw_package_url": "PRIVATE_INPUT_LOCATOR_REMOVED",
+    "hdf5_root": "rec_dSPACE595",
+    "axis_index": 2,
+    "axis_ref": "/#refs#/i",
+    "channel_indices": [
+      27,
+      28
+    ],
+    "channel_refs": [
+      "/#refs#/Vb",
+      "/#refs#/Wb"
+    ],
+    "stored_time_unit": "",
+    "stored_position_units": [
+      "",
+      ""
+    ],
+    "raster": "HostService",
+    "rows": 84000,
+    "min_dt": 0.0002500024078244678,
+    "max_dt": 0.000250003909343377,
+    "time_sha256": "927a4685500288671b5c1ee3e7559dc7493ec25f1d620db84ebb9368d9101f5b",
+    "position_sha256": "c775781e26ef917b184e6f282b78870b12817a9f0af42e969fbe53ef87974f8f"
+  },
+  {
+    "record_id": 10,
+    "source": "doi-10.18419-darus-3003/Validation/SineTrajectory/Sine_xS250_t20_A100_v200_f0-1.mat",
+    "name": "Sine_xS250_t20_A100_v200_f0-1.mat",
+    "sha256": "4a4adbd8c1e984b33eab1a707645a329ac1f70d23ea8acda8a2b2114a0bc8be8",
+    "publisher_md5": "feae5ed3e25ff4424925d1572ec4181b",
+    "raw_package": "01_Original_Data/raw_00092.zip",
+    "raw_package_url": "PRIVATE_INPUT_LOCATOR_REMOVED",
+    "hdf5_root": "rec_dSPACE596",
+    "axis_index": 2,
+    "axis_ref": "/#refs#/i",
+    "channel_indices": [
+      27,
+      28
+    ],
+    "channel_refs": [
+      "/#refs#/Vb",
+      "/#refs#/Wb"
+    ],
+    "stored_time_unit": "",
+    "stored_position_units": [
+      "",
+      ""
+    ],
+    "raster": "HostService",
+    "rows": 84000,
+    "min_dt": 0.0002500024780260901,
+    "max_dt": 0.0002500041076700654,
+    "time_sha256": "2645916d7137ebea692db9e051e51431ea94d1838c74d9e68c509cb824a5cd72",
+    "position_sha256": "c97ece24bf6a29297a91ae1de5f347ac29548c6be6dc970bd0de742c1adc4449"
+  }
+]

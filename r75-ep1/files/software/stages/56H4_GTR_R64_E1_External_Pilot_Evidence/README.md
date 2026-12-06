@@ -1,0 +1,29 @@
+# 56H4 GTR R64-E1 — external experimental numerical portability pilot
+
+## Decision
+R62 remains the scientific manuscript; R63 remains its reproducibility companion. R64-E1 is a separate, executed, bounded external test of the R61 additive-query method. It does not validate the full geometry contract or establish a damage classifier. No new physical experiments or changes to Hussein's paper.
+
+## Source admission
+Shared MZ114 folder: PRIVATE_INPUT_LOCATOR_REMOVED UPC CORA dataset DOI 10.34810/DATA1011 v3.0 (CC0), data paper DOI 10.1016/j.dib.2024.110222. The selected five original-format `-1` CSVs match acquisition byte counts and recorded raw SHA-256/MD5; archival format checksums are not asserted to be publisher original-format hashes. Each parsed file has 99,097 finite 24-channel rows; all selected raw and pair digests distinct. The previously observed older truncated CSV is not admitted. The incomplete UPC collection and documented population/count discrepancies are not resolved. The pilot admits only the five named selected originals in `upc_source_lock.json`. No source payload is copied into the evidence bundle.
+
+The Hell Bridge file metadata matches pinned size and source hash registry (v4 DOI 10.5281/zenodo.14632942, CC BY 4.0). Its actual HDF5 bytes have not been read in this session. LUMO remains unadmitted; SMART Bridges folder had no files. No wider source admission is implied.
+
+## Executed frozen pilot
+One whole healthy experiment sets calibration span; four other complete records are tests: two healthy and two 9 Nm, level 1 at A_05. No labels used to fit numerical policies or query decisions. All selected data preserved; sample index (not an inferred physical time) used for normalized discrete comparisons. sensor_1 and sensor_4 are documented x-axis voltage responses; no physical conversion. Exact R61 query arithmetic is reused byte-for-byte. A peak-only shared-native-knot parent is verified under 1% and 5% of calibration span. Ten parent deciles, 12 pairs, three metrics and two policies produce 2,880 dependent comparisons; 396,388 unique test rows across four records. Calibration and test are recording-disjoint, not independently replicated structures.
+
+| Policy | comparisons | independent initial | coupled initial | independent rows | coupled rows | independent bytes | coupled bytes | byte saving | retained knots / parent rows |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Primary 1% | 1440 | 1425 | 1432 | 144 | 78 | 5916 | 3184 | 46.18% | 395929/396424 (99.8751%) |
+| Sensitivity 5% | 1440 | 125 | 532 | 348474 | 206923 | 5063179 | 3089582 | 38.98% | 382450/396424 (96.4750%) |
+| Pooled across both policies | 2880 | 1550 | 1964 | 348618 | 207001 | 5069095 | 3092766 | 38.99% | not pooled |
+
+Both matched completion methods give the exact source ternary label in every query. Zero incorrect initial certificates, and all 10 wrong held-only estimates abstain under coupled bounds. Byte improvements 933, ties 1947, no increases in these tested packets. Trusted direct ternary replies after the coupled initial stop use only 151,140 bytes pooled; they remain cheaper if original row evidence is unnecessary. At 1% one healthy recording has zero query bytes in both methods; no undefined percentage is fabricated. The pooled saving is dominated by 5% sensitivity. The high retention at both policies is a material negative practical result: do not claim strong vibration compression or total bandwidth savings. Costs exclude common base storage/transmission, source acquisition, CPU, network framing/latency and human time.
+
+## QA and reproducibility
+The frozen arithmetic's 500 synthetic cases yield 7,500 checks and 3,002 smaller-subset exclusions, with 720 additional synthetic comparisons of the transfer path. All 80 source-bound parents and 2,880 measured-data comparisons executed. Fresh-directory full replay produced seven byte-identical output files; see `results/clean_replay.json`. Independent ledger admission/arithmetic/aggregation audit passed 35,611 assertions. It is not an independent implementation of full source reconstruction. Run `python external_transfer.py --raw-dir <directory-with-five-locked-filenames> --output <new-directory> --workers 4` and `python audit_ledger.py <output-directory>`. Normal Python with assertions enabled; execution environment in `results/run_status.json`. The file manifest locks evidence and code; it is not external authentication.
+
+## Next test R64-E2 — not executed on real bridge measurements
+The complete Colab notebook uses the same algorithm and exact pinned bridge file ID; automatically writes results under the 56H4 project folder. Temporary local source copy is removed, no large data duplication on Drive. Calibration filename series excluded from deterministic test selection; at most 12 distinct MVS filename series, no data-dependent replacement, first 10,001 native samples at 100 Hz. These are metadata-defined series, not verified independent physical groups. A synthetic HDF5 smoke test checked calibration-series exclusion, distinct test series, 720 comparisons per admitted record and a missing-channel HOLD. Notebook schema/code syntax passed; authenticated Drive execution and actual HDF5 schema/data remain untested. See `BRIDGE_PROTOCOL.md`, `bridge_runner.py` and `bridge_synthetic_smoke.json`. No bridge result or field validation asserted. Integrate only after scientific admission review of the real run.
+
+## Remaining gates
+Retain R62/R63 unchanged; no new data request. Run the supplied Colab notebook with the account authorized to read the shared source and write to 56H4. Check actual source schema and all frozen test outcomes before any manuscript change. Project-specific evidence remains separate from MZ114/56H5. No public release or journal submission.

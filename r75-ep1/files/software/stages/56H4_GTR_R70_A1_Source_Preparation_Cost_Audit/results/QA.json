@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "A1_manifest": 20,
+  "A3_manifest": 12,
+  "records": 7,
+  "parent_instances": 120,
+  "initial_exact_query_checks": 4320,
+  "parent_timing_rows": 240,
+  "workload_timing_rows": 11040,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "totals": {
+    "level": "all",
+    "group": "all",
+    "n": 5520,
+    "direct_bytes": 94432041,
+    "selected_bytes": 90303323,
+    "saving_bytes": 4128718,
+    "saving_pct": 4.3721579627829925,
+    "coupled_choices": 1131,
+    "direct_quote_median_ms": 0.3144755,
+    "prepared_extra_s": 0.2675391,
+    "prepared_median_extra_ms": 0.00133375,
+    "prepared_break_even_Mbit_s": 123.45763292169258,
+    "shared_extra_s": 10.2983863205,
+    "shared_median_extra_ms": 0.4758518913043478,
+    "shared_break_even_Mbit_s": 3.207273739017819,
+    "fresh_extra_s": 461.686511243,
+    "fresh_median_extra_ms": 19.24035175,
+    "fresh_break_even_Mbit_s": 0.07154149665554214
+  }
+}

@@ -1,0 +1,6 @@
+claim,decision,boundary
+Matched codec robustness,Keep,Same frame evidence and profiles
+Measured codec stage timings,Keep,Local observations summed over alternatives
+Adaptive cost crossing,Keep diagnostic,Serial conditional model only
+Universal Zstd3 superiority,Hold,Workload and implementation dependent
+Full latency or external algorithm superiority,Hold,Not measured

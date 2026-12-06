@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "selected_entries": 132,
+  "unique_archives": 88,
+  "area_checks": 1452,
+  "source_files": 11,
+  "source_rows": 554226,
+  "candidate_rows": 398,
+  "scope": "Independent exact decoded-output verification of selected entries; not independent proposer, not an execution of QPET or Compression Safeguards",
+  "pdf_render_parity": {
+    "manuscript": 22,
+    "supplement": 24
+  },
+  "relative_to_R43": {
+    "manuscript": {
+      "old": 22,
+      "new": 22,
+      "changed_existing": [
+        1,
+        2,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "added": []
+    },
+    "supplement": {
+      "old": 22,
+      "new": 24,
+      "changed_existing": [],
+      "added": [
+        23,
+        24
+      ]
+    }
+  },
+  "combined_pages": 46,
+  "reference_preamble_unchanged": true,
+  "browser_runtime_recheck": "BLOCKED: Chromium administrator policy prevented file:// and local intercepted HTTPS navigation; historical R38 checks unchanged; public Pages not independently accessible",
+  "official_QoI_frameworks": "NOT EXECUTED: pip no matching packages; git DNS blocked; no superiority claimed",
+  "reviewer_access": "Private staged; external access and licenses pending",
+  "visual_review": "Changed existing main pages and two appended supplement pages visually inspected; existing supplement pages identical",
+  "fresh_extracted_replay": "10/11 records completed before wall-clock limit; final record separately rechecked from same extracted archive, 12/12 selected rows byte-identical to original ledger. All 11 verified in split execution; single invocation not completed.",
+  "r43_author_review_sha256": "94c4fad179ac6a0a4efeef89d7c70d2a1aa7ab0ae3eca28f4c5115db30bd8752",
+  "package_dependencies": "R42 reviewer replay A and R38 historical B retained, unchanged",
+  "browser_html_sha256": "dbb46d48e0dc35e9c92cbbba5dba0db92e85349cddecb306af76f00de760f73e"
+}

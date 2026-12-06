@@ -1,0 +1,23 @@
+{
+  "scientific_environment_identity": {
+    "equation": 18,
+    "proposition": 10,
+    "proof": 10,
+    "table": 10,
+    "figure": 3
+  },
+  "reference_count": 50,
+  "first_appearance_order_unchanged": true,
+  "all_references_cited": true,
+  "abstract_words": {
+    "R75": 268,
+    "EP1": 226
+  },
+  "main_pages": 29,
+  "compact_supplement_pages": 5,
+  "full_appendix_pages": 91,
+  "combined_pages": 34,
+  "clean_source_render_parity": "34/34",
+  "citation_reference_gate": "PASS",
+  "scope": "editorial condensation plus previously computed paired influence diagnostics; no new numerical codec replay; pending GitHub and author clearance"
+}

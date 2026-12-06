@@ -1,0 +1,257 @@
+[
+  {
+    "path": "files/reproduction/darus/inputs/SPP_v10_xS10_xE100_a1000.mat",
+    "bytes": 3438150,
+    "sha256": "071c8dc834617b4554ac7d7c4b25ee1697759531694ecdef6f0380df73339870",
+    "parts": [
+      {
+        "path": "binary_parts/bin_03_SPP_v10_xS10_xE100_a1000.mat.part01",
+        "bytes": 1719075,
+        "sha256": "b56b898bfb4e0e994db86a49cde381105661fd8a513b0b2f7454f38fb618ab24"
+      },
+      {
+        "path": "binary_parts/bin_03_SPP_v10_xS10_xE100_a1000.mat.part02",
+        "bytes": 1719075,
+        "sha256": "d7204fc076fb9c0f053b3caacb66852498172da0caea4f1b9722d6d3a93da1a7"
+      }
+    ]
+  },
+  {
+    "path": "files/reproduction/darus/inputs/SPP_v50_xS10_xE500_a1000.mat",
+    "bytes": 3944851,
+    "sha256": "5597da9846563a9821b8a4a468728c1b81204be76fdab3d820fca73c3b680603",
+    "parts": [
+      {
+        "path": "binary_parts/bin_07_SPP_v50_xS10_xE500_a1000.mat.part01",
+        "bytes": 1972426,
+        "sha256": "99392ccfc87c5ec9a7524797123c3e47296e005d0a4f3b8b1b6a8b11ae002477"
+      },
+      {
+        "path": "binary_parts/bin_07_SPP_v50_xS10_xE500_a1000.mat.part02",
+        "bytes": 1972425,
+        "sha256": "db1af6026eea62bb0f29a0d7d664f3602528be7d241ccee03c6428f493984e4b"
+      }
+    ]
+  },
+  {
+    "path": "files/reproduction/darus/inputs/Sine_xS100_t10_A50_v100_f0-1.mat",
+    "bytes": 2492171,
+    "sha256": "0220e41e84d40ee2aef140e0ce8cae3f5d0038296ad9ffd6b205e0a6267d7b58",
+    "parts": [
+      {
+        "path": "binary_parts/bin_10_Sine_xS100_t10_A50_v100_f0-1.mat.part01",
+        "bytes": 1246086,
+        "sha256": "c4f36b1f1213bb14d9734a790ea2e56ad367c0c41d53c68692a93552d14c0896"
+      },
+      {
+        "path": "binary_parts/bin_10_Sine_xS100_t10_A50_v100_f0-1.mat.part02",
+        "bytes": 1246085,
+        "sha256": "71ee12fef4a1bed79c1607e8f958490d97772b4e9010976b0a210c59f50bfb89"
+      }
+    ]
+  },
+  {
+    "path": "files/reproduction/darus/inputs/Sine_xS250_t20_A100_v100_f0-1.mat",
+    "bytes": 4574689,
+    "sha256": "b44016bf8020093b11ad3b4a377ae751fa8944f90dda09f5f402b66bc75c6562",
+    "parts": [
+      {
+        "path": "binary_parts/bin_11_Sine_xS250_t20_A100_v100_f0-1.mat.part01",
+        "bytes": 2287345,
+        "sha256": "2e9849b89120d9e909446687fcd9b5b7747a971f84612deb3c83626d59abbd89"
+      },
+      {
+        "path": "binary_parts/bin_11_Sine_xS250_t20_A100_v100_f0-1.mat.part02",
+        "bytes": 2287344,
+        "sha256": "6b8873aa378f5eb6b6cd0c60f05e926f4bf60acc9eaa49eb8ad6b76f47452c7a"
+      }
+    ]
+  },
+  {
+    "path": "files/reproduction/darus/inputs/Sine_xS250_t20_A100_v200_f0-1.mat",
+    "bytes": 4574459,
+    "sha256": "4a4adbd8c1e984b33eab1a707645a329ac1f70d23ea8acda8a2b2114a0bc8be8",
+    "parts": [
+      {
+        "path": "binary_parts/bin_12_Sine_xS250_t20_A100_v200_f0-1.mat.part01",
+        "bytes": 2287230,
+        "sha256": "ddbdb5a75acbfeb213c1a9c3a99dccaa48b5516199c752ebc399bf5c26abf399"
+      },
+      {
+        "path": "binary_parts/bin_12_Sine_xS250_t20_A100_v200_f0-1.mat.part02",
+        "bytes": 2287229,
+        "sha256": "02f8bd0311f4e54a203b91eff0df0e0a37db07a92bf855f31fe486a2da7f1eb6"
+      }
+    ]
+  },
+  {
+    "path": "payloads/waveform_payloads_01.zip",
+    "bytes": 4256138,
+    "sha256": "fc71939b9960d50e132ab75c808cfaeda2d041e3f9d0669486b5ecd102a9912a",
+    "parts": [
+      {
+        "path": "binary_parts/bin_13_waveform_payloads_01.zip.part01",
+        "bytes": 2128069,
+        "sha256": "8f2736e2b58493dd8bba80382050e61e9b768d14b378333a84e61e59abf724a3"
+      },
+      {
+        "path": "binary_parts/bin_13_waveform_payloads_01.zip.part02",
+        "bytes": 2128069,
+        "sha256": "00871ddb22c81642efabd020e843c90befd3ab856985f8e533500878c793d290"
+      }
+    ]
+  },
+  {
+    "path": "payloads/waveform_payloads_02.zip",
+    "bytes": 4296741,
+    "sha256": "da35ee70e5632f410c789dc06bc9fd457bfb2702d47c5705b9d2bdeda8156463",
+    "parts": [
+      {
+        "path": "binary_parts/bin_14_waveform_payloads_02.zip.part01",
+        "bytes": 2148371,
+        "sha256": "eccc9120f91ef16f2d176f495be94b82ec1d0a941babe68ee01b4b7a26633df9"
+      },
+      {
+        "path": "binary_parts/bin_14_waveform_payloads_02.zip.part02",
+        "bytes": 2148370,
+        "sha256": "0f948c0b08853ebe66ebb6752f0b6eeaf263561b0f18b0f54b8ee05c15df2e85"
+      }
+    ]
+  },
+  {
+    "path": "payloads/waveform_payloads_03.zip",
+    "bytes": 4257603,
+    "sha256": "ee79e6b79c21936a940b8618459dc6774e72b60c7b15c852c48ebe7518961cd5",
+    "parts": [
+      {
+        "path": "binary_parts/bin_15_waveform_payloads_03.zip.part01",
+        "bytes": 2128802,
+        "sha256": "379adc843379219c5cac191294b6f400c8d1539dd684a1f9f8f7e38790df08e5"
+      },
+      {
+        "path": "binary_parts/bin_15_waveform_payloads_03.zip.part02",
+        "bytes": 2128801,
+        "sha256": "f3d88313bbdc7b03ea4970be2cb1c3843da6e1925efdde059eeba290f59bb196"
+      }
+    ]
+  },
+  {
+    "path": "payloads/waveform_payloads_04.zip",
+    "bytes": 4204798,
+    "sha256": "4624eee50adafb25f15c1b71851bb2a8049253568f42e66b823a57eafd10f16d",
+    "parts": [
+      {
+        "path": "binary_parts/bin_16_waveform_payloads_04.zip.part01",
+        "bytes": 2102399,
+        "sha256": "7f6c6c67e7a260efbc6cfd8b77a9ce278b4b5f4e90592ed274c91e992c2faecc"
+      },
+      {
+        "path": "binary_parts/bin_16_waveform_payloads_04.zip.part02",
+        "bytes": 2102399,
+        "sha256": "b3c565dccad0a873e75be400e8c4500d32c2da3fa747c663452ebd5e4f5982c6"
+      }
+    ]
+  },
+  {
+    "path": "payloads/waveform_payloads_05.zip",
+    "bytes": 4265699,
+    "sha256": "d7173b8e82400a1ff3846722132d2cad8d74a20c81433d9575f6645511066b47",
+    "parts": [
+      {
+        "path": "binary_parts/bin_17_waveform_payloads_05.zip.part01",
+        "bytes": 2132850,
+        "sha256": "9ae3f75a706a225417d6f000cf0bbef1f0f93d32e0720addec1249997d3782db"
+      },
+      {
+        "path": "binary_parts/bin_17_waveform_payloads_05.zip.part02",
+        "bytes": 2132849,
+        "sha256": "d45d35115983f5f4d83654c5550956788983f3eab6400c0d55294bc1386d6e85"
+      }
+    ]
+  },
+  {
+    "path": "payloads/waveform_payloads_06.zip",
+    "bytes": 4196269,
+    "sha256": "03933793d94e8cf1592fc4146b2d136f5d048907a575a787a67e15942354486f",
+    "parts": [
+      {
+        "path": "binary_parts/bin_18_waveform_payloads_06.zip.part01",
+        "bytes": 2098135,
+        "sha256": "43040e72518711d146c4d7431ae022608c4e62e870d222157d6d71d9ed7ca06d"
+      },
+      {
+        "path": "binary_parts/bin_18_waveform_payloads_06.zip.part02",
+        "bytes": 2098134,
+        "sha256": "e81bb6a99bb3ee73f814aedddb9a969af0953b7ab446ba458e93b84ad80ee67e"
+      }
+    ]
+  },
+  {
+    "path": "payloads/waveform_payloads_07.zip",
+    "bytes": 4170267,
+    "sha256": "7fcb2ecd6faf232528ae536cd1e2644d2d7eb027f16d13c23d4ca7b41b23ae11",
+    "parts": [
+      {
+        "path": "binary_parts/bin_19_waveform_payloads_07.zip.part01",
+        "bytes": 2085134,
+        "sha256": "52784676d6a61a0022722f78d47f6784ea3ea613201e6e21a4c147fb0e618bcf"
+      },
+      {
+        "path": "binary_parts/bin_19_waveform_payloads_07.zip.part02",
+        "bytes": 2085133,
+        "sha256": "fe8569b21aca404c5cf8fe25304fd30594b71e8cff95156a8bc7e0e89094eb71"
+      }
+    ]
+  },
+  {
+    "path": "payloads/waveform_payloads_08.zip",
+    "bytes": 4035680,
+    "sha256": "bf68eb53234b877ee1c7b71ed39451e97f6ae5290598995190dec6dc037257ce",
+    "parts": [
+      {
+        "path": "binary_parts/bin_20_waveform_payloads_08.zip.part01",
+        "bytes": 2017840,
+        "sha256": "c750dc7a695a0a91d08a9830cae241fa2a410c9cff1c3ba1d203297e715120e8"
+      },
+      {
+        "path": "binary_parts/bin_20_waveform_payloads_08.zip.part02",
+        "bytes": 2017840,
+        "sha256": "8d8f868f6d3edd7b26330e31336e87106c6e1a7a719d90cdaedaae2ce37f7d0a"
+      }
+    ]
+  },
+  {
+    "path": "payloads/waveform_payloads_09.zip",
+    "bytes": 4013560,
+    "sha256": "f8e67ad2e0a726d413c754191f64480cc451de72e28b02f9256521ca210b3317",
+    "parts": [
+      {
+        "path": "binary_parts/bin_21_waveform_payloads_09.zip.part01",
+        "bytes": 2006780,
+        "sha256": "f17fe54bb3c9ae0222a5dd213cb7cf1c09f3169235130c64b19f8ffd960a36a5"
+      },
+      {
+        "path": "binary_parts/bin_21_waveform_payloads_09.zip.part02",
+        "bytes": 2006780,
+        "sha256": "96ef9d3eb5c7059125bd06b101ae977322a044486c76e36c93aeee953998bd68"
+      }
+    ]
+  },
+  {
+    "path": "payloads/waveform_payloads_10.zip",
+    "bytes": 3694017,
+    "sha256": "e02060da87de41c885bbf62877b4f97f8e20f946d5974e039f42269c1ac4acd2",
+    "parts": [
+      {
+        "path": "binary_parts/bin_22_waveform_payloads_10.zip.part01",
+        "bytes": 1847009,
+        "sha256": "6324cb0dbd8fb156210709664fcebdfff61b29bcf7d1f5f06f908f3e3e8a05ff"
+      },
+      {
+        "path": "binary_parts/bin_22_waveform_payloads_10.zip.part02",
+        "bytes": 1847008,
+        "sha256": "93146a2cd4828329a46215dcd0eb49a9961b3363dd20f2a0a44f37fd88bf10ff"
+      }
+    ]
+  }
+]

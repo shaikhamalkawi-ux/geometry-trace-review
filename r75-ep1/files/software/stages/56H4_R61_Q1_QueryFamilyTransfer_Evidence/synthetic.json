@@ -1,0 +1,7 @@
+{
+  "cases": 500,
+  "metrics_per_case": 3,
+  "checks": 7500,
+  "smaller_subsets_checked": 3002,
+  "tighter_ranges": 838
+}

@@ -1,0 +1,21 @@
+{
+  "status": "PASS_CONDITIONAL_FIXED_REQUEST_MODEL",
+  "checks": {
+    "a3_manifest_entries": 12,
+    "comparisons": 11520,
+    "constant_endpoint_cases": 627,
+    "external_manifest_entries": 46,
+    "identified_maxima": 22935,
+    "inherited_duals_rechecked": 1280,
+    "method_cases": 640,
+    "new_duals_rechecked": 150,
+    "nonconstant_endpoint_cases": 13,
+    "parent_policy_cases": 320,
+    "r65_manifest_entries": 13,
+    "size_cases": 23040,
+    "union_states": 28655
+  },
+  "source_sha256": "e7518e948d6b1d6133aa86ae03f19fa93698d95534acc266062acb904684ef1f",
+  "a3_sha256": "9620f791f2f3c192aa9b3152cc7e4e0d499e9a65cd2281769b7913057b81d90a",
+  "scope": "Actual worst-case over subsets of distinct frozen query identities, fixed request sets, ideal parent-local reuse; bounds apply to every feasible archived count vector. No operational workload probability, packet timing, adaptive recertification, or field validation."
+}

@@ -1,0 +1,5 @@
+claim,decision,boundary
+Source stage measurement,Keep,Existing A1 local stages only
+Deferred index stage reallocation,Keep diagnostic,Same measured stages; no new execution
+End to end latency superiority,Hold,Missing client and network costs
+New competitor superiority,Hold,No direct external competitor execution

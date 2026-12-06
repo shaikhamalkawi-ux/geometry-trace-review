@@ -1,0 +1,68 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "isolated": true,
+  "target": "/content/56H4_20261205T235020598942Z_C1V4/sg_target",
+  "modules": {
+    "numpy": "/content/56H4_20261205T235020598942Z_C1V4/sg_target/numpy/__init__.py",
+    "compression_safeguards": "/content/56H4_20261205T235020598942Z_C1V4/sg_target/compression_safeguards/__init__.py",
+    "numpy_quaddtype": "/content/56H4_20261205T235020598942Z_C1V4/sg_target/numpy_quaddtype/__init__.py",
+    "sly": "/content/56H4_20261205T235020598942Z_C1V4/sg_target/sly/__init__.py",
+    "semver": "/content/56H4_20261205T235020598942Z_C1V4/sg_target/semver/__init__.py",
+    "packaging": "/content/56H4_20261205T235020598942Z_C1V4/sg_target/packaging/__init__.py",
+    "typing_extensions": "/content/56H4_20261205T235020598942Z_C1V4/sg_target/typing_extensions.py"
+  },
+  "versions": {
+    "compression-safeguards": "1.0.0rc1",
+    "numpy": "2.4.6",
+    "numpy-quaddtype": "1.0.0",
+    "packaging": "26.4",
+    "semver": "3.2.0",
+    "sly": "0.5",
+    "typing-extensions": "4.16.0"
+  },
+  "dependency_checks": [
+    {
+      "package": "compression-safeguards",
+      "requirement": "numpy-quaddtype~=1.0",
+      "installed": "1.0.0",
+      "pass": true
+    },
+    {
+      "package": "compression-safeguards",
+      "requirement": "numpy==2.*,>=2.4.5",
+      "installed": "2.4.6",
+      "pass": true
+    },
+    {
+      "package": "compression-safeguards",
+      "requirement": "packaging>=25.0",
+      "installed": "26.4",
+      "pass": true
+    },
+    {
+      "package": "compression-safeguards",
+      "requirement": "semver~=3.0",
+      "installed": "3.2.0",
+      "pass": true
+    },
+    {
+      "package": "compression-safeguards",
+      "requirement": "sly~=0.5.0",
+      "installed": "0.5",
+      "pass": true
+    },
+    {
+      "package": "compression-safeguards",
+      "requirement": "typing-extensions~=4.12",
+      "installed": "4.16.0",
+      "pass": true
+    },
+    {
+      "package": "numpy-quaddtype",
+      "requirement": "numpy>=2.4",
+      "installed": "2.4.6",
+      "pass": true
+    }
+  ],
+  "all_pass": true
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "ledger_rows_and_group_summary_checks": 25802,
+  "matched_repeated_and_cross_run_row_bytes": 2760,
+  "counts": {
+    "results": {
+      "trials": 8280,
+      "workload_method_groups": 2760,
+      "query_completions": 19440
+    },
+    "controls": {
+      "trials": 11040,
+      "workload_method_groups": 3680,
+      "query_completions": 25920
+    }
+  },
+  "scope": "Independent aggregation and archived singleton identity checks; no new source or hardware replay, no timing reproducibility assertion."
+}

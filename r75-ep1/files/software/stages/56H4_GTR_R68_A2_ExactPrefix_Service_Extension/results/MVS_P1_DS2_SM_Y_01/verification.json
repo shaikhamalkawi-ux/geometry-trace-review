@@ -1,0 +1,33 @@
+{
+  "status": "PASS_LOCAL_LOOPBACK_EXTENSION",
+  "record": "MVS_P1_DS2_SM_Y_01",
+  "source_pair_sha256": "d943ebb23558ecdffe2969a46c2d1fd3108fb430a39586f46eac7c716d7b2d77",
+  "raw_batch_sha256": "209f4823cf70712a5eebdc6fe9382d45304dd078969ceafa3cb31b72be2779c2",
+  "tiles": [
+    {
+      "path": "/MVS_P1_DS2_SM_Y_01/acceleration/AG01/y",
+      "sha256": "c0765e9adecd27ecd8dc1df77a61a8fa98bfa0a891c4049cde5305e41f09fa47"
+    },
+    {
+      "path": "/MVS_P1_DS2_SM_Y_01/acceleration/AG02/y",
+      "sha256": "206010928188037d9591acb08e9c23e288cc3ac112ab4b54ea47e5f9f891fd24"
+    }
+  ],
+  "source_rows": 10001,
+  "parent_policies": 20,
+  "archived_queries_matched": 720,
+  "initial_interval_checks": 1440,
+  "synthetic_interval_checks": 2000,
+  "final_interval_checks": 7537,
+  "distinct_workloads": 920,
+  "methods": 6,
+  "repeats": 2,
+  "actual_timed_trials": 11040,
+  "verified_query_completions": 25920,
+  "batch_hash_ms": 185.311276,
+  "source_decode_ms": 6.97253,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "limits": "Uniform native-time bridge only; repeated fixed workload; evidence contract not an optimization of network costs; warm localhost; no raw redistribution; includes union/selection/sorting in online timing, excludes common held setup and query plan creation; trusted answer different evidence product."
+}

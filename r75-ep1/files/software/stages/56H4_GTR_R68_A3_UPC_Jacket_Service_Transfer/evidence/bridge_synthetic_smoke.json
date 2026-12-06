@@ -1,0 +1,13 @@
+{
+  "status": "PASS_SYNTHETIC_ONLY",
+  "checks": "Calibration-series exclusion, one recording per test series, exact 720 comparisons per admitted recording, missing-channel HOLD without replacement",
+  "synthetic_run_status": {
+    "status": "HOLD_PARTIAL_OR_FAILED",
+    "selected_test_records": 3,
+    "successful_test_records": 2,
+    "failed_test_records": 1,
+    "comparisons": 1440,
+    "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "claims": "Conditional numerical portability only; no damage or safety claim. Dependent constructed queries. Not independent physical trial count."
+  }
+}

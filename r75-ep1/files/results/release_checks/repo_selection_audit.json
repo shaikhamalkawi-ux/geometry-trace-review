@@ -1,0 +1,413 @@
+{
+  "provenance_rows": 909,
+  "redacted_files": 14,
+  "source_files": 11,
+  "source_rows": 554226,
+  "nested_archives_seen": 63,
+  "omitted": [
+    [
+      "C2",
+      "results/20um_qpet_identity_q0/archive_decode/0.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q0/archive_decode/0.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q0/archive_decode/1.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q0/archive_decode/1.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q0/encode/0.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q0/encode/0_combined.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q0/encode/0_input.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q0/encode/1.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q0/encode/1_combined.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q0/encode/1_input.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q0/initial_decode/0.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q0/initial_decode/0.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q0/initial_decode/1.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q0/initial_decode/1.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q3/archive_decode/0.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q3/archive_decode/0.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q3/archive_decode/1.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q3/archive_decode/1.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q3/encode/0.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q3/encode/0_combined.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q3/encode/0_input.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q3/encode/1.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q3/encode/1_combined.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q3/encode/1_input.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q3/initial_decode/0.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q3/initial_decode/0.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q3/initial_decode/1.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_qpet_identity_q3/initial_decode/1.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_safeguards_area_sufficient/archive_decode/approximation.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_safeguards_area_sufficient/archive_decode/correction.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_safeguards_area_sufficient/archive_decode/decoded.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_safeguards_area_sufficient/encode/caps.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_safeguards_area_sufficient/encode/correction.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_safeguards_area_sufficient/encode/decoded.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_safeguards_gap_only/archive_decode/approximation.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_safeguards_gap_only/archive_decode/correction.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_safeguards_gap_only/archive_decode/decoded.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_safeguards_gap_only/encode/caps.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_safeguards_gap_only/encode/correction.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/20um_safeguards_gap_only/encode/decoded.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q0/archive_decode/0.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q0/archive_decode/0.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q0/archive_decode/1.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q0/archive_decode/1.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q0/encode/0.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q0/encode/0_combined.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q0/encode/0_input.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q0/encode/1.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q0/encode/1_combined.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q0/encode/1_input.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q0/initial_decode/0.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q0/initial_decode/0.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q0/initial_decode/1.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q0/initial_decode/1.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q3/archive_decode/0.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q3/archive_decode/0.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q3/archive_decode/1.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q3/archive_decode/1.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q3/encode/0.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q3/encode/0_combined.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q3/encode/0_input.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q3/encode/1.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q3/encode/1_combined.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q3/encode/1_input.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q3/initial_decode/0.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q3/initial_decode/0.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q3/initial_decode/1.f32",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_qpet_identity_q3/initial_decode/1.qoz",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_safeguards_area_sufficient/archive_decode/approximation.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_safeguards_area_sufficient/archive_decode/correction.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_safeguards_area_sufficient/archive_decode/decoded.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_safeguards_area_sufficient/encode/caps.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_safeguards_area_sufficient/encode/correction.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_safeguards_area_sufficient/encode/decoded.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_safeguards_gap_only/archive_decode/approximation.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_safeguards_gap_only/archive_decode/correction.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_safeguards_gap_only/archive_decode/decoded.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_safeguards_gap_only/encode/caps.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_safeguards_gap_only/encode/correction.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ],
+    [
+      "C2",
+      "results/5um_safeguards_gap_only/encode/decoded.npy",
+      "transient raw/decode/encode duplicate or non-release artifact"
+    ]
+  ],
+  "code_syntax": {
+    "python_files": 140,
+    "syntax_errors": []
+  }
+}

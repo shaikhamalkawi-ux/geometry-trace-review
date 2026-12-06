@@ -1,0 +1,363 @@
+{
+  "status": "PASS",
+  "scope": "Seven admitted service records, exact source-bound codec replay. Frozen timing data not remeasured; no new live TCP or historical R60/R63 recovery.",
+  "records": 7,
+  "source_files_verified": [
+    "bridge/part_7e7841f25660010d605631c5_batch00001.zip",
+    "bridge/part_7e7841f25660010d605631c5_batch00002.zip",
+    "upc/A_05_Healthy_experiment_2-1.csv",
+    "upc/A_05_9Nm_level_1_experiment_2-1.csv",
+    "pamy/pamy_data_7__part_001.zip",
+    "pamy/pamy_data_15__part_001.zip"
+  ],
+  "source_rows": 237325,
+  "parents": 120,
+  "workloads": 5520,
+  "query_comparisons": 4320,
+  "frame_occurrences": 23688,
+  "unique_frames": 11118,
+  "codec_roundtrips": 55590,
+  "original_workload_fields_checked": 115920,
+  "identical_merged_files": {
+    "frame_ledger.csv": {
+      "rows": 23688,
+      "sha256": "b52ff11bfc2528b3cb8bfb64ee1268b70f113af1a5b1b11f28e15aebdb603295"
+    },
+    "workload_ledger.csv": {
+      "rows": 27600,
+      "sha256": "8ee6ee4d6a4781d73e4c5de853a4accd13b5ed93d134b190ff53c7f53f2256e5"
+    },
+    "original_replay/cold_start_workloads.csv": {
+      "rows": 5520,
+      "sha256": "1c57b5cf383374bb1da6ead0d275f28497f05bcab8ce2d8dbe8285cd6fb8cae5"
+    },
+    "original_replay/parent_frames.csv": {
+      "rows": 120,
+      "sha256": "207c15b0d226524468d27a4b44d19820618a3b426412e970a0d3ce7903386804"
+    },
+    "original_replay/source_checks.csv": {
+      "rows": 7,
+      "sha256": "f3f81af5c0d5c03041b56f4891e2b0ce468b71c6264af89bc9c9bee63ba2672f"
+    },
+    "summary.csv": {
+      "rows": 95,
+      "sha256": "e3f18d590f5c268b4f102cd4de0552945f710578e67ab48608897b1dc2321db3"
+    },
+    "original_replay/cold_start_summary.csv": {
+      "rows": 15,
+      "sha256": "a55bc015e58ad53c0a09af0b0bd7e1e68f82ec78e79d920771df30db5acd5176"
+    }
+  },
+  "record_checks": [
+    {
+      "status": "PASS",
+      "index": 1,
+      "apparatus": "Bridge",
+      "record": "MVS_P1_DS1_SM_Y_01",
+      "source_rows": 10001,
+      "parents": 20,
+      "workloads": 920,
+      "query_comparisons": 720,
+      "frame_occurrences": 4694,
+      "unique_frames": 2080,
+      "codec_roundtrips": 10400,
+      "original_workload_fields_checked": 19320,
+      "files": {
+        "frame_ledger.csv": {
+          "rows": 4694,
+          "sha256": "d0a981e8cb7fdd5076fbc551791fbe3cd5ce878be874bda3807284cb1e6fc691"
+        },
+        "workload_ledger.csv": {
+          "rows": 4600,
+          "sha256": "9b0f384538d006edf47f1b908144e8aa4f53da58290e72fa1bd7e505d499f272"
+        },
+        "original_replay/cold_start_workloads.csv": {
+          "rows": 920,
+          "sha256": "71f179f89f950c9400840f68983fa30eab539f1f6a645b837d2da9e30a861170"
+        },
+        "original_replay/parent_frames.csv": {
+          "rows": 20,
+          "sha256": "151568c2c0c87d425d0430a6aeaec7b6a710aa417fca1eaae1abfaf7b46e9c6a"
+        },
+        "original_replay/source_checks.csv": {
+          "rows": 1,
+          "sha256": "f12e4a1c3aa3c40cb3efe31106487eef581d80bc92842574829fba45bdd2beb5"
+        }
+      },
+      "environment": {
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+        "numpy": "2.3.5",
+        "lz4": "4.4.5",
+        "libzstd": "1.5.7",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+      },
+      "log_sha256": "6e4cf3498456bc96b43c987d1b1d46cfc6d23316db6f1840dfe1cdc79a791993"
+    },
+    {
+      "status": "PASS",
+      "index": 2,
+      "apparatus": "Bridge",
+      "record": "MVS_P1_DS1_SM_Z_01",
+      "source_rows": 10001,
+      "parents": 20,
+      "workloads": 920,
+      "query_comparisons": 720,
+      "frame_occurrences": 5264,
+      "unique_frames": 2236,
+      "codec_roundtrips": 11180,
+      "original_workload_fields_checked": 19320,
+      "files": {
+        "frame_ledger.csv": {
+          "rows": 5264,
+          "sha256": "70b84d60f5c3817c724b17f4ee0ee13ee0b7baa23260a86eb8c636a87e11dba2"
+        },
+        "workload_ledger.csv": {
+          "rows": 4600,
+          "sha256": "6cb8646d8f08f56913918e236f68ec582300bdb45fb10505b473f0c27208e56e"
+        },
+        "original_replay/cold_start_workloads.csv": {
+          "rows": 920,
+          "sha256": "ccef1f9b517fbb1d21cd4413169d6ac5d5b60347c68d013a053d6a3161c0f01c"
+        },
+        "original_replay/parent_frames.csv": {
+          "rows": 20,
+          "sha256": "7486cb69ac0a1d09322f35625b20f8e02d51addcfdec13cd3556273d61aad44c"
+        },
+        "original_replay/source_checks.csv": {
+          "rows": 1,
+          "sha256": "25833a553aa4d3863b81beb7fed437cb5c2d3aaf11e2b48eee016a1d7d68f46f"
+        }
+      },
+      "environment": {
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+        "numpy": "2.3.5",
+        "lz4": "4.4.5",
+        "libzstd": "1.5.7",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+      },
+      "log_sha256": "68eff7da1d6af51b8d1e14037696e4b216e104acf9be4521b439f6c6c1d195cc"
+    },
+    {
+      "status": "PASS",
+      "index": 3,
+      "apparatus": "Bridge",
+      "record": "MVS_P1_DS2_SM_Y_01",
+      "source_rows": 10001,
+      "parents": 20,
+      "workloads": 920,
+      "query_comparisons": 720,
+      "frame_occurrences": 4798,
+      "unique_frames": 2114,
+      "codec_roundtrips": 10570,
+      "original_workload_fields_checked": 19320,
+      "files": {
+        "frame_ledger.csv": {
+          "rows": 4798,
+          "sha256": "90238480807e775a6fb51b4198741051fe1fceb8da682c46e6f636b607c2f854"
+        },
+        "workload_ledger.csv": {
+          "rows": 4600,
+          "sha256": "07d2a454f145eff6c1977b98be6019da195ffaafe704487ca5bf16fc02c66750"
+        },
+        "original_replay/cold_start_workloads.csv": {
+          "rows": 920,
+          "sha256": "67161df2dc244ba51db0f2c6ffb039d5a6986d04cba4719cf72fd2efd8a1b334"
+        },
+        "original_replay/parent_frames.csv": {
+          "rows": 20,
+          "sha256": "c18bd531741d6271deb884b1b381e3653ddfc4efd76ee6c40ef90655ba6e4eb5"
+        },
+        "original_replay/source_checks.csv": {
+          "rows": 1,
+          "sha256": "aa00511b9791eafae798525b3ceee98264ce497077085f0c1e3adeda6cd7b7eb"
+        }
+      },
+      "environment": {
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+        "numpy": "2.3.5",
+        "lz4": "4.4.5",
+        "libzstd": "1.5.7",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+      },
+      "log_sha256": "f6bc9fab3d2db4133db43bc24d4795d4e57ba96e901c95f66c0833efce44aa61"
+    },
+    {
+      "status": "PASS",
+      "index": 4,
+      "apparatus": "Jacket",
+      "record": "A_05_Healthy_experiment_2-1.csv",
+      "source_rows": 99097,
+      "parents": 20,
+      "workloads": 920,
+      "query_comparisons": 720,
+      "frame_occurrences": 3256,
+      "unique_frames": 1688,
+      "codec_roundtrips": 8440,
+      "original_workload_fields_checked": 19320,
+      "files": {
+        "frame_ledger.csv": {
+          "rows": 3256,
+          "sha256": "2eff55df0ce1fbcc82947274bc4e682a5fd02c58d688da006a8e46d11a21ca6c"
+        },
+        "workload_ledger.csv": {
+          "rows": 4600,
+          "sha256": "aad54eb2ba145cb5de01c7f03d5a59f401df948cb15205c0edbc725af9209211"
+        },
+        "original_replay/cold_start_workloads.csv": {
+          "rows": 920,
+          "sha256": "70525e51d047e241d72572ae9a9de539c6a93bae9c50cdca13b5ce22aaee9862"
+        },
+        "original_replay/parent_frames.csv": {
+          "rows": 20,
+          "sha256": "21e45aeb3245a20e0176e5d897d3034ee0b1c694165bd2c2b5021f9d06435556"
+        },
+        "original_replay/source_checks.csv": {
+          "rows": 1,
+          "sha256": "d5f2d9a474a816c5da7600fc1f46622746aeda22de13d7d090f8ad73d1cd38b3"
+        }
+      },
+      "environment": {
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+        "numpy": "2.3.5",
+        "lz4": "4.4.5",
+        "libzstd": "1.5.7",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+      },
+      "log_sha256": "32a3df8f1e8a0d0cf1fa5c73bd4e0ef03f4e9e78ffa77f89f97d018d43bd09d6"
+    },
+    {
+      "status": "PASS",
+      "index": 5,
+      "apparatus": "Jacket",
+      "record": "A_05_9Nm_level_1_experiment_2-1.csv",
+      "source_rows": 99097,
+      "parents": 20,
+      "workloads": 920,
+      "query_comparisons": 720,
+      "frame_occurrences": 3568,
+      "unique_frames": 1796,
+      "codec_roundtrips": 8980,
+      "original_workload_fields_checked": 19320,
+      "files": {
+        "frame_ledger.csv": {
+          "rows": 3568,
+          "sha256": "0c37a89223456d020eeb84c878f8070dcf90ae9d24ad44160dc612ce0750d61f"
+        },
+        "workload_ledger.csv": {
+          "rows": 4600,
+          "sha256": "90ff2934a3c033b0f4560f6552b1f22ca5c9d6d2213e40f961158b58a78785ee"
+        },
+        "original_replay/cold_start_workloads.csv": {
+          "rows": 920,
+          "sha256": "8e0e6f3a1053028f72412bb7f4233c104025450539066f80c399ab3689a6eb53"
+        },
+        "original_replay/parent_frames.csv": {
+          "rows": 20,
+          "sha256": "d464eedfa014d60da531036454158816b2f91eb4f18b2c230eb2562e642cfe19"
+        },
+        "original_replay/source_checks.csv": {
+          "rows": 1,
+          "sha256": "28cc5694670397078ddaecb8e92b96003e5d51bfac9571dd9ed8d989a8cf4e38"
+        }
+      },
+      "environment": {
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+        "numpy": "2.3.5",
+        "lz4": "4.4.5",
+        "libzstd": "1.5.7",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+      },
+      "log_sha256": "526b407422a8fe2ceeea97ca764780fa13a1002eddc674618d53dde70a6df47e"
+    },
+    {
+      "status": "PASS",
+      "index": 6,
+      "apparatus": "Pamy2",
+      "record": "7/pamy_data_7__fixed_movement_fast__0000.npz",
+      "source_rows": 4564,
+      "parents": 10,
+      "workloads": 460,
+      "query_comparisons": 360,
+      "frame_occurrences": 1036,
+      "unique_frames": 602,
+      "codec_roundtrips": 3010,
+      "original_workload_fields_checked": 9660,
+      "files": {
+        "frame_ledger.csv": {
+          "rows": 1036,
+          "sha256": "03413487aff62e26048f65cb110832283bca8f18f95bb978b2b6b42f2c07eaa8"
+        },
+        "workload_ledger.csv": {
+          "rows": 2300,
+          "sha256": "3e1455c69b232d3f9add1efb77c8560df54af457b43624d8ab5ee85ebccd2740"
+        },
+        "original_replay/cold_start_workloads.csv": {
+          "rows": 460,
+          "sha256": "cf1f135a2a8eb284a165119d188db3fa81dd03a804508c04f92043b15cde2f4a"
+        },
+        "original_replay/parent_frames.csv": {
+          "rows": 10,
+          "sha256": "35f590aac3e71b79dadc87db0d8f51bc56a0290d916c60243a0442b99cd7d578"
+        },
+        "original_replay/source_checks.csv": {
+          "rows": 1,
+          "sha256": "85d6657c0527db540785711b7753da40ed9506527da22cde3d630c0d4186153e"
+        }
+      },
+      "environment": {
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+        "numpy": "2.3.5",
+        "lz4": "4.4.5",
+        "libzstd": "1.5.7",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+      },
+      "log_sha256": "7da3d35e6ac52b5b9fbbfab4a16ff2924f21b8e26cad9e3692aa7db64b7ad3ab"
+    },
+    {
+      "status": "PASS",
+      "index": 7,
+      "apparatus": "Pamy2",
+      "record": "15/pamy_data_15__fixed_movement_fast__0000.npz",
+      "source_rows": 4564,
+      "parents": 10,
+      "workloads": 460,
+      "query_comparisons": 360,
+      "frame_occurrences": 1072,
+      "unique_frames": 602,
+      "codec_roundtrips": 3010,
+      "original_workload_fields_checked": 9660,
+      "files": {
+        "frame_ledger.csv": {
+          "rows": 1072,
+          "sha256": "01b62add78107b075a828d62225d3e093401989935229e342b3a4f7dfa690f76"
+        },
+        "workload_ledger.csv": {
+          "rows": 2300,
+          "sha256": "02167e929e853ac8db57188969323af83cdadfa468f08ae9365715d35b88699d"
+        },
+        "original_replay/cold_start_workloads.csv": {
+          "rows": 460,
+          "sha256": "54d5f85222e0a6ccb55e75bb64dd51b7f7943258ae252594c5467d7635de7dc1"
+        },
+        "original_replay/parent_frames.csv": {
+          "rows": 10,
+          "sha256": "61ca177e04e355f9f3425d2843e2b934183a6c6def978f7d08a15a6da5f49179"
+        },
+        "original_replay/source_checks.csv": {
+          "rows": 1,
+          "sha256": "585389d9cddc33a4603d129840d6c9b55ebc95ab80039034a6583d887ae9686d"
+        }
+      },
+      "environment": {
+        "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+        "numpy": "2.3.5",
+        "lz4": "4.4.5",
+        "libzstd": "1.5.7",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+      },
+      "log_sha256": "66cb52bcb7eca949cfb47dd2820c4d48adea2ef98f0ae63c89f999490256a47e"
+    }
+  ],
+  "prior_a1_sha256": "eba5192b6b7d870d42da3cc2f6a6bd46321463772cadf40a178cfb3d31260350",
+  "frozen_codec_sha256": "169701c1369891f6dad747d1885a2233bbf93d0b3a650b48d2a3e729d975c1ff"
+}

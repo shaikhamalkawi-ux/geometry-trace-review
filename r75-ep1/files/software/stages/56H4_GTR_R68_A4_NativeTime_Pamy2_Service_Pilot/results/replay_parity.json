@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "trials_matched": 11040,
+  "deterministic_fields": [
+    "record",
+    "parent",
+    "query_ids",
+    "method",
+    "repeat",
+    "selected",
+    "rows",
+    "requested_answers",
+    "request_bytes",
+    "response_bytes",
+    "application_bytes"
+  ],
+  "query_ledger_byte_identical": true,
+  "comparison": "initial pilot before exact-type guard versus final guarded run; timings not compared"
+}

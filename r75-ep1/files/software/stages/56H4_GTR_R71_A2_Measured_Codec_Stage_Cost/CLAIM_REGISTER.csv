@@ -1,0 +1,7 @@
+claim,decision,boundary
+Matched codec byte sensitivity,Keep,Existing seven-record workload and raw fallback only
+Codec stage measurements,Keep,Measured single-process encoding and decoding of actual source-bound frames
+Adaptive versus Zstd3 crossing,Keep diagnostic,Conditional serial codec+payload accounting; not network measurement
+Universal fixed codec recommendation,Hold,Implementation and workload dependent
+End-to-end latency superiority,Hold,Overlapping and unmeasured stages
+Direct QPET or Safeguards superiority,Hold,Not executed

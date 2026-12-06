@@ -1,0 +1,7 @@
+source,version_or_identifier,observed_license,disposition,source_url,checked_date,limits
+UPC Jacket,10.34810/DATA1011 V3,CC0 1.0,CONFIRMED,https://dataverse.csuc.cat/dataset.xhtml?persistentId=doi%3A10.34810%2Fdata1011,2026-12-04,Cite source; acquisition hashes not independent publisher original-format hashes
+Hell Bridge,10.5281/zenodo.14632942 v4,CC BY 4.0,CONFIRMED,https://zenodo.org/records/14632942,2026-12-04,Attribution and modification disclosure; publisher MD5 agrees with source lock
+DaRUS ball screw,10.18419/DARUS-3003 V1,CC BY 4.0,CONFIRMED,https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi%3A10.18419%2Fdarus-3003,2026-12-04,Attribution and modification disclosure
+Neural Actuation Dataset,frankzydou/NAD,MIT,CONFIRMED_CURRENT_DATASET_CARD,https://huggingface.co/datasets/frankzydou/NAD/blob/main/README.md,2026-12-04,Preserve notice and verify applicable exact acquisition revision
+Pamy2 long-term experiment,10.17617/3.OMM0JP,UNKNOWN,HOLD_REDISTRIBUTION,https://edmond.mpg.de/dataset.xhtml?persistentId=doi:10.17617%2F3.OMM0JP,2026-12-04,Dataset page and DataCite access failed; official GitHub documentation confirms source and format but not dataset license; general Edmond policy requires dataset-specific terms
+GTR original software,R65,AUTHOR_DECISION_PENDING,HOLD_PUBLIC_RELEASE,https://github.com/shaikhamalkawi-ux/geometry-trace-review,2026-12-04,Do not select license or publish without author approval

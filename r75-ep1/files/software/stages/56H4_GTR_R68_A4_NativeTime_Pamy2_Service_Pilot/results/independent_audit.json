@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "checks": {
+    "batch_hash": 2,
+    "npz_metadata_hash": 2,
+    "source_shape": 2,
+    "time_diagnostics": 2,
+    "historical_parent_link": 20,
+    "fresh_knots": 20,
+    "fresh_base": 20,
+    "exact_error": 20,
+    "source_containment": 9146,
+    "query_link": 720,
+    "direct_intervals": 720,
+    "source_truth": 720,
+    "initial_verdict": 720,
+    "threshold": 720,
+    "historical_sign": 720,
+    "unweighted_diagnostic": 720,
+    "request_sets": 720,
+    "exact_completion": 1440,
+    "trial_design": 920,
+    "wire_accounting": 11040,
+    "trial_rows": 11040,
+    "timing_arithmetic": 11040,
+    "summary_counts": 54,
+    "summary_time": 54
+  },
+  "total_checks": 50582,
+  "historical_sign_matches": {
+    "abs": 240,
+    "exceedance": 240,
+    "square": 240
+  },
+  "unweighted_sign_disagreements": {
+    "abs": 0,
+    "exceedance": 0,
+    "square": 0
+  },
+  "note": "Independent rational parent reconstruction, direct weighted row arithmetic, deterministic expected TCP frame lengths and recorded timing aggregation. Actual packet reception bit assertions are from service run; elapsed times are not independently physically replicated by this verifier."
+}

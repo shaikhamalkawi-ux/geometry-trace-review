@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "source_records": 7,
+  "source_rows": 237325,
+  "parents": 120,
+  "original_query_comparisons": 4320,
+  "workload_alternatives": 5520,
+  "profiles": 5,
+  "profile_workload_rows": 27600,
+  "frame_occurrences": 23688,
+  "unique_frames_within_parents": 11118,
+  "codec_roundtrips": 55590,
+  "original_workload_fields_checked": 115920,
+  "original_archive_manifest": 20,
+  "original_archive_sha256": "c70ac6d0d1a0bb79da8ae1509ed62a2bc6ac116e24a5196a67b9af9024f0a62c",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "lz4": "4.4.5",
+  "libzstd": "1.5.7",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "scope": "Exact frame serialization, not timing or new live network."
+}

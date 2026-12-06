@@ -1,0 +1,129 @@
+[
+  {
+    "commit": "1874108fe7a38b5eb0c63874889af0a16a248ad4",
+    "archive": "QPET_sperr_qpet_revision_1874108fe7a38b5eb0c63874889af0a16a248ad4.zip",
+    "sha256": "5c4064ac18c11b01ad8491efa2df10f4b62f4482b1d06bbe7e0fe2f2f00fb839",
+    "crc": "PASS",
+    "inspected": [
+      {
+        "path": "README.md",
+        "sha256": "bf1f51ef2be0c5f07848565221374606e8060ec1cac85fb42a69cef60838ad0b",
+        "bytes": 4681
+      },
+      {
+        "path": "include/qoi/QoIInfo.hpp",
+        "sha256": "94e760b271dd52db8b58b7a38ff2602f26b61e735c2aab889428d0181b1e9fa3",
+        "bytes": 6514
+      },
+      {
+        "path": "include/qoi/FX.hpp",
+        "sha256": "9341ca66caeb136495838b3184b84900c1f21ea0cebb270b7f47709258091fd4",
+        "bytes": 6609
+      },
+      {
+        "path": "utilities/sperr3d.cpp",
+        "sha256": "191bf7614a0abf89d544b9c3fa192b1c14d6553f802e36df5371f00c47a21528",
+        "bytes": 19455
+      },
+      {
+        "path": "src/SPERR3D_OMP_C.cpp",
+        "sha256": "58f660338077811a4da30c57604de015049db7460dd848cf0dc24c9c4b4a364f",
+        "bytes": 20769
+      }
+    ]
+  },
+  {
+    "commit": "846f49231427ec724979c70fbddeae06c6b95d48",
+    "archive": "QPET_sperr_qpet_vec_revision_846f49231427ec724979c70fbddeae06c6b95d48.zip",
+    "sha256": "e09c4f25dff1473646d63b6741efabeba76bf80703ee9250da75996343b7de37",
+    "crc": "PASS",
+    "inspected": [
+      {
+        "path": "README.md",
+        "sha256": "747b1d3cc2ccf1ac6ea3ba15b7c4fc483a8fd4efaf4a1e2edf1bebb1c91bc59c",
+        "bytes": 5962
+      },
+      {
+        "path": "include/qoi/QoIInfo.hpp",
+        "sha256": "deeb2595bcaf0189c882932f8c7cf6edfba350e952a813047daed5de1b90877d",
+        "bytes": 500
+      },
+      {
+        "path": "include/qoi/FXYZ.hpp",
+        "sha256": "eaa0fef2d61de4ecb8111e479dec2798484043585874d65cdd5b617061269fda",
+        "bytes": 8800
+      },
+      {
+        "path": "utilities/sperr3d.cpp",
+        "sha256": "aa4b06cc9c1d1605075eeeec07792bda78bd52df2c6bab755b823b9045312762",
+        "bytes": 18168
+      },
+      {
+        "path": "utilities/sperr3d_vec.cpp",
+        "sha256": "5d8e74fab4867a27435fdcf3a0e6fb6c3825a2cdf56da5b76a7263309fdd774a",
+        "bytes": 21324
+      },
+      {
+        "path": "src/SPERR3D_OMP_C.cpp",
+        "sha256": "d56a1d0326810b9cd1abfcc4259be48653103ed0f20b654d63cb2396253b09fd",
+        "bytes": 11363
+      },
+      {
+        "path": "src/SPERR3D_VEC_OMP_C.cpp",
+        "sha256": "c99f451b52a854e5c631120d058dc16f2167bb423a317fba9f0c7861fdab5ba7",
+        "bytes": 21407
+      }
+    ]
+  },
+  {
+    "commit": "5d17cb1647caf001bd7355c617856c72c4b6475e",
+    "archive": "QPET_szfamily_qpet_revision_5d17cb1647caf001bd7355c617856c72c4b6475e.zip",
+    "sha256": "9ec031dc61a3d11cc3015245fd12e9d401522d2be1f1394e05d3d2dad248ceff",
+    "crc": "PASS",
+    "inspected": [
+      {
+        "path": "README.md",
+        "sha256": "64733e17e29b5ba61748c14870d4170e7079e1c9f1a7687b864b94431a5d3f4a",
+        "bytes": 3990
+      },
+      {
+        "path": "include/QoZ/qoi/QoIInfo.hpp",
+        "sha256": "df28167fd2bda2e1a5ef98f59bb1ef114340deb9b3010ebeb300e6a6fd1eef19",
+        "bytes": 10540
+      },
+      {
+        "path": "qoi_configs/qoi_template.config",
+        "sha256": "abf4d10638152c1da22b653c50e06b12deef4c53f0d1ce17965a2ec36b018068",
+        "bytes": 1101
+      }
+    ]
+  },
+  {
+    "commit": "f422a40b38284c4e29f0d64229d20cf5edd61be4",
+    "archive": "QPET_szfamily_qpet_vec_revision_f422a40b38284c4e29f0d64229d20cf5edd61be4.zip",
+    "sha256": "673458918f130a0a2947b73a9a3c355f35de2451bc27a1c64c69bed93b9ca868",
+    "crc": "PASS",
+    "inspected": [
+      {
+        "path": "README.md",
+        "sha256": "0ab4b9777963f7f6137e40a3a6d4da3fb7035099d1159f5a4273a72eff572b61",
+        "bytes": 2973
+      },
+      {
+        "path": "include/QoZ/qoi/FXYZ.hpp",
+        "sha256": "70d52592bb1404efca4896cedec0188176fa98245cda1307fd151e91ff7a6f3d",
+        "bytes": 8677
+      },
+      {
+        "path": "include/QoZ/qoi/QoIInfo.hpp",
+        "sha256": "47d1b0fff0b6703d000ac016492ad730a0ac1511f775656efc2d6af8b6257637",
+        "bytes": 5673
+      },
+      {
+        "path": "qoi_configs/xyz.config",
+        "sha256": "cd5177a1884ac2de22cda424dcbae5557cfd75bb39d40df6edb8bab42e9100a4",
+        "bytes": 340
+      }
+    ]
+  }
+]

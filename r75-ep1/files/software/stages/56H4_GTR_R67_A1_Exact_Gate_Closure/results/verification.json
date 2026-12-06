@@ -1,0 +1,47 @@
+{
+  "status": "PASS_CONDITIONAL_COUNT_MODEL",
+  "checks": {
+    "original_NO_ROWS_REQUIRED": 54894,
+    "held_parent_cases": 138,
+    "original_ALL_MISSING_ROWS_REQUIRED": 58273,
+    "original_SELECTIVE_ROWS_CERTIFIED": 81240,
+    "original_HOLD_COMPARE_COSTS": 7193,
+    "dual_checks": 2096,
+    "integer_extremum_witnesses": 2096,
+    "held_pair_workloads": 7193,
+    "held_masks": 1048
+  },
+  "summary": [
+    {
+      "source": "Hell Bridge",
+      "policy": "primary_1pct",
+      "total": 4014,
+      "SELECTIVE_PROVED": 3626,
+      "FULL_PROVED": 388,
+      "AMBIGUITY_WITNESSED": 0,
+      "UNRESOLVED_OUTER_BOUND": 0,
+      "exact_endpoints": 4014
+    },
+    {
+      "source": "Hell Bridge",
+      "policy": "sensitivity_5pct",
+      "total": 1602,
+      "SELECTIVE_PROVED": 1090,
+      "FULL_PROVED": 512,
+      "AMBIGUITY_WITNESSED": 0,
+      "UNRESOLVED_OUTER_BOUND": 0,
+      "exact_endpoints": 1602
+    },
+    {
+      "source": "UPC Jacket",
+      "policy": "sensitivity_5pct",
+      "total": 1577,
+      "SELECTIVE_PROVED": 1577,
+      "FULL_PROVED": 0,
+      "AMBIGUITY_WITNESSED": 0,
+      "UNRESOLVED_OUTER_BOUND": 0,
+      "exact_endpoints": 1577
+    }
+  ],
+  "scope": "Previously held pair workloads. Rational duals checked against pinned archived count constraints; attained integer endpoints witness ambiguity in count model, not necessarily physically realizable signals. No raw replay or measured cost."
+}

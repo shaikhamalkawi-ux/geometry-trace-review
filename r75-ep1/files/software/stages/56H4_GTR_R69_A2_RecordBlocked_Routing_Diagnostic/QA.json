@@ -1,0 +1,8 @@
+{
+  "rows": 5520,
+  "fold_keys": 36,
+  "source_sha256": "1c57b5cf383374bb1da6ead0d275f28497f05bcab8ce2d8dbe8285cd6fb8cae5",
+  "record_count": 7,
+  "checks": "unique workload keys; source byte identities; target record exclusion; nonempty training groups; hindsight lower bound",
+  "scope": "retrospective ledger diagnostic"
+}

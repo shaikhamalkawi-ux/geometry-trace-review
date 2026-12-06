@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": 2108475,
+  "timing_observations": 166770,
+  "workload_rows": 110400,
+  "summary_groups": 260,
+  "adaptive_comparison_groups": 156,
+  "scope": "Separate pandas join/groupby arithmetic audit; timings are not deterministic and were not independently remeasured."
+}

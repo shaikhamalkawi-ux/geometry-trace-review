@@ -1,0 +1,17 @@
+import csv,json,hashlib,collections
+from pathlib import Path
+from fractions import Fraction
+R=Path(__file__).resolve().parents[1];O=R/'results'
+def read(n):return list(csv.DictReader((O/n).open()))
+r=read('results.csv');w=read('window_audit.csv');d=read('gap_priority.csv');ll=read('lossless_control.csv');iv=read('independent_verification.csv');src=json.loads((O/'source_admission.json').read_text());assert len(r)==132 and len(w)==1452 and len(d)==132 and len(iv)==132 and len(ll)==11 and len(src)==11
+by={}
+for e in ('0.000005','0.000020'):
+    table={};g=[z for z in r if z['peak_m']==e];a=[z for z in d if z['peak_m']==e];v=[z for z in w if z['peak_m']==e and z['window_id']!='0'];full=sum(int(z['archive_bytes']) for z in g if z['method']=='full');lossless=sum(int(z['best_tested']) for z in ll)
+    for method in ['peak_only','global_strong','anchored_peak','direct_query','strong_query','full']:
+        q=[z for z in g if z['method']==method];q1=[z for z in a if z['method']==method];q2=[z for z in v if z['method']==method];assert len(q)==len(q1)==11 and len(q2)==110;B=sum(int(z['archive_bytes']) for z in q);err=[Fraction(abs(int(z['reference_twice_int'])-int(z['export_twice_int'])),abs(int(z['reference_twice_int']))) for z in q2 if int(z['reference_twice_int'])];zero=sum(int(z['reference_twice_int'])==0 for z in q2)
+        table[method]=dict(records=len(q),rows=sum(int(z['rows']) for z in q),retained=sum(int(z['knots']) for z in q),archive_bytes=B,matched_full_bytes=full,best_bare_lossless_bytes=lossless,matched_full_saving=100*(1-B/full),bare_lossless_saving=100*(1-B/lossless),global_direct=sum(z['global_direct']=='True' for z in q),global_strong=sum(z['global_strong']=='True' for z in q),peak_pass=sum(z['peak_pass']=='True' for z in q),local_direct=sum(int(z['local_direct_checks']) for z in q),local_strong=sum(int(z['local_strong_checks']) for z in q),sign_misses=sum(int(z['sign_misses']) for z in q),zero_refs=zero,compressed_contract=sum(z['compressed_contract']=='True' for z in q),fallbacks=sum(z['fallback']=='True' for z in q),max_export_position_error_m=max(float(z['peak_error_m']) for z in q),max_export_relative_area_error=float(max(err)),priority_correct=sum(z['correct']=='True' for z in q1),priority_nominal_admitted=sum(z['nominal_admitted']=='True' for z in q1),priority_source_ties=sum(z['source_tie']=='True' for z in q1),max_gap_error_m=max(float(z['max_gap_error_m']) for z in q1))
+    assert table['direct_query']['compressed_contract']==table['strong_query']['compressed_contract']==11
+    assert table['global_strong']['global_strong']==11 and table['direct_query']['local_direct']==table['strong_query']['local_strong']==110
+    by[e]=table
+summary=dict(status='PASS_BOUNDED_R39',records=11,source_rows=sum(z['rows'] for z in src),cases=132,exact_window_records=1452,independent_arithmetic_cases=len(iv),independent_archive_readbacks=sum(z['archive_readback']=='PASS' for z in iv),exact_gap_records=1320,additional_lossless_roundtrips=66,lossless_best_gzip_bytes=sum(int(z['best_gzip']) for z in ll),lossless_best_tested_bytes=sum(int(z['best_tested']) for z in ll),by_position_scenario=by)
+(O/'summary.json').write_text(json.dumps(summary,indent=2)+'\n');print(json.dumps({e:{m:{k:z[k] for k in ('archive_bytes','matched_full_saving','bare_lossless_saving','local_direct','priority_correct','priority_nominal_admitted','max_export_position_error_m','max_export_relative_area_error')} for m,z in q.items()} for e,q in by.items()},indent=2))

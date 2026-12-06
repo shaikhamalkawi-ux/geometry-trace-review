@@ -1,0 +1,5 @@
+source,policy,parent_policy_instances,comparisons,strict_dominance_count,unresolved_or_equal_count,coupled_no_cache_bytes,all_missing_once_upper_bytes,full_fetch_lower_bound_saving_bytes,full_fetch_lower_bound_saving_pct,retrospective_parentwise_min_upper_bytes,retrospective_parentwise_saving_lower_bound_bytes,retrospective_parentwise_saving_lower_bound_pct,min_k_some_subset_crosses_min,min_k_some_subset_crosses_median,min_k_some_subset_crosses_max,min_k_every_subset_crosses_min,min_k_every_subset_crosses_median,min_k_every_subset_crosses_max,parents_some_3_or_fewer,parents_every_5_or_fewer,parents_every_10_or_fewer
+Hell Bridge,primary_1pct,120,4320,106,14,15404181,1157280,14246901,92.48723447,1112260,14291921,92.77949279,2,2.0,3,5,9.0,36,106,31,57
+Hell Bridge,sensitivity_5pct,120,4320,120,0,36209756,2245800,33963956,93.79780411,2245800,33963956,93.79780411,2,2.0,4,5,5.0,36,119,101,109
+UPC Jacket,primary_1pct,40,1440,2,38,3184,18440,-15256,-479.14572864,2064,1120,35.1758794,2,2.0,2,36,36.0,36,2,0,0
+UPC Jacket,sensitivity_5pct,40,1440,40,0,3089582,341936,2747646,88.93261289,341936,2747646,88.93261289,2,2.0,3,7,15.5,35,40,0,5

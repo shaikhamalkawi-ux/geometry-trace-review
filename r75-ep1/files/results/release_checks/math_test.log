@@ -1,0 +1,1 @@
+{'seed': 7403, 'exact_cases': 1000, 'component_bound': 'PASS', 'polynomial_identity': 'PASS', 'sparse_additive_and_full_decomposition': 'PASS', 'scope': 'synthetic exact integer behavioral checks, not proof of optimality'}

@@ -1,0 +1,55 @@
+{
+  "registry": {
+    "record_id": 0,
+    "source": "doi-10.18419-darus-3003/Validation/SProfile/SPP_v100_xS10_xE500_a1000.mat",
+    "name": "SPP_v100_xS10_xE500_a1000.mat",
+    "sha256": "384c96275abbd20edf0b2ae8fc3457aa212554fc452c53eac079fe9f402e4789",
+    "publisher_md5": "c8b1364fb76f86c28e52122a093f04e7",
+    "raw_package": "01_Original_Data/raw_00091.zip",
+    "raw_package_url": "PRIVATE_INPUT_LOCATOR_REMOVED",
+    "hdf5_root": "rec_dSPACE593",
+    "axis_index": 2,
+    "axis_ref": "/#refs#/i",
+    "channel_indices": [
+      27,
+      28
+    ],
+    "channel_refs": [
+      "/#refs#/Vb",
+      "/#refs#/Wb"
+    ],
+    "stored_time_unit": "",
+    "stored_position_units": [
+      "",
+      ""
+    ],
+    "raster": "HostService",
+    "rows": 44076,
+    "min_dt": 0.0002500013336259599,
+    "max_dt": 0.00025000289613785753,
+    "time_sha256": "e8f5c35dbbace80ccc2d2346b0dcfecac7442ff7c6f83e70ed0bdf67d8929678",
+    "position_sha256": "40c3b800ba9a82ba770abb6f476275cf5e3b52099af3ab2963ad1f949ecc0b26"
+  },
+  "source_archive": "R42 replay A",
+  "gap_bound": "4005331194233/7205759403792793600",
+  "rows": 44076,
+  "source_ranges": [
+    0.010054001808166504,
+    0.01005970703125,
+    0.4999772644042969,
+    0.5000042236328125
+  ],
+  "f32_conversion_max_exact": [
+    "128849019/9007199254740992",
+    "242751551/9007199254740992"
+  ],
+  "f32_conversion_max_m": [
+    1.4305114759416426e-08,
+    2.6950836118366794e-08
+  ],
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "blosc2": "4.3.3",
+  "hpez_sha256": "9c7f0314fba598873c700eb8ca7cb94ad32ad6de0e5080959fa557e354efd153",
+  "protocol_sha256": "81e3bca1c73f2a7b8fa988756daf1ab4cdef1b936dd82543edb45e752b16ca0a"
+}

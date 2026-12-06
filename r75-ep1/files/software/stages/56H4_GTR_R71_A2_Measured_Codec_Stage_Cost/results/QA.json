@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "baseline_manifest": 19,
+  "a1_sha256": "169701c1369891f6dad747d1885a2233bbf93d0b3a650b48d2a3e729d975c1ff",
+  "unique_frames": 11118,
+  "roundtrip_size_codec_checks": 166770,
+  "repeats": 3,
+  "profiles": 5,
+  "matching_ledgers": 3,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "lz4": "4.4.5",
+  "libzstd": "1.5.7",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": 5,
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "clock": {
+    "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+    "monotonic": true,
+    "adjustable": false,
+    "resolution": 1e-09
+  },
+  "scope": "Measured individual encode/decode stages; workload sums are conditional accounting, not observed latency."
+}

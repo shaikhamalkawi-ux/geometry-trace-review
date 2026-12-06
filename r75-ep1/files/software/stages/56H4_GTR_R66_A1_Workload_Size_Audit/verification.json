@@ -1,0 +1,27 @@
+{
+  "a3_sha256": "9620f791f2f3c192aa9b3152cc7e4e0d499e9a65cd2281769b7913057b81d90a",
+  "baseline_sha256": "e7518e948d6b1d6133aa86ae03f19fa93698d95534acc266062acb904684ef1f",
+  "checks": {
+    "coupled_singleton": 2544,
+    "difference_singleton": 2384,
+    "full_workload_crosschecks": 960,
+    "ind_singleton": 2389,
+    "one_query_exact_checks": 960,
+    "original_comparisons": 11520,
+    "parent_policy_cases": 320,
+    "parent_size_cases": 2560,
+    "verified_rational_dual_bounds": 15360
+  },
+  "scope": "Uniform k-subsets of frozen 36 queries; fixed requests and perfect parent-local reuse, no recertification, no new source or packet measurements; outer bounds from count model; ratio of pooled expectations; leave-one-record-out is descriptive, not a CI.",
+  "sizes": [
+    1,
+    2,
+    4,
+    8,
+    12,
+    18,
+    24,
+    36
+  ],
+  "status": "PASS_CONDITIONAL_COUNT_MODEL"
+}

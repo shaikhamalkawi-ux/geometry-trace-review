@@ -1,0 +1,10 @@
+claim,status,basis,boundary
+Exact weighted prefix preserves existing R61 extrema,Keep,23262 synthetic checks and 17188 live interval checks,Exact rational inputs and product intervals only; no new theorem
+Pamy2 local service operates on irregular timestamps,Keep,25920 of 25920 completed query labels correct,Two existing extracts and fresh coordinate-only representation; not external prospective evaluation
+Measured application byte savings in Pamy2,Keep,45.26%; 45.59%; 38.79%,Pooled fixed workload and matched controls; excludes initial storage and network overhead
+Weighted prefix always faster than optimized separate control,Remove,Separate prefix faster for one and four queries,Report negative results
+Ignoring time weights caused real sign errors in these segments,Remove,Zero observed sign disagreement across 720 comparisons,Synthetic sign flip establishes possibility only
+Historical R60 parent and R63 replay restored,Hold,Archives remain unavailable,Raw segment hashes recovered but historical held representation not recovered
+Generalization to industrial deployment,Hold,Localhost fixed workload,No remote or field validation
+Pamy2 public redistribution,Hold,License not verified,No raw source in package
+Direct QPET or Compression Safeguards superiority,Hold,Not directly implemented in this extension,No comparative claim

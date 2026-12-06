@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "assertions": 35611,
+  "comparisons": 2880,
+  "parents": 80,
+  "source_records": 5,
+  "summary_rows": 40,
+  "scope": "Independent arithmetic and aggregation of recorded bounds and costs; not independent raw-data recomputation."
+}

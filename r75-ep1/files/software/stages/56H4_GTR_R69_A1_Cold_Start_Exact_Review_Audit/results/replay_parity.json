@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "byte_identical_files": {
+    "cold_start_summary.csv": true,
+    "cold_start_workloads.csv": true,
+    "independent_ledger_audit.json": true,
+    "parent_frames.csv": true,
+    "source_checks.csv": true,
+    "verification.json": true
+  },
+  "count": 6
+}

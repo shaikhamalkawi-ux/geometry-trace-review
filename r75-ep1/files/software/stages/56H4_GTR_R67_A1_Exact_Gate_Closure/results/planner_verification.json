@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "counts": {
+    "NO_ROWS_REQUIRED": 54894,
+    "singleton": 186202,
+    "fallback": 7193,
+    "workloads": 201600,
+    "ALL_MISSING_ROWS_REQUIRED": 59173,
+    "SELECTIVE_ROWS_CERTIFIED": 87533
+  },
+  "verified_fallback_masks": 1048,
+  "scope": "Conditional archive scope gate; no field validation or cost measurement."
+}

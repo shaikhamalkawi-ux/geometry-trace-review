@@ -1,0 +1,11 @@
+{
+  "query_math": {
+    "cases": 500,
+    "checks": 7500,
+    "metrics_per_case": 3,
+    "smaller_subsets_checked": 3002,
+    "tighter_ranges": 838
+  },
+  "synthetic_comparisons": 720,
+  "synthetic_export_parents": 20
+}

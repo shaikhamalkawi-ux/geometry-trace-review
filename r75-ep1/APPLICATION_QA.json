@@ -1,0 +1,14 @@
+{
+  "quickResult": "SOURCE VERIFIED \u2014 selected strong contract passes. Original rows: 600; retained rows: 56; maximum coordinate error: 0.004840483; archive: 4,437 B / 14,746 B. Inspect the local-window table for the six pairwise geometry checks.",
+  "status": "SOURCE VERIFIED \u2014 selected strong contract passes.",
+  "n": "600",
+  "m": "56",
+  "err": "0.004840483",
+  "areaErr": "0.3073564%",
+  "size": "4,437 B / 14,746 B",
+  "details": "Exact selected contract passes; gzip archive smaller \u00b7 Transport: legacy-json; equivalent legacy JSON/GZIP 4,437 B \u00b7 Scope: timestamp, pos1, pos2, pos3, pos4 \u00b7 Excluded: none \u00b7 Required guarantee: strong \u00b7 Stored policy: 0.005 / 0.05 \u00b7 Source SHA-256: 31f20baef0edd5f75c066b322f95aac11e7420aa11698f0edc16be3f18fd4e85 \u00b7 Exact selected-value retention: NO \u00b7 Whole-record nonzero reference: YES \u00b7 Global direct / strong: PASS / PASS \u00b7 Compressed certificate issued: YES",
+  "page_errors": [],
+  "archive_download_enabled": true,
+  "verification_report_enabled": true,
+  "local_table_rows": 6
+}

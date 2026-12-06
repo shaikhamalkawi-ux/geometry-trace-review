@@ -1,0 +1,61 @@
+{
+  "status": "PRIVATE_AUTHOR_REVIEW_CANDIDATE",
+  "main_pages": 28,
+  "supplement_pages": 76,
+  "combined_pages": 104,
+  "prior_supplement_raster_parity": "74/74",
+  "clean_build_render_and_text_parity": "104/104",
+  "combined_render_and_text_parity": "104/104",
+  "propositions": 10,
+  "equations": 18,
+  "references": 50,
+  "tables": 75,
+  "figures": 16,
+  "changed_historical_source_files": [
+    "README.md",
+    "manuscript.tex",
+    "references.tex",
+    "supplement.tex"
+  ],
+  "unchanged_historical_source_files": 40,
+  "external_ledgers": {
+    "E1": {
+      "comparisons": 2880,
+      "parents": 80,
+      "admissions": 5,
+      "row_predicates": 34560,
+      "aggregate_fields": 560
+    },
+    "E2": {
+      "comparisons": 8640,
+      "parents": 240,
+      "admissions": 13,
+      "row_predicates": 103680,
+      "aggregate_fields": 1456
+    }
+  },
+  "bridge_replay_matching_files": [
+    "batch_verification.csv",
+    "calibration.json",
+    "comparison_ledger.csv",
+    "failures.json",
+    "parent_witness.csv",
+    "partition_selection_plan.json",
+    "payload_verification.csv",
+    "record_metadata.csv",
+    "run_status.json",
+    "selection_plan.json",
+    "source_admission.csv",
+    "summary.csv",
+    "synthetic.json"
+  ],
+  "bridge_replay_mismatches": [],
+  "external_algorithm_identical": true,
+  "source_original_HDF5_rehashed": false,
+  "full_historical_replay": false,
+  "first_bridge_replay_attempt": "Rejected existing output directory; retry in a new directory passed. No code or data changes.",
+  "overfull_boxes": 0,
+  "undefined_citations_references": 0,
+  "type3_fonts": 0,
+  "all_fonts_embedded": true
+}

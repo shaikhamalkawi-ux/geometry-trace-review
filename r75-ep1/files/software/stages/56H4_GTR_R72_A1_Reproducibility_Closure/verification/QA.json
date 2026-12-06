@@ -1,0 +1,42 @@
+{
+  "scope": "Frozen timing arithmetic reproduced, not independently remeasured. Raw replay optional.",
+  "full_R72_archive": {
+    "unique_zip_archives": 50,
+    "manifest_files": 46,
+    "local_manifest_entries": 1007,
+    "cross_reference_entries": 20
+  },
+  "codec_archive": {
+    "unique_zip_archives": 8,
+    "manifest_files": 10,
+    "local_manifest_entries": 193,
+    "cross_reference_entries": 0,
+    "external_R61_manifest_pending_full_lineage": 1
+  },
+  "locked_source_files_verified": [
+    "bridge/part_7e7841f25660010d605631c5_batch00001.zip",
+    "bridge/part_7e7841f25660010d605631c5_batch00002.zip",
+    "upc/A_05_Healthy_experiment_2-1.csv",
+    "upc/A_05_9Nm_level_1_experiment_2-1.csv",
+    "pamy/pamy_data_7__part_001.zip",
+    "pamy/pamy_data_15__part_001.zip"
+  ],
+  "frozen_replay": {
+    "identical_files": [
+      "workload_codec_accounting.csv",
+      "summary.csv",
+      "adaptive_vs_zstd3.csv",
+      "independent_audit.json"
+    ],
+    "audit": {
+      "status": "PASS",
+      "checks": 2108475,
+      "timing_observations": 166770,
+      "workload_rows": 110400,
+      "summary_groups": 260,
+      "adaptive_comparison_groups": 156,
+      "scope": "Separate pandas join/groupby arithmetic audit; timings are not deterministic and were not independently remeasured."
+    }
+  },
+  "raw_replay": "NOT_REQUESTED"
+}

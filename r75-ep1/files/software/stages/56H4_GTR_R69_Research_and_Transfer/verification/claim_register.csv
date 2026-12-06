@@ -1,0 +1,10 @@
+claim,disposition,evidence,boundary
+Fixed local additive service across 3 apparatus families,KEEP,A2–A4 trial ledgers; R69 aggregation,Seven existing records; warm loopback; dependent workloads
+Single-query primary application-byte reductions 35.35/35.16/45.26%,KEEP,Table S70,Pooled separate-prefix versus coupled-prefix framed bytes; excludes setup
+Full workload benefit varies; bridge zero and jacket 426 B at primary,KEEP,Table S70,Do not claim general compression or latency superiority
+Pamy2 irregular-time implementation,KEEP,A4 rational verification and synthetic checks,"New coordinate-only parents, not historical R60 replay"
+Timing and source correctness,KEEP,Recorded local service trials and re-aggregated ledgers,No new R69 timing measurement; verification is not a second physical transmission
+Trusted answer lower cost,DIAGNOSTIC,A2–A4 matched service summaries,Different evidence product
+Universal hybrid/latency advantage,REMOVE,Negative comparisons in A2–A4,No universal optimum
+Direct QPET/Safeguards comparison or field performance,HOLD,Not executed,No comparative or industrial claim
+Pamy2 public redistribution and R60/R63 recovery,HOLD,License and archive provenance incomplete,Private source routes only
