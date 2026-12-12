@@ -1,0 +1,25 @@
+{
+  "traces": 66,
+  "batches": 84,
+  "queries": 1012,
+  "deterministic_batch_files_byte_identical": 84,
+  "initial": {
+    "U": 88,
+    "P": 764,
+    "F": 160
+  },
+  "final": {
+    "P": 820,
+    "F": 192
+  },
+  "block_checks_per_pass": {
+    "archive": 43599,
+    "endpoints": 1021,
+    "completion": 139
+  },
+  "unique_query_completions": 88,
+  "source_files_verified_per_invocation": 16,
+  "timing_observations": 168,
+  "evidence_sha256": "ce50080b65e373a3a5dd0f87202d790eafa8c96907464512237643f653d5d1a9",
+  "claim": "local sequential in-memory receiver CPU/wall time only; no network, authentication, calibration, new instrument experiments or independent human review"
+}

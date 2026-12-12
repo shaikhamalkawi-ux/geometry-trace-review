@@ -1,0 +1,53 @@
+{
+  "scope": "precomputed indices, overlap_X only; 10 repeats; no archive/network/labor",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "runs": 240,
+  "median_ns": {
+    "shorter": 17979.5,
+    "row": 103246.5,
+    "byte": 148352.5
+  },
+  "per_record_median_ns": {
+    "Tool_4_Maryland_L_2/00.TXT": {
+      "shorter": 20290.5,
+      "row": 104863.5,
+      "byte": 144957.5
+    },
+    "Tool_4_Maryland_L_2/03.TXT": {
+      "shorter": 32259.0,
+      "row": 215238.5,
+      "byte": 339681.0
+    },
+    "Tool_4_Maryland_L_2/40.TXT": {
+      "shorter": 12299.0,
+      "row": 46365.5,
+      "byte": 128556.5
+    },
+    "Tool_4_Maryland_L_2/43.TXT": {
+      "shorter": 12089.5,
+      "row": 68645.5,
+      "byte": 92719.0
+    },
+    "Tool_5_Maryland_L_2/00.TXT": {
+      "shorter": 22552.5,
+      "row": 125659.5,
+      "byte": 189810.0
+    },
+    "Tool_5_Maryland_L_2/03.TXT": {
+      "shorter": 29182.0,
+      "row": 201760.0,
+      "byte": 242502.0
+    },
+    "Tool_5_Maryland_L_2/40.TXT": {
+      "shorter": 9964.5,
+      "row": 43500.5,
+      "byte": 62387.0
+    },
+    "Tool_5_Maryland_L_2/43.TXT": {
+      "shorter": 7270.5,
+      "row": 33833.5,
+      "byte": 45202.5
+    }
+  }
+}

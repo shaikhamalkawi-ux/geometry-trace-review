@@ -1,0 +1,76 @@
+{
+  "bare": {
+    "U": 180
+  },
+  "conditioned": {
+    "P": 41,
+    "U": 139
+  },
+  "decision_direct_rows": 1401,
+  "decision_inside_rows": 619,
+  "decision_shorter_rows": 450,
+  "direct_decimal_and_determinant_checks": 180,
+  "exact_direct_rows": 2080,
+  "exact_inside_rows": 631,
+  "exact_shorter_rows": 462,
+  "exact_support_checks": 360,
+  "false_determinate": 0,
+  "knots": 225,
+  "max_relative_error": 0.03543930547113771,
+  "median_relative_error": 0.002649008123550226,
+  "per_file": {
+    "complex-force-displacement_1.csv": {
+      "conditioned": {
+        "P": 15,
+        "U": 75
+      },
+      "truth": {
+        "P": 90
+      }
+    },
+    "simple-force-displacement_1.csv": {
+      "conditioned": {
+        "P": 26,
+        "U": 64
+      },
+      "truth": {
+        "P": 90
+      }
+    }
+  },
+  "queries": 180,
+  "records": 10,
+  "source_rows": 760,
+  "sources": [
+    {
+      "bytes": 5400,
+      "file": "complex-force-displacement_1.csv",
+      "git_blob_sha1": "2efdf4836be2409cb16306038a30474d468e99cc",
+      "reset_indices": [
+        76,
+        152,
+        228,
+        304
+      ],
+      "rows": 380,
+      "sha256": "70169ed379747edd84fa1b2f290e5146cfb6c287bcbafd0ff6ac08d76a3954bd"
+    },
+    {
+      "bytes": 5381,
+      "file": "simple-force-displacement_1.csv",
+      "git_blob_sha1": "c299c4ec6b399c2f3b20fab2533edc9051e5d3d2",
+      "reset_indices": [
+        76,
+        152,
+        228,
+        304
+      ],
+      "rows": 380,
+      "sha256": "b062f5e776895c19a8bf139814df5625775ce326cc52087fb64ccdace126250d"
+    }
+  ],
+  "status": "KEEP_LIMITED_ORDERED_PUBLISHED_COORDINATES",
+  "truth": {
+    "P": 180
+  }
+}

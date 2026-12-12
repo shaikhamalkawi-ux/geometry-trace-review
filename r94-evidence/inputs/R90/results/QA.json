@@ -1,0 +1,43 @@
+{
+  "actual_cache_hits": 18,
+  "archive_check_reduction_pct": 14.681529392875984,
+  "archive_checks_saved": 6401,
+  "batches": 84,
+  "cache_misses": 66,
+  "checks": {
+    "R88_checks": {
+      "archive": 43599,
+      "completion": 139,
+      "endpoints": 1021
+    },
+    "R90_cold_checks": {
+      "archive": 43599,
+      "completion": 139,
+      "endpoints": 1021
+    },
+    "R90_persistent_checks": {
+      "archive": 37198,
+      "completion": 139,
+      "endpoints": 1021
+    }
+  },
+  "completions": 88,
+  "deterministic_evidence_sha256": "a320ff4de3304e61db51a8a49e78189f05069639dce53ee67c52346b8f353718",
+  "evidence_identical": true,
+  "final": {
+    "F": 192,
+    "P": 820,
+    "U": 0
+  },
+  "inherited_impossible_totals": 1000,
+  "inherited_vertex_oracles": 500,
+  "initial": {
+    "F": 160,
+    "P": 764,
+    "U": 88
+  },
+  "multi_batch_traces": 18,
+  "new_synthetic_checks": 26,
+  "queries": 1012,
+  "traces": 66
+}

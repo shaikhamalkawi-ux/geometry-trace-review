@@ -1,0 +1,13 @@
+{
+  "checked_cpu_ns": 67636527,
+  "checked_wall_ns": 67639284,
+  "kind": "fixed",
+  "legacy_cpu_ns": 18805880,
+  "legacy_wall_ns": 18804942,
+  "order": "legacy-first",
+  "ordinal": 76,
+  "queries": 10,
+  "rows": 3821,
+  "scope": "ETH_raw_time",
+  "trace": "02_TUB/LS1_to_LS2.DAT"
+}

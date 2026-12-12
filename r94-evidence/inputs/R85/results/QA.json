@@ -1,0 +1,12 @@
+{
+  "traces": 66,
+  "batches": 84,
+  "queries": 1012,
+  "malformed_packet_rejections": 7,
+  "all_inherited_intervals_match": true,
+  "all_direct_references_match": true,
+  "all_receiver_final_decisions_match": true,
+  "all_shorter_row_counts_match": true,
+  "source_integrity": "PASS",
+  "zlib_version": "1.3.1"
+}

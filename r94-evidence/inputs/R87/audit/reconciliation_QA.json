@@ -1,0 +1,12 @@
+{
+  "archive_count": 9,
+  "manifest_entries": 202,
+  "unique_prior_query_matches": 1012,
+  "exact_rational_verdict_matches": 1012,
+  "reference_containment_checks": 1012,
+  "completion_exact_reference_matches": 88,
+  "batch_accounting_checks": 84,
+  "contrast_endpoint_equality_checks": 631,
+  "status": "PASS",
+  "scope": "Locked-ledger reconciliation; not raw data replay, network measurements, new empirical evaluation, or human review."
+}

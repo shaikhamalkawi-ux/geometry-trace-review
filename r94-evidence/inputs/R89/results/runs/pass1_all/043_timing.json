@@ -1,0 +1,13 @@
+{
+  "checked_cpu_ns": 9917671,
+  "checked_wall_ns": 9916132,
+  "kind": "fixed",
+  "legacy_cpu_ns": 3694024,
+  "legacy_wall_ns": 3694603,
+  "order": "checked-first",
+  "ordinal": 43,
+  "queries": 10,
+  "rows": 776,
+  "scope": "EPFL",
+  "trace": "Ciutina and Stratan_2008.xlsx/PT-22-C"
+}

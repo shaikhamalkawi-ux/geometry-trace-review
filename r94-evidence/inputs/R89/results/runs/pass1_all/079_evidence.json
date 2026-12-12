@@ -1,0 +1,133 @@
+{
+  "block_checks": {
+    "archive": 3017,
+    "completion": 2,
+    "endpoints": 17
+  },
+  "kind": "fixed",
+  "knots": 3018,
+  "ordinal": 79,
+  "packet_sha256": [
+    "e2e45d11d86e2b8cc93c0acf5c1b80dd86e07ec7b9c3e1d64cbfd7558e13f0ed",
+    "13e3ff7df547751527e36cc18211d37580208e205462229684c7069840e9d0a0",
+    "482ff559136dc2958b6f021f76dff5e373c1963b64b5dee400df121a2eab5f03",
+    "2d74d01ffb2a05cc2e7a8fb2280ac03797befdcdc37234518a93bcdd2fc7abc9"
+  ],
+  "queries": 10,
+  "queries_result": [
+    {
+      "a": 655,
+      "b": 1966,
+      "completed_reference": "",
+      "final": "P",
+      "held": "16557285142499",
+      "initial": "P",
+      "lower": "15991753505250",
+      "reference": "16598129960000",
+      "upper": "17186933217250"
+    },
+    {
+      "a": 3277,
+      "b": 4588,
+      "completed_reference": "",
+      "final": "P",
+      "held": "21140968109688",
+      "initial": "P",
+      "lower": "20746027090000",
+      "reference": "21251745500000",
+      "upper": "21779301080000"
+    },
+    {
+      "a": 5899,
+      "b": 7210,
+      "completed_reference": "7349929460000",
+      "final": "F",
+      "held": "6981935516875",
+      "initial": "U",
+      "lower": "7009558000000",
+      "reference": "7349929460000",
+      "upper": "7690951012000"
+    },
+    {
+      "a": 8521,
+      "b": 9832,
+      "completed_reference": "",
+      "final": "P",
+      "held": "21360998392188",
+      "initial": "P",
+      "lower": "21130028994000",
+      "reference": "21384222030000",
+      "upper": "21642655294000"
+    },
+    {
+      "a": 11143,
+      "b": 12454,
+      "completed_reference": "",
+      "final": "P",
+      "held": "31341764946875",
+      "initial": "P",
+      "lower": "31338305953096",
+      "reference": "31754392650000",
+      "upper": "32169910707096"
+    },
+    {
+      "a": 13766,
+      "b": 15077,
+      "completed_reference": "",
+      "final": "P",
+      "held": "193890427635062",
+      "initial": "P",
+      "lower": "194760614155800",
+      "reference": "194773296317800",
+      "upper": "194785847339800"
+    },
+    {
+      "a": 16388,
+      "b": 17699,
+      "completed_reference": "",
+      "final": "P",
+      "held": "112105562220070",
+      "initial": "P",
+      "lower": "112541433409743",
+      "reference": "112713532716970",
+      "upper": "112885335569583"
+    },
+    {
+      "a": 19010,
+      "b": 20321,
+      "completed_reference": "",
+      "final": "P",
+      "held": "178004742486277",
+      "initial": "P",
+      "lower": "179594429255300",
+      "reference": "179621234160800",
+      "upper": "179648510191300"
+    },
+    {
+      "a": 21632,
+      "b": 22943,
+      "completed_reference": "",
+      "final": "P",
+      "held": "515095768589125",
+      "initial": "P",
+      "lower": "518205226530230",
+      "reference": "518205226530230",
+      "upper": "518205226530230"
+    },
+    {
+      "a": 24254,
+      "b": 25565,
+      "completed_reference": "",
+      "final": "P",
+      "held": "455885689272282",
+      "initial": "P",
+      "lower": "457100693214140",
+      "reference": "457235386751140",
+      "upper": "457405742918140"
+    }
+  ],
+  "rows": 26222,
+  "scope": "ETH_processed",
+  "trace": "TUA/DISP_NS_W_IND/2276-28497",
+  "unresolved": 1
+}

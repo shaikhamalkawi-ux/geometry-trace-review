@@ -1,0 +1,22 @@
+{
+  "Python": "3.13.5",
+  "R83_manifest_checks": 20,
+  "all_modes_interval_checks": 1560,
+  "archived_provider_and_H3_ledger_crosschecks": 26,
+  "h5py": "3.15.1",
+  "identical_record_checkpoints": 26,
+  "identical_result_files": 6,
+  "numpy": "2.3.5",
+  "original_source_identity_checks": 26,
+  "primary_unique_windows": 260,
+  "result_sha256": {
+    "admission.csv": "f999031f8bb79fe44b3d128278bebc467611e43541e242a85775ef30c389b869",
+    "batch_rows.csv": "4f3df7a9b47f6f47b049119f2c2fcd6adf8aa3af33d2b8264809e442b73ba6bd",
+    "paired_comparison.csv": "18ed92276a595dcfce3d93a3f055111df37b030a887dae16876e51dd7de097d6",
+    "query_ledger.csv": "be54eb9d3ed8c651a998ddd1944605e9674117d0dc4dba5aaca445b92a944b84",
+    "summary.json": "64e0fbc5efa51ab70a8b6641db3ad2859438d2f8d3f22438002f31d2e3284403",
+    "trace_summary.csv": "70ad8ece79045dd97167c15e3b31460bb90105cd15ef982e71041920a3bebe41"
+  },
+  "two_complete_raw_replays": true,
+  "uniform_grid_control": "PASS"
+}

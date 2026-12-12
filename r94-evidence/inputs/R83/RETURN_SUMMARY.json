@@ -1,0 +1,31 @@
+{
+  "project": "56H4 n",
+  "run_id": "20261209T204841665483Z",
+  "scientific_admission": "HOLD_PENDING_DOCUMENTED_CHANNEL_AND_SAMPLE_REVIEW",
+  "eth": {
+    "archive_identity": {
+      "sha256": "0a5975c19c68ffe78f3eb935d72722a7bc06e38232699093fb93ad2da027a0bc",
+      "md5": "f670a989b30059d18ded5c405512e7fa",
+      "bytes": 559632408
+    },
+    "archive_members": 4096,
+    "full_documents": 5,
+    "full_postprocessed": 4,
+    "full_raw_examples": 4,
+    "raw_prefixes": 512,
+    "bundle": {
+      "sha256": "937e54e8bdb092c99355a46d30e840e47571b1dac73dc101f53bc44033e27fc9",
+      "md5": "9ef4f54358985c5b2a531766ca7758ad",
+      "bytes": 24239484
+    },
+    "scope": "SELECTIVE_EXTRACTION_PASS_NOT_SCIENTIFIC_ADMISSION"
+  },
+  "saari": {
+    "status": "PASS_DOWNLOADED_VERIFIED",
+    "filename": "Saari et al_ 2004.xlsx",
+    "url": "https://zenodo.org/records/4660271/files/Saari%20et%20al_%202004.xlsx?download=1",
+    "sha256": "f2827c3e6ced8605220e62027d98460d89627fdc7dab648d4f7dd33c909ff2cf",
+    "md5": "3ad8e4f7464a8f1119ac2add886a54dc",
+    "bytes": 21137
+  }
+}

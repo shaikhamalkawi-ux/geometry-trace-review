@@ -1,0 +1,14 @@
+{
+  "vertex_oracles": 500,
+  "outside_totals_rejected": 1000,
+  "full_block_false_impossible_legacy_accepted": true,
+  "full_block_impossible_new_rejected": true,
+  "joint_endpoint_rejected": true,
+  "two_individually_feasible_endpoints_jointly_rejected": true,
+  "completion_inconsistent_rejected": true,
+  "duplicate_completion_rejected": true,
+  "missing_completion_abstains": true,
+  "valid_completion_resolved": true,
+  "feasible_false_total_remains_accepted": true,
+  "optimized_python_rejected": true
+}

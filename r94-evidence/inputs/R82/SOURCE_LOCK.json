@@ -1,0 +1,40 @@
+[
+  {
+    "record_id": 22087404,
+    "source": "UCSD_cyclic_structural_steel",
+    "doi": "10.5281/zenodo.22087404",
+    "license": "CC BY 4.0",
+    "filename": "archive.zip",
+    "expected_md5": "0208d14ad7266a0826ddda590a44352d",
+    "record_url": "https://zenodo.org/records/22087404",
+    "relative_path": "sources/UCSD_cyclic_structural_steel/archive.zip",
+    "checked_utc": "2026-12-08T09:31:06.009505+00:00",
+    "md5": "0208d14ad7266a0826ddda590a44352d",
+    "sha256": "087fb4647344d07833f542475c71cb0c4d64b1f62b59cb44435cc1ad5cc99d46",
+    "bytes": 11959958,
+    "archive_members": 97,
+    "archive_integrity": "PASS_CRC",
+    "status": "PASS_DOWNLOADED",
+    "download_url": "https://zenodo.org/records/22087404/files/archive.zip?download=1",
+    "drive_id": "REDACTED_PRIVATE_DRIVE_ID"
+  },
+  {
+    "record_id": 10829958,
+    "source": "UPC_Salerno_cyclic_stainless_steel",
+    "doi": "10.5281/zenodo.10829958",
+    "license": "CC BY 4.0",
+    "filename": "Experimental data of a stainless steel specimen under cylic bending.xlsx",
+    "expected_md5": "1f7f3a346f3d91245fabb1e3f563fc71",
+    "record_url": "https://zenodo.org/records/10829958",
+    "relative_path": "sources/UPC_Salerno_cyclic_stainless_steel/Experimental data of a stainless steel specimen under cylic bending.xlsx",
+    "checked_utc": "2026-12-08T09:31:17.110875+00:00",
+    "md5": "1f7f3a346f3d91245fabb1e3f563fc71",
+    "sha256": "26065e56a3923add82c988876037fa5e50991eecc5c2e8c2ad636b3e2b430673",
+    "bytes": 2681619,
+    "archive_members": 13,
+    "archive_integrity": "PASS_CRC",
+    "status": "PASS_DOWNLOADED",
+    "download_url": "https://zenodo.org/records/10829958/files/Experimental%20data%20of%20a%20stainless%20steel%20specimen%20under%20cylic%20bending.xlsx?download=1",
+    "drive_id": "REDACTED_PRIVATE_DRIVE_ID"
+  }
+]

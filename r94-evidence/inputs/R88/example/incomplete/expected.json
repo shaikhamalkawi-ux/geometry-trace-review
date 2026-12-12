@@ -1,0 +1,23 @@
+{
+  "scope": "SYNTHETIC",
+  "trace": "illustration",
+  "mode": "index",
+  "evidence_status": "CONTINUOUS_CONSISTENCY_ONLY",
+  "block_checks": {
+    "archive": 1,
+    "endpoints": 1,
+    "completion": 0
+  },
+  "queries": [
+    {
+      "a": 0,
+      "b": 2,
+      "held": "0",
+      "initial": "U",
+      "lower": "-2",
+      "upper": "4",
+      "final": "U",
+      "exact_reference_when_completed": null
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "block_checks": {
+    "archive": 173,
+    "completion": 0,
+    "endpoints": 2
+  },
+  "kind": "ramp_pair",
+  "knots": 174,
+  "ordinal": 35,
+  "packet_sha256": [
+    "e8545fafabddddc8d518c0feeed3387886e5dc12d870b33b9233e13be666c3b1",
+    "ecda8b2e1bb5a699ffd0d8430151e8ec6260d1a0092d4a4a2cb1f73837bb36c3",
+    "6768a391e64e4429f42bc3862863acfffef0192d2441320becb584e2ecb110c2"
+  ],
+  "queries": 8,
+  "queries_result": [
+    {
+      "a": 343,
+      "b": 888,
+      "completed_reference": "",
+      "final": "P",
+      "held": "2181909513752420000",
+      "initial": "P",
+      "lower": "2192426122384210000",
+      "reference": "2192426122384210000",
+      "upper": "2192426122384210000"
+    },
+    {
+      "a": 620,
+      "b": 1173,
+      "completed_reference": "",
+      "final": "P",
+      "held": "2109893181692970000",
+      "initial": "P",
+      "lower": "2122435852102800000",
+      "reference": "2122435852102800000",
+      "upper": "2122435852102800000"
+    },
+    {
+      "a": 888,
+      "b": 1444,
+      "completed_reference": "",
+      "final": "P",
+      "held": "2100162410620184000",
+      "initial": "P",
+      "lower": "2111020159410980000",
+      "reference": "2111020159410980000",
+      "upper": "2111020159410980000"
+    },
+    {
+      "a": 1173,
+      "b": 1737,
+      "completed_reference": "",
+      "final": "P",
+      "held": "2161218164291124000",
+      "initial": "P",
+      "lower": "2171363052518810000",
+      "reference": "2171363052518810000",
+      "upper": "2171363052518810000"
+    },
+    {
+      "a": 1444,
+      "b": 2157,
+      "completed_reference": "",
+      "final": "P",
+      "held": "3867097976889670000",
+      "initial": "P",
+      "lower": "3883673799206850000",
+      "reference": "3883673799206850000",
+      "upper": "3883673799206850000"
+    },
+    {
+      "a": 1737,
+      "b": 2639,
+      "completed_reference": "",
+      "final": "P",
+      "held": "5576393848306880000",
+      "initial": "P",
+      "lower": "5596580811131220000",
+      "reference": "5596580811131220000",
+      "upper": "5596580811131220000"
+    },
+    {
+      "a": 2157,
+      "b": 3105,
+      "completed_reference": "",
+      "final": "P",
+      "held": "5497771905219000000",
+      "initial": "P",
+      "lower": "5523120347353390000",
+      "reference": "5523120347353390000",
+      "upper": "5523120347353390000"
+    },
+    {
+      "a": 2639,
+      "b": 3608,
+      "completed_reference": "",
+      "final": "P",
+      "held": "5456918536016500000",
+      "initial": "P",
+      "lower": "5476807288358564000",
+      "reference": "5476807288358564000",
+      "upper": "5476807288358564000"
+    }
+  ],
+  "rows": 4688,
+  "scope": "UCSD",
+  "trace": "experimental/data/GP/4x4x38-NHT/GP-NHT01.csv",
+  "unresolved": 0
+}

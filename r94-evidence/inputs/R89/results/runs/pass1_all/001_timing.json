@@ -1,0 +1,13 @@
+{
+  "checked_cpu_ns": 448354933,
+  "checked_wall_ns": 448395160,
+  "kind": "ramp_pair",
+  "legacy_cpu_ns": 76512848,
+  "legacy_wall_ns": 76526783,
+  "order": "checked-first",
+  "ordinal": 1,
+  "queries": 55,
+  "rows": 46573,
+  "scope": "UCSD",
+  "trace": "experimental/data/BB/4x4x14-NHT/spec03.csv"
+}

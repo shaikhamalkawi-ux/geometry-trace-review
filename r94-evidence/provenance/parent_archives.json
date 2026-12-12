@@ -1,0 +1,72 @@
+{
+  "R79": {
+    "archive": "56H4_GTR_R79_JER_RESEARCH_CANDIDATE_20261208.zip",
+    "original_manifest_entries": 32,
+    "sha256": "21d1e8b2b601d90903faa88870d38fb2f9b1887658a41c202c22738dc87f8168"
+  },
+  "R80": {
+    "archive": "56H4_R80_DEV2_Independent_Raw_Replay_and_Engineering_Audit.zip",
+    "original_manifest_entries": 44,
+    "sha256": "a53519e4e4279b4bc6ab29b373f7fd3033111f26b4f1d28042475c364d4b843c"
+  },
+  "R81DEV1": {
+    "archive": "56H4_R81_DEV1_External_Robotic_Torque_Rotation.zip",
+    "original_manifest_entries": 28,
+    "sha256": "b812ad8f1b24454d821fec3843694f590fe435d0febce013da7baabfb4837996"
+  },
+  "R81DEV2": {
+    "archive": "56H4_R81_DEV2_Ordered_Force_Displacement_Pilot.zip",
+    "original_manifest_entries": 10,
+    "sha256": "3e9b9099512fcffb62572b9e500328b8aee8c715e19768f7f48a8a15c1250db7"
+  },
+  "R82": {
+    "archive": "56H4_R82_Cyclic_Rejection_and_Engineering_Evidence.zip",
+    "original_manifest_entries": 22,
+    "sha256": "9a381575c7d4832160a2187226d7a98fcb1ae0eee63ffc18fb42afa0a68b4082"
+  },
+  "R82DEV1": {
+    "archive": "56H4_R82_DEV1_EPFL_ETH_Admission_Development.zip",
+    "original_manifest_entries": 13,
+    "sha256": "c9ba1b60f1535c3b020acc701b13c4487fab11be167187a3b092d58402b1d843"
+  },
+  "R83": {
+    "archive": "56H4_R83_ETH_Native_Time_and_Processed_Trace_Verification.zip",
+    "original_manifest_entries": 20,
+    "sha256": "3bea35ecf9c6778fdde2e01a0ce9e7ef0598d3d172cf2cf788eb64a8fde4d569"
+  },
+  "R84": {
+    "archive": "56H4_R84_Candidate_Contrast_and_Novelty_Audit.zip",
+    "original_manifest_entries": 17,
+    "sha256": "3d641ff25f5613ed76814a14c889afa8184f063af6714424b4f1504ce6051aab"
+  },
+  "R85": {
+    "archive": "56H4_R85_Exact_Serialized_Engineering_Review.zip",
+    "original_manifest_entries": 16,
+    "sha256": "69ceb772a811b0ccd6b097b0d859557e11e5f38a182d795df23398a139bffe85"
+  },
+  "R87": {
+    "archive": "56H4_R87_Complete_Review_Package.zip",
+    "original_manifest_entries": 20,
+    "sha256": "87d332eeb65119e9462f9cf3a1c22e8134fa2cabd02df0127a1c44fd664c7a09"
+  },
+  "R88": {
+    "archive": "56H4_R88_Receiver_Consistency_Review.zip",
+    "original_manifest_entries": 26,
+    "sha256": "645df11aaa9575ddd92aee5ecb04d1cf7bc54ef6f7b48161955439eaacf07232"
+  },
+  "R89": {
+    "archive": "56H4_R89_Full_Scope_Consistency_and_Receiver_Cost_Audit.zip",
+    "original_manifest_entries": 356,
+    "sha256": "5c82a5048d869c86adfe79efe563fe43f5bbb5f7660f890909c9b4cf600cf4e4"
+  },
+  "R90": {
+    "archive": "56H4_R90_Identity_Bound_Verified_Archive_Cache.zip",
+    "original_manifest_entries": 107,
+    "sha256": "02a10a4ebb560b8b95947a42cb3f7446554dce8db843148954b1f0227d342a4e"
+  },
+  "R92": {
+    "archive": "56H4_R92_DaRUS_Common_Recorded_Clock_Transfer.zip",
+    "original_manifest_entries": 16,
+    "sha256": "a01ccc2925e211137f94cbf995995b457061ff788a0f47e1724d589923d25761"
+  }
+}

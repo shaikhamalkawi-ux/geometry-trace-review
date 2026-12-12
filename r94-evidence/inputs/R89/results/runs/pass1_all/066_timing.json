@@ -1,0 +1,13 @@
+{
+  "checked_cpu_ns": 10547857,
+  "checked_wall_ns": 10549083,
+  "kind": "fixed",
+  "legacy_cpu_ns": 4593512,
+  "legacy_wall_ns": 4593044,
+  "order": "legacy-first",
+  "ordinal": 66,
+  "queries": 10,
+  "rows": 843,
+  "scope": "EPFL",
+  "trace": "Zandonini and Bursi_2000.xlsx/NPC-02"
+}

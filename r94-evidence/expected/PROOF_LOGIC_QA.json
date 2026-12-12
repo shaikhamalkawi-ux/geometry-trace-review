@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "seed": 2026121108,
+  "checks": {
+    "determinant_chain_extrema": 100,
+    "realized_one_sided_dp": 452,
+    "one_cut_pure_side_extrema": 634,
+    "two_cut_pattern_common_set": 532,
+    "strict_common_witness_example": 1,
+    "open_vertex_dp_vs_exhaustive": 90,
+    "closed_vertex_dp_vs_exhaustive": 90
+  },
+  "scope": "finite synthetic determinant paths and disjoint-cut interval algebra; not a mathematical proof or raw experimental replay"
+}

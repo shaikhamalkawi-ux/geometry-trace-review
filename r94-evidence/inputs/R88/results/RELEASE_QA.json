@@ -1,0 +1,18 @@
+{
+  "real_replays": 2,
+  "real_QA_byte_identical": true,
+  "unique_queries": 50,
+  "codecs": 2,
+  "unresolved_completions": 10,
+  "block_checks_per_codec": {
+    "archive": 5570,
+    "endpoints": 69,
+    "completion": 18
+  },
+  "synthetic_vertex_oracles": 500,
+  "outside_totals_rejected": 1000,
+  "prior_R85_manifest_verified": 16,
+  "prior_R87_manifest_verified": 20,
+  "python": "3.13.5",
+  "scope": "limited technical replay, not full 84 batches"
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "file": "56H4_R82_Cyclic_Rejection_and_Engineering_Evidence.zip",
+    "sha256": "9a381575c7d4832160a2187226d7a98fcb1ae0eee63ffc18fb42afa0a68b4082",
+    "bytes": 90385
+  },
+  {
+    "file": "56H4_R82_DEV1_EPFL_ETH_Admission_Development.zip",
+    "sha256": "c9ba1b60f1535c3b020acc701b13c4487fab11be167187a3b092d58402b1d843",
+    "bytes": 64084
+  },
+  {
+    "file": "56H4_R83_ETH_Native_Time_and_Processed_Trace_Verification.zip",
+    "sha256": "3bea35ecf9c6778fdde2e01a0ce9e7ef0598d3d172cf2cf788eb64a8fde4d569",
+    "bytes": 253108
+  },
+  {
+    "file": "archive.zip",
+    "sha256": "087fb4647344d07833f542475c71cb0c4d64b1f62b59cb44435cc1ad5cc99d46",
+    "bytes": 11959958
+  },
+  {
+    "file": "Experimental data of a stainless steel specimen under cylic bending.xlsx",
+    "sha256": "26065e56a3923add82c988876037fa5e50991eecc5c2e8c2ad636b3e2b430673",
+    "bytes": 2681619
+  },
+  {
+    "file": "ETH_selected_review_bundle.zip",
+    "sha256": "937e54e8bdb092c99355a46d30e840e47571b1dac73dc101f53bc44033e27fc9",
+    "bytes": 24239484
+  },
+  {
+    "file": "Aribert and Lachal_2000.xlsx",
+    "sha256": "74d05a8a505b68d532c052ecdedc463ab9292d885c9b2a400f2942f59c8d0372",
+    "bytes": 20580
+  },
+  {
+    "file": "Ciutina and Stratan_2008.xlsx",
+    "sha256": "c3dea11d53d985020463b7d0600e70398e71a4522899a3ab7c825f6ffe8fcf48",
+    "bytes": 40182
+  },
+  {
+    "file": "Civjan and Singh_2003.xlsx",
+    "sha256": "45b3f7746cc53929738c143c2a26e8a63e55734f291d7f0c96d661bbf6adf200",
+    "bytes": 24086
+  },
+  {
+    "file": "Fan and Liu_2014.xlsx",
+    "sha256": "e5490689f651b4a70615d9f3ecdcd4ae6969e6dea06638f9e36b7a2121a86c81",
+    "bytes": 16657
+  },
+  {
+    "file": "Hawkins and Mitchell_1984.xlsx",
+    "sha256": "c30dcc5751736bebce6097b477f3dd2240adffdb5449b1686b83148cdd2c93d6",
+    "bytes": 21815
+  },
+  {
+    "file": "Nakajima et al_2003.xlsx",
+    "sha256": "bdfa87d37b21a01843cfbae47bf644b1c02db46b52f8f85962737aa7586ff83f",
+    "bytes": 18792
+  },
+  {
+    "file": "Sun et al_2019.xlsx",
+    "sha256": "87b8f0c529d3cb756f63d63aeb6e1bee1e6e64de68543a398a01018816c66f1e",
+    "bytes": 27578
+  },
+  {
+    "file": "Suzuki and Kimura_2019.xlsx",
+    "sha256": "8c3dc7f4f721038e722d7da8641d52c8640367cf54011ed2baf2e77dab109bec",
+    "bytes": 253466
+  },
+  {
+    "file": "Zandonini and Bursi_2000.xlsx",
+    "sha256": "fe36a312bbb03a3b0b7e3c8972923795cbddf63de885506ca565c5b0ecba003d",
+    "bytes": 79876
+  },
+  {
+    "file": "Zhai et al_2018.xlsx",
+    "sha256": "3bead0d687d79b2591aa0ba7aae6c0db08a0b992df976b24e171a68337461e9d",
+    "bytes": 38380
+  }
+]

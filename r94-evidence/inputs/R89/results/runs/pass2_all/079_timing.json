@@ -1,0 +1,13 @@
+{
+  "checked_cpu_ns": 257325713,
+  "checked_wall_ns": 257328029,
+  "kind": "fixed",
+  "legacy_cpu_ns": 184303787,
+  "legacy_wall_ns": 184369531,
+  "order": "legacy-first",
+  "ordinal": 79,
+  "queries": 10,
+  "rows": 26222,
+  "scope": "ETH_processed",
+  "trace": "TUA/DISP_NS_W_IND/2276-28497"
+}

@@ -1,0 +1,13 @@
+{
+  "checked_cpu_ns": 5417257,
+  "checked_wall_ns": 5416605,
+  "kind": "fixed",
+  "legacy_cpu_ns": 2168355,
+  "legacy_wall_ns": 2170125,
+  "order": "checked-first",
+  "ordinal": 50,
+  "queries": 10,
+  "rows": 406,
+  "scope": "EPFL",
+  "trace": "Sun et al_2019.xlsx/C3"
+}

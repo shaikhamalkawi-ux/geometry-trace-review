@@ -1,0 +1,39 @@
+{
+  "source_sha256": "26065e56a3923add82c988876037fa5e50991eecc5c2e8c2ad636b3e2b430673",
+  "specimen": "S1-L1",
+  "status": "KEEP_LIMITED_RECORDED_COORDINATES",
+  "rows": 125157,
+  "knots": 1258,
+  "x_scale": 18,
+  "y_scale": 19,
+  "cap_x": 2090155999999999900,
+  "cap_y": 3793795000000000100,
+  "x_zero": 20,
+  "y_zero": 31,
+  "repeat_x": 1984,
+  "time": "not present",
+  "ramps": "not present",
+  "queries": 10,
+  "truth": {
+    "F": 1,
+    "P": 9
+  },
+  "bare": {
+    "U": 10
+  },
+  "conditioned": {
+    "U": 2,
+    "P": 8
+  },
+  "shared": {
+    "U": 2,
+    "P": 8
+  },
+  "false_decisions": 0,
+  "dp_matches": 1329,
+  "plan_checks": 112,
+  "completion_checks": 60,
+  "direct_missing_rows": 61964,
+  "inside_rows": 178,
+  "shorter_rows": 106
+}

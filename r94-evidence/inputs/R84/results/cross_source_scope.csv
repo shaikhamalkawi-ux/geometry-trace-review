@@ -1,0 +1,9 @@
+scope,version,queries,reference_pass,reference_fail,certificate_pass,certificate_fail,unresolved,source_frame,method,source_member
+Steel column moment-rotation,R79/R80-DEV2,202,188,14,133,0,69,"12 recordings, recorded row index, no timestamps",exact conditional geometry; R80 independently replayed,R79 results/steel_aggregate.json + R80 results/status.json
+Minnesota torque-rotation,R81-DEV1,144,144,0,137,0,7,8 records; time unit and device identity unresolved,exact conditional geometry,results/status.json
+TRUNC force-displacement,R81-DEV2,180,180,0,41,0,139,10 published segmented traces; native acquisition not established,"conservative pilot, not full original P5-P8",results/summary.json
+UCSD force-displacement,R82,582,447,135,411,122,49,23 records; all reference fails in four BB specimens,"exact conditional geometry, index grid",summary.json query_groups/all
+UPC/Salerno force-displacement,R82,10,9,1,8,0,2,one recorded specimen; no physical timestamp,"exact conditional geometry, index grid",upc_summary.json
+EPFL published shear-slip tables,R82-DEV1,320,290,30,290,30,0,32 eligible published tables; 0 native instrument admissions,"exact conditional geometry, representation-only",results/summary.json
+ETH actuator native recorded-export grid,R83,40,15,25,6,8,26,four files from two specimens; not continuous-time calibration,exact recorded-time conditional geometry,results/summary.json groups/raw_actuator_recorded_time
+ETH processed wall,R83,60,59,1,49,0,11,six runs/channel pairs from two specimens; processed index,"exact conditional geometry, index grid",results/summary.json groups/processed_wall_index

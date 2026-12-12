@@ -1,0 +1,10 @@
+{
+  "verified_R85_batches": 84,
+  "verified_R85_queries": 1012,
+  "trace_order_start_rows": 264,
+  "source_lock": "R85 unchanged",
+  "original_packet_lengths": "PASS",
+  "direct_receiver": "PASS",
+  "completion_from_cached_evidence": "PASS",
+  "zlib": "1.3.1"
+}

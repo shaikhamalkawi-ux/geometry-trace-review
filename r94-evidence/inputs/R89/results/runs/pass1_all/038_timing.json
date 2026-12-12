@@ -1,0 +1,13 @@
+{
+  "checked_cpu_ns": 20760988,
+  "checked_wall_ns": 20762937,
+  "kind": "fixed",
+  "legacy_cpu_ns": 9202878,
+  "legacy_wall_ns": 9201864,
+  "order": "legacy-first",
+  "ordinal": 38,
+  "queries": 10,
+  "rows": 808,
+  "scope": "UCSD",
+  "trace": "experimental/data/GP/5x5x38-NHT/GP-NHT02.csv"
+}

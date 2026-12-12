@@ -1,0 +1,13 @@
+{
+  "checked_cpu_ns": 1116450,
+  "checked_wall_ns": 1117606,
+  "kind": "fixed",
+  "legacy_cpu_ns": 603567,
+  "legacy_wall_ns": 603138,
+  "order": "legacy-first",
+  "ordinal": 47,
+  "queries": 10,
+  "rows": 65,
+  "scope": "EPFL",
+  "trace": "Hawkins and Mitchell_1984.xlsx/5R"
+}

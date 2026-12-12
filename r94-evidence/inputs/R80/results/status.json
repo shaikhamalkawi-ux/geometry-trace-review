@@ -1,0 +1,107 @@
+{
+  "queries": 202,
+  "initial_resolved": 133,
+  "shared_resolved": 133,
+  "newly_resolved": 0,
+  "width_strictly_reduced": 0,
+  "false_decisions": 0,
+  "exact_support_query_checks": 1360,
+  "real_cut_block_cost_checks": 556,
+  "finite": {
+    "patterns": 21871,
+    "strict_byte_improvements": 1153,
+    "witness": {
+      "n": 3,
+      "endpoints": [],
+      "inside": [
+        [
+          0
+        ],
+        [
+          2
+        ]
+      ],
+      "row_plan": [
+        0,
+        2
+      ],
+      "byte_plan": [
+        0,
+        1
+      ],
+      "row_cost": 48,
+      "byte_cost": 40
+    }
+  },
+  "timing_runs": 540,
+  "timing_median_ns": {
+    "shorter": 59206.5,
+    "row": 462144.0,
+    "byte": 609492.0
+  },
+  "aggregate": {
+    "D": {
+      "queries": 202,
+      "required": 69,
+      "endpoint_rows": 320,
+      "direct_bytes": 7623124,
+      "trusted_scalar_bytes": 4348,
+      "inside_rows": 8641,
+      "shorter_rows": 4212,
+      "row_rows": 4212,
+      "byte_rows": 4212,
+      "inside_warm_bytes": 143620,
+      "shorter_warm_bytes": 72756,
+      "row_warm_bytes": 72756,
+      "byte_warm_bytes": 72756,
+      "inside_cold_bytes": 403620,
+      "shorter_cold_bytes": 332756,
+      "row_cold_bytes": 332756,
+      "byte_cold_bytes": 332756,
+      "byte_wins_vs_row": 0,
+      "byte_wins_vs_shorter": 0
+    },
+    "X": {
+      "queries": 202,
+      "required": 202,
+      "endpoint_rows": 320,
+      "direct_bytes": 7623124,
+      "trusted_scalar_bytes": 4348,
+      "inside_rows": 22054,
+      "shorter_rows": 8254,
+      "row_rows": 8254,
+      "byte_rows": 8254,
+      "inside_warm_bytes": 358228,
+      "shorter_warm_bytes": 137428,
+      "row_warm_bytes": 137428,
+      "byte_warm_bytes": 137428,
+      "inside_cold_bytes": 618228,
+      "shorter_cold_bytes": 397428,
+      "row_cold_bytes": 397428,
+      "byte_cold_bytes": 397428,
+      "byte_wins_vs_row": 0,
+      "byte_wins_vs_shorter": 0
+    },
+    "D_shared": {
+      "queries": 202,
+      "required": 69,
+      "endpoint_rows": 320,
+      "direct_bytes": 7623124,
+      "trusted_scalar_bytes": 4348,
+      "inside_rows": 8641,
+      "shorter_rows": 4212,
+      "row_rows": 4212,
+      "byte_rows": 4212,
+      "inside_warm_bytes": 143620,
+      "shorter_warm_bytes": 72756,
+      "row_warm_bytes": 72756,
+      "byte_warm_bytes": 72756,
+      "inside_cold_bytes": 403620,
+      "shorter_cold_bytes": 332756,
+      "row_cold_bytes": 332756,
+      "byte_cold_bytes": 332756,
+      "byte_wins_vs_row": 0,
+      "byte_wins_vs_shorter": 0
+    }
+  }
+}

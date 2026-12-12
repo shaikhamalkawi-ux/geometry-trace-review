@@ -1,0 +1,13 @@
+{
+  "checked_cpu_ns": 7510200,
+  "checked_wall_ns": 7510075,
+  "kind": "fixed",
+  "legacy_cpu_ns": 3042074,
+  "legacy_wall_ns": 3042965,
+  "order": "checked-first",
+  "ordinal": 69,
+  "queries": 10,
+  "rows": 585,
+  "scope": "EPFL",
+  "trace": "Zandonini and Bursi_2000.xlsx/RPC-01"
+}

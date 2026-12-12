@@ -1,0 +1,26 @@
+[
+  {
+    "path": "inputs/R92/FROZEN_DARUS_PROTOCOL.md",
+    "original_sha256": "cd542d917610c8b9f0480d347900216b61b23e5527859e0fafbdc7ec2d67bc25",
+    "public_sha256": "bc463248f5b0d857078ccd6a128b106fc3f0ae6171c5aa925122eca8d4869eb5",
+    "reason": "Private Drive identifiers removed; no numerical change."
+  },
+  {
+    "path": "inputs/R82/SOURCE_LOCK.json",
+    "original_sha256": "dda1a02cf9ee22863011215b414c3aed252eeeb8f543a81cd97f06dfc1478b84",
+    "public_sha256": "1efc0b17edb7919fc5691ce2a1a173bdf98cfcde4796cedbab981a7b1ef38719",
+    "reason": "Private Drive identifiers removed; no numerical change."
+  },
+  {
+    "path": "inputs/R83/QA.json",
+    "original_sha256": "3bb992792c60edb8e88e7a1868c9686e395678a7a1fb109fda3ee945a919af69",
+    "public_sha256": "aea115ad8d0f2534f010dc14ac08b78729aab003547359a56a7c2a9b8b214079",
+    "reason": "Private Drive identifiers removed; no numerical change."
+  },
+  {
+    "path": "inputs/R83/SOURCE_LOCK.json",
+    "original_sha256": "c9fbabb25c1dc7a3a670b1bdadcc67987ab04538e390d04c05488dbc5c922d0e",
+    "public_sha256": "44fbcf168e8b647fc36621b4515eb7ea74964ef42325a7bf4492e48b10e2fb99",
+    "reason": "Private Drive identifiers removed; no numerical change."
+  }
+]

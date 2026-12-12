@@ -1,0 +1,85 @@
+scope,trace,kind,request2_plain,request2_zlib,cert_cold_plain,direct_cold_plain,win_cold_plain,cert_warm_plain,direct_warm_plain,win_warm_plain,cert_cold_zlib,direct_cold_zlib,win_cold_zlib,cert_warm_zlib,direct_warm_zlib,win_warm_zlib
+UCSD,experimental/data/BB/4x4x14-NHT/spec03.csv,fixed,206,169,72434,815573,True,8910,803568,True,22898,192918,True,2982,191648,True
+UCSD,experimental/data/BB/4x4x14-NHT/spec03.csv,ramp_pair,187,160,68836,1484384,True,5312,1461916,True,22396,349392,True,2480,347068,True
+UCSD,experimental/data/BB/4x4x38-NHT/spec08.csv,fixed,192,164,82781,1400934,True,5605,1386866,True,26271,329521,True,2083,328536,True
+UCSD,experimental/data/BB/4x4x38-NHT/spec08.csv,ramp_pair,188,159,82401,2585519,True,5225,2559016,True,26708,607342,True,2520,605739,True
+UCSD,experimental/data/BB/4x4x516-NHT/spec02.csv,fixed,206,170,87716,1035855,True,16681,1021691,True,32668,303603,True,5747,300707,True
+UCSD,experimental/data/BB/4x4x516-NHT/spec02.csv,ramp_pair,206,168,77961,1904765,True,6926,1877138,True,30165,559672,True,3244,554054,True
+UCSD,experimental/data/BB/5x5x38-NHT/spec04.csv,fixed,180,155,78013,1059010,True,11023,1045575,True,29154,301515,True,3873,298920,True
+UCSD,experimental/data/BB/5x5x38-NHT/spec04.csv,ramp_pair,224,173,74515,1948931,True,7525,1922979,True,28692,555637,True,3411,550601,True
+UCSD,experimental/data/CNS/4x4x14-NHT/CNS_NHT25.csv,fixed,0,0,10972,74367,True,1557,72823,True,4539,22167,True,867,21901,True
+UCSD,experimental/data/CNS/4x4x14-NHT/CNS_NHT25.csv,ramp_pair,0,0,10297,118053,True,882,115482,True,4276,34893,True,604,34522,True
+UCSD,experimental/data/CNS/4x4x14-NHT/CNS_NHT26.csv,fixed,0,0,13334,111233,True,1556,109503,True,5197,30756,True,862,30545,True
+UCSD,experimental/data/CNS/4x4x14-NHT/CNS_NHT26.csv,ramp_pair,0,0,12753,186663,True,975,183277,True,4964,51070,True,629,50696,True
+UCSD,experimental/data/CNS/4x4x14-NHT/CNS_NHT27.csv,fixed,0,0,2914,19615,True,1457,19382,True,1569,6018,True,825,5995,True
+UCSD,experimental/data/CNS/4x4x38-NHT/CNS_NHT02.csv,fixed,174,151,21032,186094,True,7852,183957,True,7430,47489,True,2634,47343,True
+UCSD,experimental/data/CNS/4x4x38-NHT/CNS_NHT02.csv,ramp_pair,0,0,14159,185732,True,979,182564,True,5422,49623,True,626,49340,True
+UCSD,experimental/data/CNS/4x4x38-NHT/CNS_NHT03.csv,fixed,0,0,4311,57107,True,1567,56670,True,1975,12968,True,834,12959,True
+UCSD,experimental/data/CNS/4x4x38-NHT/CNS_NHT05.csv,fixed,0,0,13102,139572,True,1533,138015,True,5204,36534,True,859,36362,True
+UCSD,experimental/data/CNS/4x4x38-NHT/CNS_NHT05.csv,ramp_pair,0,0,12497,160431,True,928,157521,True,4956,45248,True,611,44886,True
+UCSD,experimental/data/CNS/4x4x38-NHT/CNS_NHT06.csv,fixed,0,0,17377,283246,True,1651,280608,True,6389,67070,True,891,67054,True
+UCSD,experimental/data/CNS/4x4x38-NHT/CNS_NHT06.csv,ramp_pair,0,0,16716,321181,True,990,317413,True,6144,79580,True,646,79325,True
+UCSD,experimental/data/CNS/4x4x516-NHT/CNS_NHT21.csv,fixed,176,153,15360,85995,True,5313,84236,True,5917,23893,True,1960,23589,True
+UCSD,experimental/data/CNS/4x4x516-NHT/CNS_NHT21.csv,ramp_pair,0,0,10847,57806,True,800,55239,True,4512,18162,True,555,17651,True
+UCSD,experimental/data/CNS/4x4x516-NHT/CNS_NHT23.csv,fixed,188,160,13091,73248,True,10120,72801,True,4380,18802,True,3143,18790,True
+UCSD,experimental/data/CNS/4x4x516-NHT/CNS_NHT24.csv,fixed,0,0,12720,98260,True,1567,96594,True,5134,28041,True,868,27801,True
+UCSD,experimental/data/CNS/4x4x516-NHT/CNS_NHT24.csv,ramp_pair,0,0,12008,147268,True,855,144102,True,4857,42299,True,591,41861,True
+UCSD,experimental/data/CNS/5x5x38-NHT/CNS_NHT12.csv,fixed,0,0,11443,45480,True,1558,43547,True,5383,17676,True,902,17043,True
+UCSD,experimental/data/CNS/5x5x38-NHT/CNS_NHT12.csv,ramp_pair,0,0,10910,60673,True,1025,57884,True,5156,23279,True,675,22399,True
+UCSD,experimental/data/CNS/5x5x38-NHT/CNS_NHT7.csv,fixed,220,179,15982,64270,True,13058,63896,True,6762,24084,True,5242,24014,True
+UCSD,experimental/data/CNS/5x5x38-NHT/CNS_NHT8.csv,fixed,176,153,14161,84909,True,4699,83089,True,6788,34159,True,2255,33566,True
+UCSD,experimental/data/CNS/5x5x38-NHT/CNS_NHT8.csv,ramp_pair,0,0,10531,111524,True,1069,109040,True,5226,44346,True,693,43596,True
+UCSD,experimental/data/CNS/5x5x38-NHT/CNS_NHT9.csv,fixed,0,0,17890,162290,True,1484,159516,True,8469,63220,True,885,62422,True
+UCSD,experimental/data/CNS/5x5x38-NHT/CNS_NHT9.csv,ramp_pair,0,0,17905,258526,True,1499,253843,True,8460,100474,True,876,99168,True
+UCSD,experimental/data/GP/4x4x14-NHT/GP-NHT04.csv,fixed,176,153,15748,124500,True,5505,122723,True,5923,33261,True,1985,33061,True
+UCSD,experimental/data/GP/4x4x14-NHT/GP-NHT04.csv,ramp_pair,0,0,11153,60325,True,910,58163,True,4549,19061,True,611,18641,True
+UCSD,experimental/data/GP/4x4x38-NHT/GP-NHT01.csv,fixed,0,0,10922,63598,True,1507,61925,True,4570,18848,True,849,18533,True
+UCSD,experimental/data/GP/4x4x38-NHT/GP-NHT01.csv,ramp_pair,0,0,10256,88017,True,841,85445,True,4300,26295,True,579,25844,True
+UCSD,experimental/data/GP/4x4x516-NHT/GP-NHT05.csv,fixed,164,145,18837,201046,True,3235,198130,True,8796,76619,True,1790,75703,True
+UCSD,experimental/data/GP/4x4x516-NHT/GP-NHT05.csv,ramp_pair,0,0,16791,197176,True,1189,192776,True,7778,77129,True,772,75737,True
+UCSD,experimental/data/GP/5x5x38-NHT/GP-NHT02.csv,fixed,160,142,3275,11304,True,2266,11218,True,1857,3810,True,1296,3798,True
+UCSD,experimental/data/GP/5x5x38-NHT/GP-NHT06.csv,fixed,0,0,12797,167155,True,1609,165402,True,5061,44798,True,872,44660,True
+UCSD,experimental/data/GP/5x5x38-NHT/GP-NHT06.csv,ramp_pair,0,0,12202,249689,True,1014,246710,True,4839,67885,True,650,67642,True
+UPC,S1_L1,fixed,178,155,130821,3091323,True,6604,3066709,True,38105,564386,True,2230,564124,True
+EPFL,Aribert and Lachal_2000.xlsx/Group 3,fixed,0,0,43645,14364,False,1141,3397,True,14707,3407,False,769,1512,True
+EPFL,Ciutina and Stratan_2008.xlsx/PT-22-C,fixed,0,0,54200,19966,False,1274,6856,True,16045,4201,False,793,2277,True
+EPFL,Fan and Liu_2014.xlsx/C2,fixed,0,0,25121,10560,False,1363,4337,True,8332,2623,False,793,1588,True
+EPFL,Hawkins and Mitchell_1984.xlsx/1R,fixed,0,0,12866,5157,False,969,1652,True,5731,2163,False,660,963,True
+EPFL,Hawkins and Mitchell_1984.xlsx/3R,fixed,0,0,5476,2727,False,966,1127,True,2707,1338,False,655,740,True
+EPFL,Hawkins and Mitchell_1984.xlsx/5R,fixed,0,0,6201,2961,False,1064,1276,True,3042,1398,False,713,799,True
+EPFL,Hawkins and Mitchell_1984.xlsx/7R,fixed,0,0,6159,3330,False,1328,1823,True,3072,1540,False,831,1025,True
+EPFL,Nakajima et al_2003.xlsx/B (Alt.),fixed,0,0,33929,12977,False,1472,4713,True,10197,3016,False,870,1697,True
+EPFL,Sun et al_2019.xlsx/C3,fixed,0,0,24235,11069,False,1372,5274,True,9083,3166,False,844,2040,True
+EPFL,Sun et al_2019.xlsx/C5,fixed,0,0,26749,10237,False,1149,3757,True,10070,3154,False,755,1706,True
+EPFL,Suzuki and Kimura_2019.xlsx/No. 1,fixed,0,0,39484,13988,False,1194,4355,True,13593,3416,False,779,1749,True
+EPFL,Suzuki and Kimura_2019.xlsx/No. 2,fixed,0,0,61057,22106,False,1223,7413,True,20660,5123,False,797,2614,True
+EPFL,Suzuki and Kimura_2019.xlsx/No. 3,fixed,0,0,59790,18839,False,990,3654,True,18144,3799,False,684,1419,True
+EPFL,Suzuki and Kimura_2019.xlsx/No. 4,fixed,0,0,58464,20105,False,1262,6165,True,17075,4155,False,802,1977,True
+EPFL,Suzuki and Kimura_2019.xlsx/No. 5,fixed,0,0,40031,14202,False,1247,3906,True,13410,3274,False,801,1600,True
+EPFL,Suzuki and Kimura_2019.xlsx/No. 6 ,fixed,0,0,65991,24117,False,1278,8435,True,18726,4724,False,809,2574,True
+EPFL,Suzuki and Kimura_2019.xlsx/No. 7,fixed,0,0,59769,20637,False,1271,6233,True,20394,5049,False,823,2512,True
+EPFL,Suzuki and Kimura_2019.xlsx/No. 8,fixed,0,0,70229,26279,False,1272,9959,True,23895,6125,False,826,3464,True
+EPFL,Suzuki and Kimura_2019.xlsx/No. 9,fixed,0,0,51508,20169,False,1649,7887,True,16075,4282,False,911,2480,True
+EPFL,Suzuki and Kimura_2019.xlsx/No. 10,fixed,0,0,64332,25211,False,1224,10275,True,21105,5434,False,794,3178,True
+EPFL,Suzuki and Kimura_2019.xlsx/No. 11,fixed,0,0,48389,17614,False,1319,5787,True,16568,4224,False,836,2161,True
+EPFL,Suzuki and Kimura_2019.xlsx/No. 12,fixed,0,0,64970,23568,False,1056,7117,True,21871,5422,False,721,2598,True
+EPFL,Suzuki and Kimura_2019.xlsx/No. 13,fixed,0,0,68910,24986,False,1713,8463,True,22918,5448,False,971,2920,True
+EPFL,Zandonini and Bursi_2000.xlsx/NPC-01,fixed,0,0,5642,2711,False,1156,1261,True,2898,1369,False,767,811,True
+EPFL,Zandonini and Bursi_2000.xlsx/NPC-02,fixed,0,0,61558,20752,False,1265,5549,True,19766,4179,False,817,2011,True
+EPFL,Zandonini and Bursi_2000.xlsx/NPC-04,fixed,0,0,5948,3036,False,1170,1591,True,3024,1494,False,766,946,True
+EPFL,Zandonini and Bursi_2000.xlsx/NPC-05,fixed,0,0,67593,22635,False,1105,5914,True,19813,4503,False,745,1957,True
+EPFL,Zandonini and Bursi_2000.xlsx/RPC-01,fixed,0,0,45388,15115,False,1322,4069,True,15871,3897,False,835,1687,True
+EPFL,Zandonini and Bursi_2000.xlsx/RPC-04,fixed,0,0,4120,2413,False,1333,1539,True,2124,1150,False,814,889,True
+EPFL,Zhai et al_2018.xlsx/P-S-13-C,fixed,0,0,27659,11048,False,1377,4515,True,10250,3259,False,862,1883,True
+EPFL,Zhai et al_2018.xlsx/P-S-16-C,fixed,0,0,33213,12173,False,1536,4184,True,11807,3298,False,930,1732,True
+EPFL,Zhai et al_2018.xlsx/P-S-19-C,fixed,0,0,30774,11455,False,1326,3994,True,10434,2853,False,828,1551,True
+ETH_raw_time,01_TUA/LS10_to_LS11.dat,fixed,171,150,8223,4405,False,1318,2159,True,3294,1460,False,921,966,True
+ETH_raw_time,01_TUA/LS2_ON_2.DAT,fixed,184,158,5024,3698,False,2022,2453,True,2224,1501,False,1182,1157,False
+ETH_raw_time,02_TUB/LS1_to_LS2.DAT,fixed,266,203,53263,56234,True,10990,36418,True,13995,11191,False,2639,6156,True
+ETH_raw_time,02_TUB/LS45-_to_LS45b.DAT,fixed,266,202,58050,59351,True,10897,37557,True,14718,12997,False,2924,7791,True
+ETH_processed,TUA/DISP_NS_E_IND/1999-28497,fixed,175,152,156154,370339,True,2452,344633,True,47673,91783,True,1322,88775,True
+ETH_processed,TUA/DISP_NS_W_IND/2276-28497,fixed,164,145,132651,289594,True,1855,268717,True,44597,79331,True,1147,76040,True
+ETH_processed,TUA/DISP_EW_N_IND/1738-28497,fixed,0,0,133828,321418,True,1350,300618,True,44472,88243,True,802,84712,True
+ETH_processed,TUB/DISP_NS_E_IND/51-19809,fixed,187,161,173480,352492,True,2982,318867,True,37752,64516,True,1313,61235,True
+ETH_processed,TUB/DISP_NS_W_IND/51-19809,fixed,175,152,211018,354134,True,3838,310768,True,45278,64594,True,1392,59537,True
+ETH_processed,TUB/DISP_EW_N_IND/51-19809,fixed,187,161,61248,179631,True,3395,171634,True,24323,58135,True,1502,56410,True

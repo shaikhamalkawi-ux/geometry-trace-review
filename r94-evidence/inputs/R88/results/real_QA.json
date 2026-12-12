@@ -1,0 +1,87 @@
+[
+  {
+    "scope": "UCSD",
+    "trace": "experimental/data/BB/4x4x14-NHT/spec03.csv",
+    "kind": "fixed",
+    "queries": 10,
+    "unresolved": 4,
+    "checks": {
+      "archive": 932,
+      "endpoints": 20,
+      "completion": 8
+    },
+    "codecs": [
+      "json",
+      "zlib"
+    ],
+    "result_sha256": "6d446e511bf663c609737363c8414955d4adedb58a8293f6bb9e243d2726a58b"
+  },
+  {
+    "scope": "UPC",
+    "trace": "S1_L1",
+    "kind": "fixed",
+    "queries": 10,
+    "unresolved": 2,
+    "checks": {
+      "archive": 1257,
+      "endpoints": 18,
+      "completion": 4
+    },
+    "codecs": [
+      "json",
+      "zlib"
+    ],
+    "result_sha256": "74a1c1cc0ce6956efee7ddaecf06bfec06d339eb19bdb76a4e67e753efcf3895"
+  },
+  {
+    "scope": "EPFL",
+    "trace": "Aribert and Lachal_2000.xlsx/Group 3",
+    "kind": "fixed",
+    "queries": 10,
+    "unresolved": 0,
+    "checks": {
+      "archive": 480,
+      "endpoints": 3,
+      "completion": 0
+    },
+    "codecs": [
+      "json",
+      "zlib"
+    ],
+    "result_sha256": "6abdbc8193bc6a78ac883c30b2b50ee1dd6a581ed0a794be845eaf58c09e4c22"
+  },
+  {
+    "scope": "ETH_raw_time",
+    "trace": "01_TUA/LS10_to_LS11.dat",
+    "kind": "fixed",
+    "queries": 10,
+    "unresolved": 2,
+    "checks": {
+      "archive": 119,
+      "endpoints": 9,
+      "completion": 2
+    },
+    "codecs": [
+      "json",
+      "zlib"
+    ],
+    "result_sha256": "99fa8ccaee50ead4355d250fa34a650480be49ff48391e6bfd57a1b31484b698"
+  },
+  {
+    "scope": "ETH_processed",
+    "trace": "TUA/DISP_NS_E_IND/1999-28497",
+    "kind": "fixed",
+    "queries": 10,
+    "unresolved": 2,
+    "checks": {
+      "archive": 2782,
+      "endpoints": 19,
+      "completion": 4
+    },
+    "codecs": [
+      "json",
+      "zlib"
+    ],
+    "result_sha256": "126fb66d5d8b5ae43b677f5aef8a57a77d1fdcb11ec408976630406cdb966bcd"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "checked_cpu_ns": 1303122283,
+  "checked_wall_ns": 1303155564,
+  "kind": "fixed",
+  "legacy_cpu_ns": 190549697,
+  "legacy_wall_ns": 190559459,
+  "order": "checked-first",
+  "ordinal": 41,
+  "queries": 10,
+  "rows": 125157,
+  "scope": "UPC",
+  "trace": "S1_L1"
+}

@@ -1,0 +1,13 @@
+{
+  "checked_cpu_ns": 85463470,
+  "checked_wall_ns": 85472938,
+  "kind": "fixed",
+  "legacy_cpu_ns": 24114075,
+  "legacy_wall_ns": 24114837,
+  "order": "legacy-first",
+  "ordinal": 22,
+  "queries": 10,
+  "rows": 5399,
+  "scope": "UCSD",
+  "trace": "experimental/data/CNS/4x4x516-NHT/CNS_NHT23.csv"
+}

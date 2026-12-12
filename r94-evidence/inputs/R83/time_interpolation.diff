@@ -1,0 +1,30 @@
+--- ucsd_replay.py	2026-12-09 20:53:57.081760838 +0000
++++ eth_time_replay.py	2026-12-09 20:53:58.019805361 +0000
+@@ -21,15 +21,24 @@
+  for nex in vs[1:]:
+   cols=[[sp.cross(v,w) for v in prev] for w in nex];L,U=[min(x+y for x,y in zip(L,c)) for c in cols],[max(x+y for x,y in zip(U,c)) for c in cols];prev=nex
+  return min(L),max(U)
+-def compute(X,ramps):
+- n=len(X);E=[max(1,(max(p[j] for p in X)-min(p[j] for p in X)+199)//200) for j in (0,1)];K=[0];Y=[None]*n
++def compute(X,ramps,times=None):
++ n=len(X);
++ if times is None:times=list(range(n))
++ assert len(times)==n and all(b>a for a,b in zip(times,times[1:]));
++ E=[max(1,(max(p[j] for p in X)-min(p[j] for p in X)+199)//200) for j in (0,1)];K=[0];Y=[None]*n
+  def fill(a,b):
+-  d=b-a;ys=[tuple(sp.rnd(X[a][j]*(b-i)+X[b][j]*(i-a),d) for j in (0,1)) for i in range(a,b+1)]
++  d=times[b]-times[a];ys=[tuple(sp.rnd(X[a][j]*(times[b]-times[i])+X[b][j]*(times[i]-times[a]),d) for j in (0,1)) for i in range(a,b+1)]
+   if any(abs(v-X[i][j])>E[j] for i,p in enumerate(ys,a) for j,v in enumerate(p)):
+    m=(a+b)//2;fill(a,m);fill(m,b)
+   else:Y[a:b+1]=ys;K.append(b)
+  for a in range(0,n-1,128):fill(a,min(a+128,n-1))
+  assert all(abs(v-Y[i][j])<=E[j] for i,p in enumerate(X) for j,v in enumerate(p));assert all(fits(v,128) for v in itertools.chain.from_iterable(X)) and all(fits(v,128) for v in E)
++ # Independent rational reconstruction of every final stored-grid value.
++ from fractions import Fraction
++ for a,b in zip(K,K[1:]):
++  for i in range(a,b+1):
++   for j in (0,1):
++    ref=round(Fraction(X[a][j]) + Fraction(X[b][j]-X[a][j],times[b]-times[a])*(times[i]-times[a]));assert Y[i][j]==ref
+  known=set(K);blocks=list(zip(K,K[1:]));P=[0];W=[0];H=[0]
+  for i in range(n-1):P.append(P[-1]+sp.cross(X[i],X[i+1]));W.append(W[-1]+sp.work(X[i],X[i+1]));H.append(H[-1]+sp.work(Y[i],Y[i+1]))
+  assert all(fits(P[b]-P[a],256) for a,b in blocks);checks=0

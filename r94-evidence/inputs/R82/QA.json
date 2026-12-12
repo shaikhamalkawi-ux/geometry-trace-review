@@ -1,0 +1,48 @@
+{
+  "overall": "PASS_LIMITED_RECORDED_COORDINATE_RESEARCH",
+  "source_crc": "PASS",
+  "upstream_package_internal_manifest": {
+    "R79": "32/32",
+    "R80_DEV2": "44/44",
+    "R81_DEV2": "10/10"
+  },
+  "original_steel_pilot_byte_identical_R79_R80": true,
+  "original_unit_tests": "100 brute-force DP comparisons, interval-decision exhaustive integer checks, synthetic pipeline PASS",
+  "clean_replay_exit_codes": {
+    "UCSD": 0,
+    "UPC": 0
+  },
+  "clean_replay": {
+    "admission.csv": {
+      "sha256": "a08022c4c347b12c27e796944e0fc328c94f9a71de29118f5cf87cd1a3ae70f1",
+      "clean_replay_byte_identical": true
+    },
+    "query_ledger.csv": {
+      "sha256": "50ca2cf2ef8690cb4e7789fccd0fbc9cf9e215c52832dee0a6b58488a1abf14d",
+      "clean_replay_byte_identical": true
+    },
+    "batch_costs.csv": {
+      "sha256": "7ac69f8dc459f39a3b6352cd327d991a80f8c916cd5e65226e07eb898cb9ee4c",
+      "clean_replay_byte_identical": true
+    },
+    "summary.json": {
+      "sha256": "c5dcddc9ebcdf5785f4447edddc5a08294a8c8ceb24ff65dccdfd7e1f5c66396",
+      "clean_replay_byte_identical": true
+    },
+    "upc_query_ledger.csv": {
+      "sha256": "57766f4085c7f0db2fd1dbb2ea429eb70ab33432050514d5d8dbfdc22dd2cb10",
+      "clean_replay_byte_identical": true
+    },
+    "upc_batch_costs.csv": {
+      "sha256": "b441ee27befa1184f80ba1f1a2910693244c868e02d435102f2f97624af2f194",
+      "clean_replay_byte_identical": true
+    },
+    "upc_summary.json": {
+      "sha256": "188e2366a5964f4977eff3fab7440096af34d60e2cfa837313522b46689b8147",
+      "clean_replay_byte_identical": true
+    }
+  },
+  "manuscript_modified": false,
+  "submission_authorized": false,
+  "html_bigint_decision_conformance": "592 exact ledger decisions PASS"
+}

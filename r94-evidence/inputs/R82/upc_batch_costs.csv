@@ -1,0 +1,4 @@
+kind,objective,queries,required,knots,endpoint_rows,direct_rows,direct_missing_rows,direct_cold_bytes,direct_warm_bytes,trusted_scalar_bytes,inside_rows,shorter_rows,row_rows,byte_rows,inside_warm_bytes,shorter_warm_bytes,row_warm_bytes,byte_warm_bytes,inside_cold_bytes,shorter_cold_bytes,row_cold_bytes,byte_cold_bytes
+fixed,D,10,2,1258,18,62588,61964,2003042,1988050,462,178,106,106,106,5986,3682,3682,3682,91518,89214,89214,89214
+fixed,X,10,10,1258,18,62588,61964,2003042,1988050,462,882,544,544,544,28514,17698,17698,17698,114046,103230,103230,103230
+fixed,D_shared,10,2,1258,18,62588,61964,2003042,1988050,462,178,106,106,106,5986,3682,3682,3682,91518,89214,89214,89214

@@ -1,0 +1,30 @@
+{
+  "ETH": {
+    "doi": "10.5281/zenodo.21846",
+    "article_doi": "10.1080/13632460802003272",
+    "archive_drive_id": "REDACTED_PRIVATE_DRIVE_ID",
+    "original_archive_sha256": "0a5975c19c68ffe78f3eb935d72722a7bc06e38232699093fb93ad2da027a0bc",
+    "original_archive_MD5": "f670a989b30059d18ded5c405512e7fa",
+    "original_archive_bytes": 559632408,
+    "original_archive_readback": "Colab return verified; full archive not re-read in local environment",
+    "selected_bundle_drive_id": "REDACTED_PRIVATE_DRIVE_ID",
+    "selected_bundle_sha256": "937e54e8bdb092c99355a46d30e840e47571b1dac73dc101f53bc44033e27fc9",
+    "selected_bundle_bytes": 24239484,
+    "return_summary_id": "REDACTED_PRIVATE_DRIVE_ID",
+    "return_summary_sha256": "05a5ebb89d30957c24344478fcd9b7c4dea8ada73718c4da5edf54a53fac2ec4"
+  },
+  "EPFL_Saari": {
+    "doi": "10.5281/zenodo.4660271",
+    "drive_id": "REDACTED_PRIVATE_DRIVE_ID",
+    "filename": "Saari et al_ 2004.xlsx",
+    "sha256": "f2827c3e6ced8605220e62027d98460d89627fdc7dab648d4f7dd33c909ff2cf",
+    "md5": "3ad8e4f7464a8f1119ac2add886a54dc",
+    "bytes": 21137,
+    "status": "HOLD_PREVIOUS_LITERAL_LABEL_GATE"
+  },
+  "references": {
+    "ETH_source": "https://zenodo.org/records/21846",
+    "ETH_paper": "https://doi.org/10.1080/13632460802003272",
+    "EPFL_source": "https://zenodo.org/records/4660271"
+  }
+}

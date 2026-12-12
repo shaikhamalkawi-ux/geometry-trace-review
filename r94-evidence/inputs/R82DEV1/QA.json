@@ -1,0 +1,21 @@
+{
+  "EPFL_clean_replay": {
+    "batch_costs.csv": "ec74a602a48a846e6bf9b9f39100bdf5df815fd2fedcf50ee2ad6338cd1a12fe",
+    "query_ledger.csv": "44503b768c4cba34e498371c395434ac52d8c50195130e5400a75faa959f2898",
+    "sheet_admission.csv": "7ef06bda5102aed5809ac0bba0ad20fbfd163df3e06a6872c3fdb0f0698dc32f",
+    "source_lock.csv": "9ed72f1566d54754ad2862a2c2b0b88433fb40a4dba2889784fd34e2993e23eb",
+    "summary.json": "2df61e5411c82743f3eb1c908a6e76a186f06968138d652ec4eebe6622b356a9"
+  },
+  "clean_replay_match": "5/5",
+  "original_scripts_unchanged": {
+    "steel_pilot.py": "9f2ca207f817d0ccf4464898e33bb0c874849e96b735873016488fab1eb815b4",
+    "ucsd_replay.py": "41a860ba84fe70b1efac2fe032a0ee33a1a3a68491c5909e2b87548635aade02"
+  },
+  "R82_SHA256": "9a381575c7d4832160a2187226d7a98fcb1ae0eee63ffc18fb42afa0a68b4082",
+  "original_unit_test": "PASS",
+  "notebook_schema_syntax": "PASS",
+  "ETH_synthetic_extraction_fixture": "PASS",
+  "ETH_actual_execution": "PENDING",
+  "Saari_corrected_download": "PENDING",
+  "source_native_admission": "HOLD"
+}

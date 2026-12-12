@@ -1,0 +1,7 @@
+{
+  "single_query_checks": 404,
+  "raw_synthetic_objectives_pass": 2,
+  "no_tie_counterexample": true,
+  "single_query_joint_row_wins": 0,
+  "single_query_joint_byte_regressions": 0
+}

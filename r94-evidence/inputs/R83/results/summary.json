@@ -1,0 +1,151 @@
+{
+  "bundle_sha256": "937e54e8bdb092c99355a46d30e840e47571b1dac73dc101f53bc44033e27fc9",
+  "members_verified": 525,
+  "saari_sha256": "f2827c3e6ced8605220e62027d98460d89627fdc7dab648d4f7dd33c909ff2cf",
+  "saari_pairs": 536,
+  "saari_status": "HOLD_PREVIOUS_LITERAL_LABEL_GATE",
+  "groups": {
+    "raw_actuator_index": {
+      "queries": 40,
+      "truth": {
+        "P": 15,
+        "F": 25,
+        "U": 0
+      },
+      "bare": {
+        "P": 6,
+        "F": 4,
+        "U": 30
+      },
+      "conditioned": {
+        "P": 6,
+        "F": 8,
+        "U": 26
+      },
+      "shared": {
+        "P": 6,
+        "F": 8,
+        "U": 26
+      },
+      "wrong_determinate": 0,
+      "zero_reference": 0,
+      "sign_change": 10,
+      "direct_missing_rows": 3888,
+      "inside_rows": 1121,
+      "shorter_rows": 1058,
+      "traces": 4,
+      "rows": 8092,
+      "knots": 389,
+      "dp_matches": 637,
+      "plan_checks": 686,
+      "completion_checks": 420,
+      "decision_batch": {
+        "direct_rows": 4082,
+        "direct_missing_rows": 3888,
+        "inside_rows": 1121,
+        "shorter_rows": 1058,
+        "row_rows": 1058
+      }
+    },
+    "raw_actuator_recorded_time": {
+      "queries": 40,
+      "truth": {
+        "P": 15,
+        "F": 25,
+        "U": 0
+      },
+      "bare": {
+        "P": 6,
+        "F": 4,
+        "U": 30
+      },
+      "conditioned": {
+        "P": 6,
+        "F": 8,
+        "U": 26
+      },
+      "shared": {
+        "P": 6,
+        "F": 8,
+        "U": 26
+      },
+      "wrong_determinate": 0,
+      "zero_reference": 0,
+      "sign_change": 10,
+      "direct_missing_rows": 3888,
+      "inside_rows": 1121,
+      "shorter_rows": 1058,
+      "traces": 4,
+      "rows": 8092,
+      "knots": 389,
+      "dp_matches": 637,
+      "plan_checks": 686,
+      "completion_checks": 420,
+      "decision_batch": {
+        "direct_rows": 4082,
+        "direct_missing_rows": 3888,
+        "inside_rows": 1121,
+        "shorter_rows": 1058,
+        "row_rows": 1058
+      }
+    },
+    "processed_wall_index": {
+      "queries": 60,
+      "truth": {
+        "P": 59,
+        "F": 1,
+        "U": 0
+      },
+      "bare": {
+        "P": 0,
+        "F": 0,
+        "U": 60
+      },
+      "conditioned": {
+        "P": 49,
+        "F": 0,
+        "U": 11
+      },
+      "shared": {
+        "P": 49,
+        "F": 0,
+        "U": 11
+      },
+      "wrong_determinate": 0,
+      "zero_reference": 0,
+      "sign_change": 0,
+      "direct_missing_rows": 61701,
+      "inside_rows": 417,
+      "shorter_rows": 319,
+      "traces": 6,
+      "rows": 138758,
+      "knots": 15484,
+      "dp_matches": 15846,
+      "plan_checks": 558,
+      "completion_checks": 350,
+      "decision_batch": {
+        "direct_rows": 69438,
+        "direct_missing_rows": 61701,
+        "inside_rows": 417,
+        "shorter_rows": 319,
+        "row_rows": 319,
+        "direct_cold_bytes": 2223372,
+        "shorter_cold_bytes": 1064660,
+        "direct_warm_bytes": 2031132,
+        "shorter_warm_bytes": 11820,
+        "trusted_scalar_bytes": 2772,
+        "cold_wins": 6,
+        "cold_wins_plus24": 6,
+        "warm_wins": 6
+      }
+    }
+  },
+  "paired_comparison": {
+    "queries": 40,
+    "held_changed": 9,
+    "truth_changed": 0,
+    "conditioned_changed": 0,
+    "time_error_less": 4,
+    "time_error_more": 5
+  }
+}

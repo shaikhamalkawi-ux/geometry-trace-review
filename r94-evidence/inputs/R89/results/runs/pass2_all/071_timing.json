@@ -1,0 +1,13 @@
+{
+  "checked_cpu_ns": 5608952,
+  "checked_wall_ns": 5610510,
+  "kind": "fixed",
+  "legacy_cpu_ns": 2100344,
+  "legacy_wall_ns": 2098009,
+  "order": "legacy-first",
+  "ordinal": 71,
+  "queries": 10,
+  "rows": 396,
+  "scope": "EPFL",
+  "trace": "Zhai et al_2018.xlsx/P-S-13-C"
+}

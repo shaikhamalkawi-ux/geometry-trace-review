@@ -1,0 +1,13 @@
+{
+  "checked_cpu_ns": 6736219,
+  "checked_wall_ns": 6737851,
+  "kind": "fixed",
+  "legacy_cpu_ns": 3210535,
+  "legacy_wall_ns": 3210517,
+  "order": "legacy-first",
+  "ordinal": 49,
+  "queries": 10,
+  "rows": 496,
+  "scope": "EPFL",
+  "trace": "Nakajima et al_2003.xlsx/B (Alt.)"
+}

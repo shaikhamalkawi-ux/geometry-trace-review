@@ -1,0 +1,62 @@
+[
+  {
+    "scope": "UCSD",
+    "trace": "experimental/data/BB/4x4x14-NHT/spec03.csv",
+    "kind": "fixed",
+    "queries": 10,
+    "codecs": [
+      "json",
+      "zlib"
+    ],
+    "status": "PASS",
+    "receiver_result_sha256": "10bc315718152740cf3b13beba44433d00c980b67d047893a4ddf1993313d4fd"
+  },
+  {
+    "scope": "UPC",
+    "trace": "S1_L1",
+    "kind": "fixed",
+    "queries": 10,
+    "codecs": [
+      "json",
+      "zlib"
+    ],
+    "status": "PASS",
+    "receiver_result_sha256": "6970796b522a852cd1a1dc7a2a8b4c676274851af16434055fae753d4714b5bc"
+  },
+  {
+    "scope": "EPFL",
+    "trace": "Aribert and Lachal_2000.xlsx/Group 3",
+    "kind": "fixed",
+    "queries": 10,
+    "codecs": [
+      "json",
+      "zlib"
+    ],
+    "status": "PASS",
+    "receiver_result_sha256": "8068684fe375d487cb3d34bab5e595ded773c04a0e7bbb183d0e2727135a5824"
+  },
+  {
+    "scope": "ETH_raw_time",
+    "trace": "01_TUA/LS10_to_LS11.dat",
+    "kind": "fixed",
+    "queries": 10,
+    "codecs": [
+      "json",
+      "zlib"
+    ],
+    "status": "PASS",
+    "receiver_result_sha256": "3ea770ff270d282dc123275797d864b7ce2e6bec65a53e585ac63601ca51bff3"
+  },
+  {
+    "scope": "ETH_processed",
+    "trace": "TUA/DISP_NS_E_IND/1999-28497",
+    "kind": "fixed",
+    "queries": 10,
+    "codecs": [
+      "json",
+      "zlib"
+    ],
+    "status": "PASS",
+    "receiver_result_sha256": "2a8ecefd89d7696b845b7d3bb01e7353899de8b2e4e88ca961f0dfefe8c49632"
+  }
+]

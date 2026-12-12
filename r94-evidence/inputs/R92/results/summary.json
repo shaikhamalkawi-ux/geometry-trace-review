@@ -1,0 +1,134 @@
+{
+  "independent_direct_reference_queries": 260,
+  "independent_interval_checks": 1560,
+  "modes": {
+    "index": {
+      "bare": {
+        "P": 10,
+        "U": 250
+      },
+      "completion_checks": 1260,
+      "conditioned": {
+        "F": 1,
+        "P": 237,
+        "U": 22
+      },
+      "dp_matches": 210571,
+      "knots": 209981,
+      "plan_checks": 966,
+      "queries": 260,
+      "row_comparison": {
+        "D": {
+          "direct_missing_rows": 40254,
+          "inside_rows": 1155,
+          "joint_strict_wins": 0,
+          "required": 22,
+          "row_rows": 373,
+          "shorter_rows": 373
+        },
+        "D_shared": {
+          "direct_missing_rows": 40254,
+          "inside_rows": 1155,
+          "joint_strict_wins": 0,
+          "required": 22,
+          "row_rows": 373,
+          "shorter_rows": 373
+        },
+        "X": {
+          "direct_missing_rows": 40254,
+          "inside_rows": 1593,
+          "joint_strict_wins": 0,
+          "required": 260,
+          "row_rows": 495,
+          "shorter_rows": 495
+        }
+      },
+      "shared": {
+        "F": 1,
+        "P": 237,
+        "U": 22
+      },
+      "sign_change": 0,
+      "truth": {
+        "F": 1,
+        "P": 259
+      },
+      "wrong_determinate": 0,
+      "zero_reference": 0
+    },
+    "recorded_time": {
+      "bare": {
+        "P": 10,
+        "U": 250
+      },
+      "completion_checks": 1260,
+      "conditioned": {
+        "F": 1,
+        "P": 237,
+        "U": 22
+      },
+      "dp_matches": 210571,
+      "knots": 209981,
+      "plan_checks": 966,
+      "queries": 260,
+      "row_comparison": {
+        "D": {
+          "direct_missing_rows": 40254,
+          "inside_rows": 1155,
+          "joint_strict_wins": 0,
+          "required": 22,
+          "row_rows": 373,
+          "shorter_rows": 373
+        },
+        "D_shared": {
+          "direct_missing_rows": 40254,
+          "inside_rows": 1155,
+          "joint_strict_wins": 0,
+          "required": 22,
+          "row_rows": 373,
+          "shorter_rows": 373
+        },
+        "X": {
+          "direct_missing_rows": 40254,
+          "inside_rows": 1593,
+          "joint_strict_wins": 0,
+          "required": 260,
+          "row_rows": 495,
+          "shorter_rows": 495
+        }
+      },
+      "shared": {
+        "F": 1,
+        "P": 237,
+        "U": 22
+      },
+      "sign_change": 0,
+      "truth": {
+        "F": 1,
+        "P": 259
+      },
+      "wrong_determinate": 0,
+      "zero_reference": 0
+    }
+  },
+  "original_bytes": 58041627,
+  "paired": {
+    "conditioned_changes": 0,
+    "error_comparison": {
+      "improved": 129,
+      "tie": 2,
+      "worsened": 129
+    },
+    "held_changed": 258,
+    "queries": 260,
+    "same_knots_files": 26,
+    "shared_changes": 0,
+    "truth_changes": 0
+  },
+  "paired_rows": 286331,
+  "raw_exact_scaling_checked": 858993,
+  "scope": "26 exported records, paired interpolation modes; common stored grid, not physical work or independent apparatus",
+  "source_files": 26,
+  "table_rows": 1145315,
+  "uniform_grid_control": "PASS"
+}

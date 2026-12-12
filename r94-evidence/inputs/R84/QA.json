@@ -1,0 +1,18 @@
+{
+  "primary_frozen_protocol_sha256": "990783cd3c2f01429ddde1643b2399a3e6f9bdcd797ccb3596b70c557d4d6f34",
+  "pre_diagnostic_vs_final_ledger_identical": true,
+  "clean_replay_2_of_2": true,
+  "inherited_manifest_pass": 169,
+  "inherited_packages_pass": 7,
+  "original_unit_test_log": "100 brute-force DP comparisons, interval-decision exhaustive integer checks, synthetic pipeline PASS",
+  "geometry_witness_log": "DISTINCT OVERLAPPING GEOMETRY WITNESS: PASS [(-2, 2), (-2, 2), (-2, 2), (-2, 2)] marginals (-4, 4) (-4, 4) independent (-8, 8) joint (-4, 4)",
+  "outputs_sha256": {
+    "results/contrast_ledger.csv": "3ed0a42f259e99168281d859fad6442f4f2c69ece6a6b8c3c620e58d63be397e",
+    "results/cross_source_scope.csv": "f15db50415867a107b80008db2801eebefd6027f5900b191bf4181a388d41498",
+    "results/inherited_package_verification.json": "6844b093fe469a3234caff76bee2b7c4428d4b72da3ad461e479144da55e3e10",
+    "results/pre_diagnostic_summary.json": "534b7368f16a67403857c7467d777f9afdf69310e2609549c43c615aad16667c",
+    "results/summary.json": "91785d5a7232f9481ed566382faae56a064654e8f9574261a6c2155d26b960c9"
+  },
+  "status": "PASS_LIMITED_DEVELOPMENT_NO_EMPIRICAL_GAIN",
+  "manuscript_promoted": false
+}

@@ -1,0 +1,6 @@
+scope,traces,batches,queries,truth_P,truth_F,initial_P,initial_F,initial_U,completed,certificate_cold_plain,direct_cold_plain,wins_cold_plain,sensitivity_cert_cold_plain,sensitivity_wins_cold_plain,certificate_warm_plain,direct_warm_plain,wins_warm_plain,sensitivity_cert_warm_plain,sensitivity_wins_warm_plain,scalar_cold_plain,scalar_warm_plain,certificate_cold_zlib,direct_cold_zlib,wins_cold_zlib,sensitivity_cert_cold_zlib,sensitivity_wins_cold_zlib,certificate_warm_zlib,direct_warm_zlib,wins_warm_zlib,sensitivity_cert_warm_zlib,sensitivity_wins_warm_zlib,scalar_cold_zlib,scalar_warm_zlib
+UCSD,23,41,582,447,135,411,122,49,49,1045927,16491324,41,1048950,41,147234,16262243,41,150257,41,41,31,393180,4489157,41,395734,41,62723,4453720,41,65277,41,41,30
+UPC,1,1,10,9,1,8,0,2,2,130643,3091323,1,130821,1,6426,3066709,1,6604,1,1,1,37950,564386,1,38105,1,2075,564124,1,2230,1,1,1
+EPFL,32,32,320,290,30,290,30,0,0,1273400,466507,0,1273400,0,40386,156477,32,40386,32,32,4,423407,112483,0,423407,0,25601,59060,32,25601,32,32,3
+ETH_raw_time,4,4,40,15,25,6,8,26,26,123673,123688,2,124560,2,24340,78587,4,25227,4,4,4,33518,27149,0,34231,0,6953,16070,4,7666,3,4,4
+ETH_processed,6,6,60,59,1,49,0,11,11,867491,1867608,6,868379,6,14984,1715237,6,15872,6,6,6,243324,446602,6,244095,6,6707,426709,6,7478,6,6,6

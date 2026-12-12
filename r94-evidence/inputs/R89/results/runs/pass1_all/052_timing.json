@@ -1,0 +1,13 @@
+{
+  "checked_cpu_ns": 7876705,
+  "checked_wall_ns": 7878336,
+  "kind": "fixed",
+  "legacy_cpu_ns": 3395160,
+  "legacy_wall_ns": 3394181,
+  "order": "legacy-first",
+  "ordinal": 52,
+  "queries": 10,
+  "rows": 549,
+  "scope": "EPFL",
+  "trace": "Suzuki and Kimura_2019.xlsx/No. 1"
+}

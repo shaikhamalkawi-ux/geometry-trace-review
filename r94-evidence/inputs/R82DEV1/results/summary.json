@@ -1,0 +1,94 @@
+{
+  "source_files": 11,
+  "missing": [
+    "Saari et al_2004.xlsx"
+  ],
+  "published_table1_specimens": 42,
+  "actual_curve_sheets": 41,
+  "all_paired_rows": 19421,
+  "admitted_sheets": 32,
+  "admitted_rows": 18020,
+  "knots": 13527,
+  "held_sheets": 9,
+  "native_admitted": 0,
+  "queries": 320,
+  "truth": {
+    "P": 290,
+    "F": 30
+  },
+  "bare": {
+    "U": 110,
+    "P": 201,
+    "F": 9
+  },
+  "conditioned": {
+    "P": 290,
+    "F": 30
+  },
+  "shared": {
+    "P": 290,
+    "F": 30
+  },
+  "false_determinate": 0,
+  "zero_reference": 0,
+  "sign_changes": 1,
+  "dp_matches": 14147,
+  "plan_checks": 652,
+  "completion_checks": 1280,
+  "batches": {
+    "D": {
+      "batches": 32,
+      "shorter_cold_wins": 0,
+      "shorter_cold_wins_plus24": 0,
+      "shorter_warm_wins": 32,
+      "joint_row_wins": 0,
+      "scalar_cheaper_than_shorter_cold": 32,
+      "direct_rows": 9314,
+      "direct_missing_rows": 2345,
+      "inside_rows": 163,
+      "shorter_rows": 163,
+      "row_rows": 163,
+      "direct_cold_bytes": 305280,
+      "direct_warm_bytes": 95848,
+      "shorter_cold_bytes": 930644,
+      "shorter_warm_bytes": 11192,
+      "trusted_scalar_bytes": 14784
+    },
+    "X": {
+      "batches": 32,
+      "shorter_cold_wins": 0,
+      "shorter_cold_wins_plus24": 0,
+      "shorter_warm_wins": 32,
+      "joint_row_wins": 0,
+      "scalar_cheaper_than_shorter_cold": 32,
+      "direct_rows": 9314,
+      "direct_missing_rows": 2345,
+      "inside_rows": 194,
+      "shorter_rows": 170,
+      "row_rows": 170,
+      "direct_cold_bytes": 305280,
+      "direct_warm_bytes": 95848,
+      "shorter_cold_bytes": 930868,
+      "shorter_warm_bytes": 11416,
+      "trusted_scalar_bytes": 14784
+    },
+    "D_shared": {
+      "batches": 32,
+      "shorter_cold_wins": 0,
+      "shorter_cold_wins_plus24": 0,
+      "shorter_warm_wins": 32,
+      "joint_row_wins": 0,
+      "scalar_cheaper_than_shorter_cold": 32,
+      "direct_rows": 9314,
+      "direct_missing_rows": 2345,
+      "inside_rows": 163,
+      "shorter_rows": 163,
+      "row_rows": 163,
+      "direct_cold_bytes": 305280,
+      "direct_warm_bytes": 95848,
+      "shorter_cold_bytes": 930644,
+      "shorter_warm_bytes": 11192,
+      "trusted_scalar_bytes": 14784
+    }
+  }
+}

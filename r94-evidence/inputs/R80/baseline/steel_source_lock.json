@@ -1,0 +1,94 @@
+{
+  "repo": "amaelkady/Steel-Columns-Test-Data",
+  "commit": "1562c914b29b019bb0472eab7c1e6fb719a57a63",
+  "doi": "10.1061/(ASCE)ST.1943-541X.0002499",
+  "licence_blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+  "readme_blob": "892571da47ba3ca8ef5346da1f71b6cb5992b7b4",
+  "records": [
+    {
+      "name": "A1",
+      "git_blob_sha1": "5d4e84204936350705ee1cbe16ec00248d546f84",
+      "bytes": 418899,
+      "rows": 13980,
+      "path": "Cravero et al (2020)/A1.txt"
+    },
+    {
+      "name": "A2",
+      "git_blob_sha1": "afe8075e403afe6b621e0e095ac50ee86311d619",
+      "bytes": 390023,
+      "rows": 13079,
+      "path": "Cravero et al (2020)/A2.txt"
+    },
+    {
+      "name": "A3",
+      "git_blob_sha1": "94126d7cda6f06a498c8a4530f3d7c7893192acc",
+      "bytes": 1266811,
+      "rows": 40986,
+      "path": "Cravero et al (2020)/A3.txt"
+    },
+    {
+      "name": "A4",
+      "git_blob_sha1": "f57ad2c0c7622b7a368b29e4a0b1ba412c3bf893",
+      "bytes": 2059621,
+      "rows": 69348,
+      "path": "Cravero et al (2020)/A4.txt"
+    },
+    {
+      "name": "B1",
+      "git_blob_sha1": "088aedb146d584cce9c423a0d3ff04c952f13da5",
+      "bytes": 378509,
+      "rows": 12478,
+      "path": "Cravero et al (2020)/B1.txt"
+    },
+    {
+      "name": "B2",
+      "git_blob_sha1": "730805d38ab3ad2e629cab196feba5b90c4a57f8",
+      "bytes": 379165,
+      "rows": 12758,
+      "path": "Cravero et al (2020)/B2.txt"
+    },
+    {
+      "name": "B3",
+      "git_blob_sha1": "8feb2f0ff86aa9ab6917799c37f3810c3ce05262",
+      "bytes": 1860789,
+      "rows": 60114,
+      "path": "Cravero et al (2020)/B3.txt"
+    },
+    {
+      "name": "B4",
+      "git_blob_sha1": "85af424db3377adec6e995ca13657dad81a2a36e",
+      "bytes": 1754862,
+      "rows": 58577,
+      "path": "Cravero et al (2020)/B4.txt"
+    },
+    {
+      "name": "C1",
+      "git_blob_sha1": "511c6f112ff3a087722af57a65286007fe992a43",
+      "bytes": 388398,
+      "rows": 12856,
+      "path": "Cravero et al (2020)/C1.txt"
+    },
+    {
+      "name": "C2",
+      "git_blob_sha1": "7265db8a5129a0648209a05ddff9810f23c93340",
+      "bytes": 400486,
+      "rows": 13444,
+      "path": "Cravero et al (2020)/C2.txt"
+    },
+    {
+      "name": "C3",
+      "git_blob_sha1": "8169fea9392b1ea3c6c58e3d15fc2207527f4771",
+      "bytes": 2063449,
+      "rows": 66565,
+      "path": "Cravero et al (2020)/C3.txt"
+    },
+    {
+      "name": "C4",
+      "git_blob_sha1": "b9ff0a469a792483dd342b530afd8addfde056dd",
+      "bytes": 1944130,
+      "rows": 62605,
+      "path": "Cravero et al (2020)/C4.txt"
+    }
+  ],
+  "source_checks": "Full Git blob SHA-1 recomputed from ASCII source bytes by first connector computation; second connector checked returned identity/size and recomputed results using reverse recurrence. Local raw SHA-256 not available."
+}

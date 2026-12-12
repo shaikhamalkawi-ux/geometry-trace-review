@@ -1,0 +1,22 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "blosc2": "4.3.3",
+  "affinity": [
+    0
+  ],
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "records": [
+    0,
+    5,
+    10
+  ],
+  "policies": [
+    "0.000005",
+    "0.000020"
+  ],
+  "repeats": 3,
+  "scope": "fixed configuration issuance incl. own exact admission and serialization; excludes parameter/layout search and full-fallback cost for selected GTR. Retrieval from in-memory complete blob, includes native codec subprocess/local temp IO. Independent common exported verification from original arrays + restored arrays. No network or source file I/O.",
+  "hpez_sha256": "9c7f0314fba598873c700eb8ca7cb94ad32ad6de0e5080959fa557e354efd153"
+}
