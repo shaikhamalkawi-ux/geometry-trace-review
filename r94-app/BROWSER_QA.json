@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Standalone document bytes initialize in blank page with network disabled",
+    "Synthetic interval equals [-3,3]",
+    "Shorter-side request rows 1 and 7",
+    "Exact common-set minimum",
+    "Exact completion and cache hit",
+    "Embedded Excel download identical",
+    "XLSX round trip exact interval",
+    "Grid comparison works",
+    "No authorized completion stays unresolved",
+    "Independent receiver accepts exported evidence",
+    "Repeated admission reused",
+    "Impossible total rejected",
+    "All saved verdicts checked",
+    "Common-set counterexample",
+    "Real example 0",
+    "Real example 1",
+    "Real example 2",
+    "Exact common-grid join",
+    "Invalid CSV rejected",
+    "No horizontal page overflow at 390 px",
+    "No runtime errors",
+    "No network requests"
+  ],
+  "browser": "144.0.7559.96",
+  "network_disabled": true,
+  "file_url_test": "BLOCKED by managed Chromium policy; exact HTML DOM-content test used instead",
+  "external_requests": [],
+  "runtime_errors": [],
+  "html_sha256": "e81717987e088bd4d845eefc9e0aaa0c7c6efef7396a83fb88287d1498392742"
+}

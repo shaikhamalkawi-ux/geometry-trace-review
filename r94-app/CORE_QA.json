@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "synthetic_records": 160,
+  "query_checks": 320,
+  "two_partial_block_cases": 34,
+  "scope": "Browser port versus pinned R85/R90 exact arithmetic on synthetic records; includes signed area affine conversion, caps, knots, held reconstruction, bounds, shorter-side plans, exact completion and cache checks. Not a new raw-data experiment.",
+  "reference_code_sha256": {
+    "wire_replay.py": "4f37af2c1a96a35e797fb745e518f9ec7e5cebb8dc6057b1c1209d0c6e748586",
+    "verified_cache.py": "e5e6102b55b9ea79c2ee9a16790eaf8a2ca75a477ad8cf26607f1e6c52c3277e"
+  },
+  "core_sha256": "da8e40d088610b63f04270b7fe32ac2b31b094a5995ba5737581006fb2bec70e"
+}
