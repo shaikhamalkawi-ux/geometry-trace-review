@@ -1,0 +1,22 @@
+{
+  "scientific_baseline": "R94",
+  "receiver": "R90",
+  "original_public_commit": "7b69f2f1ae76697ad9e4978382f240d6206416b7",
+  "EP4": {
+    "original_member": "verify_math.py",
+    "original_member_sha256": "1c5d3c8bd18c37e64bd5d132de1abb2a940eaf69ceb1e3cde0ed3dfd3d3defa5",
+    "unchanged_synthetic_prefix_sha256": "b3fc64735d814b253fb3e26c8d68e55c6197f6ea98ba287c308eea2b3ba81309",
+    "public_script_sha256": "383942618a33908242bd888a4a4da8772b091a0a75c5fd4e46f72896afccedbf",
+    "transformation": "Remove private source identity audit and replace final output statement; finite test code unchanged.",
+    "archived_check_counts_match": true
+  },
+  "EP5": {
+    "original_member": "independent_math_crosscheck.py",
+    "original_member_sha256": "baf565a3cdf185b7d0ef34415a86b0a3cabe5517513a0b8560aead5b70e315f6",
+    "byte_identical": true,
+    "archived_check_counts_match": true
+  },
+  "figure_assets": "six original vector PDFs, byte identical to preceding/current figure source package; three plot input/script members match the pinned public evidence",
+  "raw_source_replay_performed": false,
+  "new_scientific_results": false
+}

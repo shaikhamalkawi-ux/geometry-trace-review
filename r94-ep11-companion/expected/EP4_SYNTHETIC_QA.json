@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "synthetic_case_groups": 60,
+  "independent_chain_cases": 80,
+  "checks": {
+    "P1_vertex_recurrence": 160,
+    "P2_reference_containment": 1440,
+    "P3_inside_one_sided_clipping": 900,
+    "P4_pure_side_extrema": 900,
+    "P5_pattern_joint_feasibility": 1059360,
+    "P4_shorter_side_exact": 90
+  },
+  "scope": "Finite synthetic portion of EP4; private historical source identity checks excluded."
+}

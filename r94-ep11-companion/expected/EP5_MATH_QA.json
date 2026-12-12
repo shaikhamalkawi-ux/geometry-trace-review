@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "scope": "independent exact rational finite enumerations on special cases, not a general proof",
+  "checks": {
+    "P1_vertex_chain_open_closed": 200,
+    "P2_exact_linear_two_cuts": 140,
+    "P4_one_side_extrema": 646,
+    "P4_shorter_side_sufficiency": 130,
+    "P5_common_set_pattern_equivalence": 2756
+  }
+}
