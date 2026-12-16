@@ -1,0 +1,7 @@
+# Conditional integral-query evidence — decision-only refinement
+
+Download [Computational_Evidence.zip](Computational_Evidence.zip). This additive companion contains the archived decision-only and component-refinement replay scripts, exact derived ledgers, timing observations, and source hashes. SHA-256: `43e8579e48c04c1c1b45e7c3f35e39f8bc1a96a03e10ed80fcb8f079bdfe119e`.
+
+Extract the ZIP and run `python verify_r98.py results_r98` with Python assertions enabled. The inherited saved-ledger verifier is in `parent/`. These checks verify 7,084 method-query decisions and reconcile the saved batch and component records; they are not a new raw-source replay or human validation. See the included README and SOURCE_ACCESS.md for full replay commands and data provider DOIs. Full replay also requires the pinned [original companion](https://github.com/shaikhamalkawi-ux/geometry-trace-review/tree/7b69f2f1ae76697ad9e4978382f240d6206416b7/r94-evidence) and the exact 16 source/dependency inputs. The three internal source evidence packages and selected ETH bundle are not asserted to be publicly downloadable; request controlled access through the authors/editor.
+
+No original third-party measurement arrays, manuscript, private correspondence, or new software license are redistributed. Decision-only evidence does not always return an exact scalar. The fixed-seed component optimum is not a global all-authorized-row optimum. The recorded numerical outcomes are not calibrated physical safety decisions. The earlier public evidence and application are unchanged.
